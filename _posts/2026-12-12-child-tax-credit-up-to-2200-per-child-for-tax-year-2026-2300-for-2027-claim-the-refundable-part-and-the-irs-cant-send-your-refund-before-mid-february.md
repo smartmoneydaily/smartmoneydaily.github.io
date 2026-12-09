@@ -77,7 +77,7 @@ Say a head-of-household parent with one qualifying child earned $10,000 in 2026.
 
 For a parent with no income tax, the full $1,700 takes about $13,834 of earned income. In 2027 the cap is $1,800, and because the $2,500 starting point doesn't change, the full amount takes exactly $14,500.
 
-With three or more qualifying children, Part II-B of the schedule offers an alternative to that 15% figure, a calculation that starts from the Social Security and Medicare taxes withheld from your pay. If it gives a bigger number, you use it, still capped at $1,700 per child.
+With three or more qualifying children, Part II-B of the schedule offers an alternative to that 15% figure. It starts from the Social Security and Medicare taxes withheld from your pay, adds the deductible part of any self-employment tax and a few other employment taxes, and subtracts any earned income credit and excess Social Security tax withheld. If it gives a bigger number, you use it, still capped at $1,700 per child.
 
 The draft instructions add something that matters if you get benefits. A refund from the additional child tax credit can't be counted as income for any federal program, or any state or local program paid for at least partly with federal money. It also can't be counted as a resource for at least 12 months after you get it. The instructions name TANF, Medicaid, SSI and SNAP. If the refund goes into savings, that 12-month window still applies.
 
@@ -97,7 +97,9 @@ If a January bill was going to be paid from this refund, plan on covering it fro
 
 The final 2026 Form 1040 adds line 32b for the amount from Schedule 3-A, which is subtracted from your refundable credits. The note beside it says to attach Schedule 3-A if you entered an amount on line 27a, 28, 29 or 30. Those are the earned income credit, the additional child tax credit, the refundable American opportunity credit and the refundable adoption credit. The IRS child tax credit page says you may have to complete Schedule 3-A, Federal Public Benefit, if you claim the additional child tax credit.
 
-The schedule's name comes from a 1996 law, the Personal Responsibility and Work Opportunity Reconciliation Act. In the draft schedule and draft instructions the IRS has posted, the "federal public benefit" is the refunded portion of those four credits: the amount by which they add up to more than your income tax. Line 8 then asks whether you or your spouse is a U.S. citizen, U.S. national or qualified alien.
+The schedule's name comes from a 1996 law, the Personal Responsibility and Work Opportunity Reconciliation Act. The rule behind it isn't final. The IRS published it as proposed regulations, REG-119882-25, on Aug. 20, 2026, and as proposed they would apply to tax years ending on or after the date final regulations are published in the Federal Register.
+
+In the draft schedule and draft instructions the IRS has posted, the "federal public benefit" is the refunded portion of those four credits: the amount by which they add up to more than the tax on line 5 of the schedule. That figure is your total tax from line 24a of Form 1040 minus line 20 of Schedule 2, so self-employment tax counts as part of it. Line 8 then asks whether you or your spouse is a U.S. citizen, U.S. national or qualified alien.
 
 - If the answer is yes, line 8 is zero and nothing comes off your refund.
 - If it's no, the federal public benefit goes on line 32b and is subtracted.
