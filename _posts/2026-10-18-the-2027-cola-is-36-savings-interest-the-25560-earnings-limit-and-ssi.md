@@ -32,13 +32,13 @@ SSA's fact sheet lists the adjustments together. These are the ones tied to work
 | SSI resource limit, individual | $2,000 | $2,000 |
 | SSI resource limit, couple | $3,000 | $3,000 |
 
-The press release says: "On average, Social Security retirement benefits will increase by $75 per month." The fact sheet's estimate for all retired workers is an average benefit payable in January 2027 of $2,095 before the COLA and $2,170 after it.
+According to the press release, retirement benefits will go up by $75 a month on average. The fact sheet's estimate for all retired workers is an average benefit payable in January 2027 of $2,095 before the COLA and $2,170 after it.
 
-Not every number in the table moves with the COLA. The earnings test limits follow wages, not prices. The actuary's page on exempt amounts says: "These exempt amounts generally increase annually with increases in the national average wage index." That is why the lower limit rose about 4.4%, from $24,480 to $25,560, while benefits rose 3.6%. The SSI payment amounts do follow the COLA. The SSI resource limits are fixed dollar amounts set by statute, with no automatic adjustment for prices or wages. SSA's manual section on them, [POMS SI 01110.003](https://secure.ssa.gov/poms.nsf/lnx/0501110003), lists $2,000 and $3,000 as effective January 1, 1989, and notes: "The statutory limits have not changed since 1/1/89."
+Not every number in the table moves with the COLA. The earnings test limits follow wages, not prices. The actuary's page on exempt amounts explains that they generally go up each year as the national average wage index goes up. That is why the lower limit rose about 4.4%, from $24,480 to $25,560, while benefits rose 3.6%. The SSI payment amounts do follow the COLA. The SSI resource limits are fixed dollar amounts set by statute, with no automatic adjustment for prices or wages. SSA's manual section on them, [POMS SI 01110.003](https://secure.ssa.gov/poms.nsf/lnx/0501110003), lists $2,000 and $3,000 as effective January 1, 1989, and notes that these statutory limits have stayed the same since 1/1/89.
 
 ## How the 3.6% was figured
 
-The COLA comes from a fixed formula in the Social Security Act. The actuary's page explains that a COLA is "equal to the percentage increase (if any) in the CPI-W from the average for the third quarter of the current year to the average for the third quarter of the last year in which a COLA became effective." CPI-W is the Consumer Price Index for Urban Wage Earners and Clerical Workers, which the Bureau of Labor Statistics calculates monthly.
+The COLA comes from a fixed formula in the Social Security Act. As the actuary's page explains, the COLA equals the percentage rise, if there is one, in the average CPI-W for the third quarter of the current year compared with the third-quarter average from the last year in which a COLA took effect. CPI-W is the Consumer Price Index for Urban Wage Earners and Clerical Workers, which the Bureau of Labor Statistics calculates monthly.
 
 The inputs SSA published:
 
@@ -49,53 +49,51 @@ The inputs SSA published:
 | September | 318.139 | 330.654 |
 | Third-quarter average | 317.265 | 328.746 |
 
-The calculation is (328.746 − 317.265) ÷ 317.265 × 100, which comes to about 3.62. The rule is that "If there is an increase, it must be rounded to the nearest tenth of one percent," so the COLA is 3.6%.
+The calculation is (328.746 − 317.265) ÷ 317.265 × 100, which comes to about 3.62. Any increase has to be rounded to the nearest tenth of one percent, so the COLA is 3.6%.
 
 ## When the higher payments and the notices arrive
 
-The increase starts with benefits for December 2026. The actuary's page says: "Social Security benefits will increase by 3.6 percent beginning with the December 2026 benefits, which are payable in January 2027." SSI runs on a different calendar. Federal SSI payment levels rise "effective for payments made for January 2027," and the same page explains: "Because the normal SSI payment date is the first of the month and January 1 is a holiday, the SSI payments for January are always made at the end of the previous December."
+The increase starts with benefits for December 2026. On the actuary's page, the 3.6 percent increase begins with December 2026 benefits, which are paid in January 2027. SSI runs on a different calendar. Federal SSI payment levels go up starting with the payments for January 2027. The same page explains why those arrive early: SSI is normally paid on the first of the month, and since January 1 is a holiday, January's SSI payment always goes out at the end of the December before.
 
-The press release puts dates on both: "Nearly 72 million Social Security beneficiaries will see a 3.6 percent cost-of-living adjustment (COLA) beginning in January 2027. Increased payments to about 7.3 million people receiving SSI will begin on December 31, 2026."
+The press release puts dates on both. Nearly 72 million Social Security beneficiaries get the 3.6 percent cost-of-living adjustment (COLA) starting in January 2027, and the larger payments to about 7.3 million SSI recipients begin on December 31, 2026.
 
-The notice showing each person's new amount comes in two ways. People with a personal my Social Security account can see it online starting in late November, and the release adds: "Individuals who do not have a personal account will need to create one and enroll in paperless notices by November 18 to see their COLA notice online." People who haven't enrolled in paperless notices get it by mail in December. SSA describes it as a one-page notice that "provides exact dates and dollar amounts of an individual's new benefit amount and any deductions."
+The notice showing each person's new amount comes in two ways. People with a personal my Social Security account can see it online starting in late November. The release adds that anyone without a personal account has to set one up and sign up for paperless notices by November 18 in order to view the COLA notice online. People who haven't enrolled in paperless notices get it by mail in December. SSA describes it as a one-page notice listing the exact dates and dollar amounts of the person's new benefit and of any deductions.
 
-Medicare premiums aren't part of this announcement. The release says: "For Medicare enrollees, the 2027 premium amount will be available via my Social Security Message Center starting in late November." For anyone who has Medicare premiums deducted from benefits, the net change in the January deposit depends on that figure.
+Medicare premiums aren't part of this announcement. According to the release, Medicare enrollees can look up their 2027 premium amount in the my Social Security Message Center starting in late November. For anyone who has Medicare premiums deducted from benefits, the net change in the January deposit depends on that figure.
 
 ## A 3.6% COLA next to what savings paid
 
-The COLA measures how much a particular price index rose over a year. A savings account gets no such adjustment; its rate is whatever the bank sets. The [FDIC](https://www.fdic.gov/national-rates-and-rate-caps)'s monthly national rates give a sense of the gap. The FDIC defines the national rate as "the average of rates paid by all insured depository institutions and credit unions for which data is available, with rates weighted by each institution's share of domestic deposits." In the figures dated September 21, 2026, the national rate was 0.37% for savings accounts, 0.63% for money market accounts and 1.73% for 12-month CDs. The page notes that published rates "are based on information available on the last business day of the prior month end."
+The COLA measures how much a particular price index rose over a year. A savings account gets no such adjustment; its rate is whatever the bank sets. The [FDIC](https://www.fdic.gov/national-rates-and-rate-caps)'s monthly national rates give a sense of the gap. The FDIC's national rate is an average of what every insured depository institution and credit union with available data pays, weighted by each institution's share of domestic deposits. In the figures dated September 21, 2026, the national rate was 0.37% for savings accounts, 0.63% for money market accounts and 1.73% for 12-month CDs. The page notes that the published rates use information available as of the last business day of the previous month.
 
 On $20,000, a year at 0.37% works out to about $74 of interest before tax. For comparison, 3.6% of the same $20,000 is $720. The two numbers aren't measured over the same period, since the COLA compares quarterly price averages a year apart and the FDIC figure is a snapshot of rates, and individual banks pay more or less than the average. The comparison only shows how far an average savings rate sat below the price increase that set the COLA. Interest on savings is also taxable income; which tax year it lands in is covered in [T-Bills and Short CDs Bought Now: Which Tax Year Gets the Interest](/2026/10/16/t-bills-and-short-cds-bought-now-which-tax-year-gets-the-interest/).
 
 ## Who the earnings test applies to
 
-The earnings test applies only before full retirement age. SSA's publication says that if you were born January 2, 1960 or later, "your full retirement age for retirement insurance benefits is 67," and that once you're at that age or older, "you may keep all of your benefits, no matter how much you earn."
+The earnings test applies only before full retirement age. According to SSA's publication, anyone born January 2, 1960 or later has a full retirement age of 67 for retirement insurance benefits, and once you've reached that age, you keep every dollar of your benefits however much you earn.
 
 Below that age, two limits apply in 2027:
 
-- **Under full retirement age for all of 2027:** $25,560. The fact sheet's note: "One dollar in benefits will be withheld for every $2 in earnings above the limit."
-- **Reaching full retirement age during 2027:** $67,920, which "Applies only to earnings for months prior to attaining full retirement age. One dollar in benefits will be withheld for every $3 in earnings above the limit."
+- **Under full retirement age for all of 2027:** $25,560. The fact sheet notes that $1 of benefits is withheld for each $2 earned above the limit.
+- **Reaching full retirement age during 2027:** $67,920. Only earnings from the months before full retirement age count toward it, and $1 of benefits is withheld for each $3 earned above the limit.
 
-The actuary's page adds: "Earnings in or after the month you reach NRA do not count toward the retirement test." NRA, normal retirement age, is the actuaries' term for full retirement age.
+The actuary's page adds that earnings from the month you reach NRA onward don't count toward the retirement test. NRA, normal retirement age, is the actuaries' term for full retirement age.
 
-Survivors are measured against the retirement age, not the survivor age. SSA's working page says: "If you receive survivors benefits, we use your full retirement age for retirement benefits when applying the annual earnings test (AET) for retirement or survivors benefits." People receiving disability benefits or SSI are under different rules altogether; the publication says that in those cases "you must report all earnings to us."
+Survivors are measured against the retirement age, not the survivor age. For someone receiving survivors benefits, SSA's working page says it applies the annual earnings test (AET), whether to retirement or to survivors benefits, using the person's full retirement age for retirement benefits. People receiving disability benefits or SSI are under different rules altogether; the publication says they have to report all of their earnings to SSA.
 
 ## What counts as earnings, and what doesn't
 
-The publication's section titled "What income counts…and when do we count it?" says:
+The publication has a section on which income counts and when it's counted. For someone who works for an employer, it says, only wages count toward the earnings limits; for someone self-employed, only net earnings from self-employment count. Income such as other government benefits, investment earnings, interest, pensions, annuities and capital gains is left out of the earnings limits. There is one catch: an employee's contribution to a pension or retirement plan is counted if the amount contributed is included in the employee's gross wages.
 
-"If you work for someone else, only your wages count toward Social Security's earnings limits. If you're self-employed, we count only your net earnings from self-employment. For the earnings limits, we don't count income such as other government benefits, investment earnings, interest, pensions, annuities, and capital gains. However, we do count an employee's contribution to a pension or retirement plan if the contribution amount is included in the employee's gross wages."
-
-The working page lists it the other way around: "We include bonuses, commissions, and vacation pay. We don't count pensions, annuities, investment income, interest, veterans benefits, or other government or military retirement benefits."
+The working page comes at it from the other side. Bonuses, commissions and vacation pay are included, while pensions, annuities, investment income, interest, veterans benefits and other government or military retirement benefits are not counted.
 
 For someone living partly on savings before full retirement age, that has several practical effects:
 
 - Interest on savings accounts, money market accounts, CDs and Treasury bills isn't counted, however large it is. A 1099-INT has no role in the earnings test.
 - A CD that matures in 2027 and pays several years of interest at once doesn't count against the 2027 limit.
 - Selling investments at a gain doesn't count, because capital gains are on the excluded list.
-- Putting part of a paycheck into a workplace retirement plan doesn't necessarily lower the earnings SSA counts. Under the publication's last sentence above, a contribution that is included in gross wages still counts.
+- Putting part of a paycheck into a workplace retirement plan doesn't necessarily lower the earnings SSA counts. Under the catch described above, a contribution that is included in gross wages still counts.
 
-Timing follows the source of the money. For employees, the publication says, "If you work for wages, income counts when it's earned, not when it's paid," and it gives accumulated sick or vacation pay and bonuses as examples of pay earned in one year and paid the next. For the self-employed it's the reverse: "If you're self-employed, income counts when you receive it — not when you earn it," with an exception for income paid in a year after a person becomes entitled to benefits but earned before entitlement.
+Timing follows the source of the money. For employees, the publication says, wages count in the period they're earned, not when they're paid, and it gives accumulated sick or vacation pay and bonuses as examples of pay earned in one year and paid the next. For the self-employed it's the reverse: income counts when it's received rather than when it's earned, with an exception for income paid in a year after a person becomes entitled to benefits but earned before entitlement.
 
 ## Worked example: $4,800 of interest vs $4,800 of wages
 
@@ -107,15 +105,15 @@ Back to the 64-year-old from the opening. She was born in 1962, so her full reti
 
 **If the $4,800 had been wages instead.** Her earnings would be $36,360, which is $10,800 over the limit, and withholding would be $5,400. The same $4,800 costs $2,400 of benefits for the year when it comes from a job and nothing when it comes from interest.
 
-How SSA collects the $3,000 matters for cash flow. In SSA's own examples, it withholds whole monthly checks from the start of the year until it has withheld at least the required amount, then pays the overage back later. In the publication's 2026 example, a person needing $800 withheld from $600 checks has January and February withheld, gets checks again starting in March, and is told: "In 2027, we would pay you the additional $400 we withheld in February 2026." Applied to her numbers, the January and February checks, $3,200 in all, would be withheld, payments would resume in March, and the extra $200 would be paid back in 2028.
+How SSA collects the $3,000 matters for cash flow. In SSA's own examples, it withholds whole monthly checks from the start of the year until it has withheld at least the required amount, then pays the overage back later. In the publication's 2026 example, a person needing $800 withheld from $600 checks has January and February withheld, gets checks again starting in March, and is told that in 2027 SSA would pay back the extra $400 it withheld in February 2026. Applied to her numbers, the January and February checks, $3,200 in all, would be withheld, payments would resume in March, and the extra $200 would be paid back in 2028.
 
-In this example, two monthly payments are held at the start of the year. Dividing the expected withholding by the monthly benefit gives a rough count of how many checks would be held. SSA works from the earnings estimate the beneficiary gives it; the publication says that if you think your earnings "will be different from what you originally told us, let us know right away."
+In this example, two monthly payments are held at the start of the year. Dividing the expected withholding by the monthly benefit gives a rough count of how many checks would be held. SSA works from the earnings estimate the beneficiary gives it, and the publication asks people to tell SSA right away if they expect their earnings to differ from the figure they first reported.
 
 ## Withheld months and the recalculation at full retirement age
 
-At full retirement age, SSA recalculates the worker's monthly benefit to account for the months that were withheld. That is separate from the repayment of excess withholding in the examples above. The actuary's page says "any benefits withheld while you continue to work are not 'lost'. Once you reach NRA, your monthly benefit will be increased permanently to account for the months in which benefits were withheld." The publication gives an example: a person who claims at 62 with a $910 benefit and has 12 months withheld would be paid $975 a month starting at full retirement age of 67, "in today's dollars."
+At full retirement age, SSA recalculates the worker's monthly benefit to account for the months that were withheld. That is separate from the repayment of excess withholding in the examples above. According to the actuary's page, benefits withheld while you keep working aren't lost: once you reach NRA, your monthly benefit is raised permanently to make up for the months when benefits were withheld. The publication gives an example: a person who claims at 62 with a $910 benefit and has 12 months withheld would be paid $975 a month starting at full retirement age of 67, "in today's dollars."
 
-Two exceptions are worth knowing about before relying on that recalculation. The publication says: "Spouses and survivors who receive benefits because they have minor children or children with disabilities in their care, don't receive increased benefits at full retirement age if benefits were withheld because of work." It also says that if other family members get benefits on your record, "your earnings from work you do after you start getting retirement benefits could reduce their benefits, too."
+Two exceptions are worth knowing about before relying on that recalculation. First, the publication says that spouses and survivors who get benefits because a minor child or a child with a disability is in their care receive no increase at full retirement age for benefits withheld because of work. Second, if other family members get benefits on your record, what you earn from working after your retirement benefits begin could lower their benefits as well.
 
 ## The year you reach full retirement age
 
@@ -129,53 +127,53 @@ Following SSA's method, the January check of $2,200 would be withheld, February'
 
 ## The first-year monthly rule
 
-Someone who retires partway through a year has often already earned more than the annual limit. The publication describes a special rule that applies to earnings for one year, "usually the first year of retirement": "Under this rule, you can get a full Social Security check for any whole month you're retired, regardless of your yearly earnings."
+Someone who retires partway through a year has often already earned more than the annual limit. The publication describes a special rule that applies to earnings for one year, usually the first year of retirement. Under it, a person can get a full Social Security check for any whole month of retirement, whatever the earnings for the year as a whole.
 
-"Retired," for this rule, is measured by monthly wages. The 2026 publication says: "In 2026, a person younger than full retirement age for the entire year is considered retired if monthly earnings are $2,040 or less." The monthly figure isn't set separately; SSA's manual section on exempt amounts, [POMS RS 02501.025](https://secure.ssa.gov/poms.nsf/lnx/0302501025), says: "The monthly exempt amount is equal to 1/12 of the applicable annual exempt amount." For 2027, one-twelfth of $25,560 is $2,130, the monthly figure on the fact sheet.
+"Retired," for this rule, is measured by monthly wages. Under the 2026 publication, someone younger than full retirement age for all of 2026 counts as retired in a month with earnings of $2,040 or less. The monthly figure isn't set separately; SSA's manual section on exempt amounts, [POMS RS 02501.025](https://secure.ssa.gov/poms.nsf/lnx/0302501025), makes the monthly exempt amount 1/12 of whichever annual exempt amount applies. For 2027, one-twelfth of $25,560 is $2,130, the monthly figure on the fact sheet.
 
-Example: a 62-year-old earns $60,000 from January through June 2027, retires at the end of June, starts benefits in July and takes a part-time job paying $1,500 a month. Total 2027 wages are $69,000, far above $25,560. Because July through December wages are under $2,130 in each month, those months can be paid in full under the monthly rule. In the publication's matching 2026 example, the next sentence is: "Beginning in 2027, only the annual limit will apply." For this person, that would be 2028.
+Example: a 62-year-old earns $60,000 from January through June 2027, retires at the end of June, starts benefits in July and takes a part-time job paying $1,500 a month. Total 2027 wages are $69,000, far above $25,560. Because July through December wages are under $2,130 in each month, those months can be paid in full under the monthly rule. In the publication's matching 2026 example, the next sentence says that from 2027 on, only the annual limit applies. For this person, that would be 2028.
 
-Self-employed people are judged by hours as well as dollars. "In general, if you work more than 45 hours a month in self-employment, you're not retired. If you work less than 15 hours a month, you're retired." Between 15 and 45 hours, the publication says, you won't be considered retired if the work requires a lot of skill or you're managing a sizable business.
+Self-employed people are judged by hours as well as dollars. As a general rule, more than 45 hours a month of self-employment means you aren't retired, and fewer than 15 hours a month means you are. Between 15 and 45 hours, the publication says, you won't be considered retired if the work requires a lot of skill or you're managing a sizable business.
 
 ## SSI: the payment rises, the $2,000 limit doesn't
 
-For SSI, the COLA works on the payment and leaves the savings rules alone. The actuary's SSI page describes how the new amounts are figured: "In general, monthly amounts for the next year are determined by increasing the unrounded annual amounts for the current year by the COLA effective for January of the next year. The new unrounded amounts are then each divided by 12 and the resulting amounts are rounded down to the next lower multiple of $1."
+For SSI, the COLA works on the payment and leaves the savings rules alone. The actuary's SSI page describes how the new amounts are figured. Generally, SSA takes the current year's unrounded annual amounts and raises them by the COLA that takes effect for January of the following year. It then divides each new unrounded amount by 12 and rounds the result down to the next lower multiple of $1.
 
-For an individual, the unrounded 2026 annual amount of $11,929.46 becomes $12,358.92 for 2027. Divided by 12, that's $1,029.91, rounded down to $1,029 a month. For a couple, $17,892.21 becomes $18,536.33, or $1,544 a month. The page adds that "Some States supplement SSI benefits," so the total paid in some states is higher.
+For an individual, the unrounded 2026 annual amount of $11,929.46 becomes $12,358.92 for 2027. Divided by 12, that's $1,029.91, rounded down to $1,029 a month. For a couple, $17,892.21 becomes $18,536.33, or $1,544 a month. The page adds that some states pay their own supplement on top of SSI, so the total paid in those states is higher.
 
-The resource limit is measured once a month. [POMS SI 01110.600](https://secure.ssa.gov/poms.nsf/lnx/0501110600) says: "We make all resources determinations as of the first moment of a calendar month." Something received during a month is evaluated under the income-counting rules for that month, and the same section says: "If the individual retains the item into the month following that of receipt, we evaluate it under the resource-counting rules."
+The resource limit is measured once a month. Under [POMS SI 01110.600](https://secure.ssa.gov/poms.nsf/lnx/0501110600), SSA makes every resource determination as of the first moment of a calendar month. Something received during a month is evaluated under the income-counting rules for that month, and the same section says that if the person still has it in the month after the one it was received in, SSA evaluates it under the resource-counting rules.
 
 A larger payment and an unchanged limit leave less room. With a $1,029 payment, the space between one month's full payment and the $2,000 individual limit is $971. Unless an exclusion applies, such as the early-payment rule described next, any part of a month's payment still in the account on the first of the next month generally counts toward that $2,000, along with the person's other countable resources. How an ABLE account changes this count is covered in [ABLE Accounts in 2026: Age 46, a $20,000 Limit and SSI's $100,000 Rule](/2026/10/17/able-accounts-in-2026-age-46-a-20000-limit-and-ssis-100000-rule/).
 
 ## The December 31 payment and the January 1 balance
 
-Because January's SSI payment arrives on December 31, 2026, it may still be in a recipient's account at the first moment of January, the moment SSA uses for the January resource count. SSA's manual has a rule for this. [POMS SI 01140.200](https://secure.ssa.gov/poms.nsf/lnx/0501140200) explains that SSI payments "may be included in the account balance due to an early deposit of a benefit payment (EDB)," and when that is "material to eligibility," the instruction to SSA staff is to "Deduct the value of the SSI payment and any Federally-administered State supplement from the FOM account balance," using the exclusion reason "Early RSDI or SSI payment."
+Because January's SSI payment arrives on December 31, 2026, it may still be in a recipient's account at the first moment of January, the moment SSA uses for the January resource count. SSA's manual has a rule for this. [POMS SI 01140.200](https://secure.ssa.gov/poms.nsf/lnx/0501140200) explains that an SSI payment can end up in an account balance because of an early deposit of a benefit payment (EDB). When that affects eligibility, SSA staff are told to subtract the SSI payment, along with any federally administered state supplement, from the FOM account balance and to record the exclusion reason "Early RSDI or SSI payment."
 
 Example: a recipient has $1,500 in savings, and the $1,029 January payment lands on December 31. Her bank shows $2,529 on January 1. Counted at face value, that's over the $2,000 limit. Under the early-payment rule, the $1,029 is taken out of the January 1 figure, leaving $1,500. Whatever part of that payment is still unspent on February 1 is a different matter, because by then it has been held past the month it was for.
 
-For SSI recipients, the same manual also covers other regular income, such as Social Security benefits or wages, that arrives early because of a weekend or holiday. [POMS SI 00810.030](https://secure.ssa.gov/poms.nsf/lnx/0500810030) says to treat direct deposits that post early "as income in the month of normal receipt," and that "Such funds are first subject to evaluation as resources in the month following the month of normal receipt."
+For SSI recipients, the same manual also covers other regular income, such as Social Security benefits or wages, that arrives early because of a weekend or holiday. [POMS SI 00810.030](https://secure.ssa.gov/poms.nsf/lnx/0500810030) says direct deposits that post early are treated as income in the month they would normally have arrived, and that they are first evaluated as resources in the month after that normal month.
 
 ## SSI and the interest on savings
 
-SSI treats the interest and the balance differently. [POMS SI 00830.500](https://secure.ssa.gov/poms.nsf/lnx/0500830500) explains that under the Social Security Protection Act of 2004, interest or dividends earned on resources that aren't excluded under section 1613(a) of the Social Security Act, or that are excluded under other federal statutes, "are excluded income for SSI benefits payable on or after July 1, 2004." Its table puts the common case plainly: when the source of the interest is "a countable resource," then "the dividends or interest are excluded income."
+SSI treats the interest and the balance differently. [POMS SI 00830.500](https://secure.ssa.gov/poms.nsf/lnx/0500830500) explains that under the Social Security Protection Act of 2004, interest or dividends earned on resources that aren't excluded under section 1613(a) of the Social Security Act, or that are excluded under other federal statutes, count as excluded income for any SSI benefits payable from July 1, 2004 onward. Its table puts the common case plainly: interest or dividends earned on a countable resource are excluded income.
 
 Three details from the same section:
 
-- **Bonuses count as interest.** "A cash gift or incentive payment to open an account (e.g., checking, savings, certificate of deposit) is considered interest."
-- **Kept interest becomes part of the balance.** "However, the interest or dividends may be countable resources if retained into the following month."
-- **Penalties don't reduce it.** "Account service fees or penalties for early withdrawal do not reduce the amount of interest or dividend income."
+- **Bonuses count as interest.** SSA treats a cash gift or incentive payment for opening an account, whether checking, savings or a certificate of deposit, as interest.
+- **Kept interest becomes part of the balance.** Interest or dividends still held into the following month may count as resources.
+- **Penalties don't reduce it.** Account service fees and early withdrawal penalties don't lower the amount of interest or dividend income.
 
 So interest on an SSI recipient's ordinary savings account doesn't lower the monthly payment, but it adds to the balance that is checked against $2,000 each month. On balances that small, at the average savings rates above, the amounts involved are a few dollars a year.
 
 ## Taxes and Medicare premiums move on their own schedules
 
-The earnings test ignores interest, but the federal tax test for Social Security benefits doesn't. Publication 915 tells you to "compare the base amount (explained later) for your filing status with the total of: One-half of your benefits; plus All your other income, including tax-exempt interest." The base amount in the 2025 edition is $25,000 for single filers, heads of household and qualifying surviving spouses, and $32,000 for married couples filing jointly. A higher benefit raises the "one-half of your benefits" figure in that comparison, and savings interest is part of "all your other income." The full worksheet, with examples, is in [Does Savings Interest Make Your Social Security Taxable?](/2026/10/11/does-savings-interest-make-your-social-security-taxable/)
+The earnings test ignores interest, but the federal tax test for Social Security benefits doesn't. Publication 915 has you add half of your benefits to all your other income, tax-exempt interest included, and compare that total with the base amount for your filing status. The base amount in the 2025 edition is $25,000 for single filers, heads of household and qualifying surviving spouses, and $32,000 for married couples filing jointly. A higher benefit raises the half-of-benefits part of that total, and savings interest goes into the other-income part. The full worksheet, with examples, is in [Does Savings Interest Make Your Social Security Taxable?](/2026/10/11/does-savings-interest-make-your-social-security-taxable/)
 
-Withholding chosen on [Form W-4V](https://www.irs.gov/pub/irs-pdf/fw4v.pdf) is a rate, not a dollar amount. The form offers federal withholding from Social Security benefits "at the rate of (check one): 7% 10% 12% 22%," so if the chosen rate stays the same, the dollars withheld each month rise with the benefit after a COLA.
+Withholding chosen on [Form W-4V](https://www.irs.gov/pub/irs-pdf/fw4v.pdf) is a rate, not a dollar amount. The form has you check one of four rates for federal withholding from Social Security benefits, 7%, 10%, 12% or 22%, so if the chosen rate stays the same, the dollars withheld each month rise with the benefit after a COLA.
 
-Medicare's income-related premium adjustment uses a different income figure. POMS HI 01101.010 defines modified adjusted gross income for this purpose as adjusted gross income plus "tax-exempt interest income (line 2a of IRS Form 1040)." Taxable interest is already in adjusted gross income. The same section says: "Generally, the information is from two years prior to the year for which the premium is being determined, but not more than three years prior. For example, 2026 premiums are generally based on 2024 tax return information." By that rule, 2027 premiums would generally be based on 2025 returns, so interest earned in 2025 is generally what feeds next year's premiums. The section's threshold table runs through 2026, when the threshold was $218,000 for married couples filing jointly and $109,000 for all other filing statuses. The 2027 premium amounts will reach enrollees through the my Social Security Message Center starting in late November, according to the press release.
+Medicare's income-related premium adjustment uses a different income figure. POMS HI 01101.010 defines modified adjusted gross income for this purpose as adjusted gross income plus tax-exempt interest income, the figure on line 2a of IRS Form 1040. Taxable interest is already in adjusted gross income. The same section says SSA generally uses information from two years before the premium year, and never from more than three years before; 2026 premiums, for example, are generally based on 2024 tax return information. By that rule, 2027 premiums would generally be based on 2025 returns, so interest earned in 2025 is generally what feeds next year's premiums. The section's threshold table runs through 2026, when the threshold was $218,000 for married couples filing jointly and $109,000 for all other filing statuses. The 2027 premium amounts will reach enrollees through the my Social Security Message Center starting in late November, according to the press release.
 
-A household whose income fell because of a life-changing event can ask for a lower adjustment. SSA's page on the request says: "Life-changing events include marriage, divorce, the death of a spouse, loss of income, and an employer settlement payment." The request is made on Form SSA-44.
+A household whose income fell because of a life-changing event can ask for a lower adjustment. SSA's page on the request lists marriage, divorce, a spouse's death, loss of income and an employer settlement payment among the life-changing events. The request is made on Form SSA-44.
 
 ## How savings interest counts, test by test
 
@@ -203,15 +201,15 @@ For working beneficiaries under full retirement age, SSA bases withholding at th
 
 **Does interest from a CD that matures in 2027 count toward the earnings limit?**
 
-No. SSA's publication says it doesn't count "investment earnings, interest, pensions, annuities, and capital gains." Only wages, or net earnings from self-employment, count. The interest is still reported for income tax.
+No. SSA's publication leaves investment earnings, interest, pensions, annuities and capital gains out of the count. Only wages, or net earnings from self-employment, count. The interest is still reported for income tax.
 
 **I'm 68 and still working. Does the earnings test apply?**
 
-No. The fact sheet lists the limit "Beginning the month an individual attains full retirement age" as "None." For people born January 2, 1960 or later, full retirement age is 67.
+No. For the period starting with the month a person reaches full retirement age, the fact sheet shows the limit as "None." For people born January 2, 1960 or later, full retirement age is 67.
 
 **Does the COLA raise the SSI resource limit?**
 
-No. The fact sheet shows $2,000 for an individual and $3,000 for a couple in both 2026 and 2027, and POMS SI 01110.003 notes that the limits "have not changed since 1/1/89."
+No. The fact sheet shows $2,000 for an individual and $3,000 for a couple in both 2026 and 2027, and POMS SI 01110.003 notes that the limits have stayed the same since 1/1/89.
 
 **Does interest on an SSI recipient's savings reduce the SSI payment?**
 
