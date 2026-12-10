@@ -98,7 +98,7 @@ A check-collectability hold and a fraud review can overlap, but they aren't the 
 
 ## The Bank of America case, briefly
 
-The October 13 actions show the other side of the system. As part of its resolution with FinCEN, the bank admitted that it willfully violated the BSA. It admitted that it had not set up and kept up an AML program meeting the minimum requirements of the BSA and FinCEN's implementing regulations, had not carried out due diligence on correspondent accounts for foreign financial institutions, and had not filed suspicious activity reports (SARs).
+The October 13 actions show the other side of the system. According to Treasury's release, as part of its resolution with FinCEN the bank admitted that it willfully violated the BSA. It admitted that it had not set up and kept up an AML program meeting the minimum requirements of the BSA and FinCEN's implementing regulations, had not carried out due diligence on correspondent accounts for foreign financial institutions, and had not filed suspicious activity reports (SARs).
 
 Treasury said the bank relied so heavily on law enforcement inquiries and requests from other institutions, rather than its own automated controls, that it had in effect handed a large share of its duty to detect and report suspicious activity on its own initiative over to third parties, and had let suspicious activity pile up for long stretches without investigation; in Treasury's account, the bank's customer due diligence also didn't take into account how heavily customers relied on payments from unknown third parties. The OCC assessed its own penalty, citing a transaction monitoring system that led to the bank failing to properly monitor trillions of dollars in transactions.
 
@@ -130,13 +130,13 @@ Holds, restrictions and closures can arrive together, but different rules govern
 The statement gives customers a way to frame the conversation. These steps follow from it and from the OCC's guidance:
 
 - **Ask about the transactions, not the report.** Which deposits or transfers concerned the bank, on what dates and in what amounts, are facts the bank may discuss under the statement. A request to confirm whether a SAR was filed will be declined.
-- **Ask what would resolve it.** Banks may discuss "remediation efforts" and the mitigation steps that may be open to the customer. That may mean documents showing where funds came from, such as a closing statement for a home sale, a brokerage transfer confirmation or a pay stub.
+- **Ask what would resolve it.** The statement says banks may discuss "remediation efforts" and the mitigation steps that may be open to the customer. That may mean documents showing where funds came from, such as a closing statement for a home sale, a brokerage transfer confirmation or a pay stub.
 - **Answer source-of-funds questions directly.** The rule's third trigger turns on whether the bank is left without any reasonable explanation for a transaction. Documents are one way to give the bank that explanation.
 - **Ask how and when the balance will be returned.** If the bank has decided to close the account, the deposit agreement is where its policies are written down. Ask in writing, and keep copies of statements in case access to online banking ends with the account.
 - **Read a money mule warning as being about your account.** If the pattern in the bank's warning matches what someone has asked you to do, the warning falls under item 5 above, which covers customers who may be taking part in a fraud scheme whether they know it or not.
 - **Complain to the regulator if you think the bank was wrong.** The OCC's advice, if you believe your bank closed your account wrongfully, is to send a written complaint to the bank's regulator. Its [Who Regulates My Bank](https://www.helpwithmybank.gov/who-regulates-my-bank/index-who-regulates-bank.html) page identifies which agency supervises a given bank. National banks and federal savings associations go to the OCC's Customer Assistance Group.
 
-A closure for suspected fraud can also matter when you open an account somewhere else, if it shows up in a deposit-account screening report. Each bank can set its own requirements for opening a checking account, provided they comply with the law. Our guide on what to do when you're [denied a bank account because of ChexSystems](/2026/09/16/denied-a-bank-account-because-of-chexsystems-what-to-do/) covers how to get those reports and dispute errors.
+A closure for suspected fraud can also matter when you open an account somewhere else, if it shows up in a deposit-account screening report. The OCC notes that each bank can set its own requirements for opening a checking account, provided they comply with the law. Our guide on what to do when you're [denied a bank account because of ChexSystems](/2026/09/16/denied-a-bank-account-because-of-chexsystems-what-to-do/) covers how to get those reports and dispute errors.
 
 ## A note on keeping cash in one place
 
@@ -152,7 +152,7 @@ No. The rule bars disclosing a SAR or any information that would show one exists
 
 **Does the September statement require my bank to explain a freeze?**
 
-No. The statement doesn't change any existing Bank Secrecy Act (BSA) legal or regulatory requirement and doesn't create new supervisory expectations. It covers what banks are allowed to tell customers and leaves the choice to them, case by case.
+No. The statement says it doesn't change any existing Bank Secrecy Act (BSA) legal or regulatory requirement and doesn't create new supervisory expectations. It covers what banks are allowed to tell customers and leaves the choice to them, case by case.
 
 **Can the bank close my account without telling me first?**
 

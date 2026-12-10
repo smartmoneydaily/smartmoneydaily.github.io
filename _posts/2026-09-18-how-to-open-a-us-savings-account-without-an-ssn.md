@@ -66,7 +66,7 @@ Coverage attaches to the institution, "in an insured bank," so the check that ma
 
 ## The residency tests behind the tax form
 
-Tax residency comes down to two tests, found in the current edition of [IRS Publication 519](https://www.irs.gov/publications/p519), for calendar year 2025. A person who meets either the green card test or the substantial presence test for calendar year 2025 is a resident alien of the United States for tax purposes.
+Tax residency starts with two tests, set out in the current edition of [IRS Publication 519](https://www.irs.gov/publications/p519), for calendar year 2025. A person who meets either the green card test or the substantial presence test for calendar year 2025 is a resident alien of the United States for tax purposes.
 
 The green card test makes anyone who was a lawful permanent resident of the United States at any point in calendar year 2025 a resident for tax purposes. The substantial presence test counts days: it requires physical presence in the United States on at least 31 days during 2025, and on at least 183 days during the 3-year period made up of 2025, 2024, and 2023, where every day in 2025 counts in full, a day in 2024 counts as 1/3 of a day, and a day in 2023 counts as 1/6.
 
@@ -84,7 +84,7 @@ The student's interest is covered by a specific exclusion. Nonresident aliens ca
 
 $20,000 in a 12-month CD at a hypothetical 4% APY, left untouched, earns $800. For the nonresident student, whose CD has no connection to a U.S. trade or business, the $800 is excluded from gross income. For the resident uncle holding an identical CD, it is income, taxed at the same graduated rates that apply to U.S. citizens.
 
-The bank learns which treatment applies from the form on file. Filers should submit a W-8BEN whenever the withholding agent or payer asks for it, whether or not they are claiming a reduced rate of withholding or an exemption from it (IRS [Form W-8BEN page](https://www.irs.gov/forms-pubs/about-form-w-8-ben)).
+The bank learns which treatment applies from the form on file. The IRS [Form W-8BEN page](https://www.irs.gov/forms-pubs/about-form-w-8-ben) tells filers to submit the form whenever the withholding agent or payer asks for it, whether or not they are claiming a reduced rate of withholding or an exemption from it.
 
 Skipping the form has a price under [26 CFR 1.6049-8](https://www.ecfr.gov/current/title-26/section-1.6049-8). A payor that has neither a valid Form W-8BEN nor a valid Form W-9 must, where the presumption rules require it, report the payment as though it went to a U.S. non-exempt recipient, and it must also backup withhold under section 3406. The current backup withholding rate is 24 percent. On the $800, that is $192 withheld from interest the student could have excluded, which she would then report on her return for the year the income was received.
 

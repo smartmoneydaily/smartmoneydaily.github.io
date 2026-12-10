@@ -65,9 +65,9 @@ The practical consequence for searching: check every state you have lived in, no
 
 ## After the state has it
 
-The transfer is custody, not forfeiture. In Missouri, cash property is held in trust forever, and sale proceeds, like any other unclaimed property, stay with the state with no end date until the original owner or an heir claims them. Not every state words it that way, but the reason a decade-old account still shows up in a search is this.
+The transfer is custody, not forfeiture. Missouri's treasurer says cash property is held in trust forever, and sale proceeds, like any other unclaimed property, stay with the state with no end date until the original owner or an heir claims them. Not every state words it that way, but the reason a decade-old account still shows up in a search is this.
 
-Claims cost nothing. Missouri calls claims processing a public service of the State Treasurer's office, free to the owner. The office of the [Illinois Treasurer](https://www.illinoistreasurer.gov/Individuals/Unclaimed_Property) offers to help you look for your money and claim it without charge. Its file holds what most state files hold: forgotten bank accounts, uncashed checks, insurance payments, utility refunds, the contents of safe-deposit boxes and other funds turned over to the state. No finder, locator, or service is required to file.
+Claims cost nothing. Missouri calls claims processing a public service of the State Treasurer's office, free to the owner. The office of the [Illinois Treasurer](https://www.illinoistreasurer.gov/Individuals/Unclaimed_Property) offers to help you look for your money and claim it without charge. It lists what its file holds, the way most states do: forgotten bank accounts, uncashed checks, insurance payments, utility refunds, the contents of safe-deposit boxes and other funds turned over to the state. No finder, locator, or service is required to file.
 
 What a claim asks for is proof that you are the person named. Missouri's process is typical: many owners can file online, and everyone else is sent a claim form, with instructions on the documents needed to show they are the rightful owner. Identity documents and something tying you to the old address are the usual core of that.
 

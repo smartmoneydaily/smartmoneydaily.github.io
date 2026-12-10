@@ -134,13 +134,13 @@ Set the renewal quote beside the outside offer below, at the same balance and th
 
 ## Common questions
 
-**Does the bank have to tell me the renewal rate before the CD renews?** Not necessarily. Section 1030.5(b)(1) permits a notice that carries no rates, only a statement that they have not been set, the date they will be, and a phone number to call, and the commentary accepts a date as late as the maturity date printed on the notice itself. The obligation is to give a way to find out, not to quote a number in advance.
+**Does the bank have to tell me the renewal rate before the CD renews?** Not necessarily. Section 1030.5(b)(1) permits a notice that says the rates have not been set, gives the date they will be, and lists a phone number to call, and the commentary accepts a date as late as the maturity date printed on the notice itself. The obligation is to give a way to find out, not to quote a number in advance.
 
 **What happens if the grace period closes before I act?** The deposit is committed to the new term at the new rate, and withdrawing triggers the early withdrawal penalty disclosed under 1030.4(b)(6)(ii). Because most penalties are expressed in days of interest on the account's own rate, a penalty calculated on a low renewal rate is small in dollars, and the break-even frequently still favors moving.
 
 **Is a grace period required by law?** No. Section 1030.4(b)(6)(iv) requires the bank to state whether one is provided and how long it runs, and Appendix B supplies a model clause for accounts that offer none. Regulation D's footnote 1(f) permits, without requiring, a penalty-free withdrawal in the ten days after a specified maturity date on a contract that renews automatically.
 
-**Does the money earn interest during the grace period?** The commentary does not require interest after maturity, and under the disclosure rules a bank offering a grace period does not have to disclose whether it pays interest on money withdrawn during that period. It is a question for the institution, and the answer is not standard across banks.
+**Does the money earn interest during the grace period?** The commentary says interest is not required after maturity, and under the disclosure rules a bank offering a grace period does not have to disclose whether it pays interest on money withdrawn during that period. It is a question for the institution, and the answer is not standard across banks.
 
 **Can a renewal change the penalty or the fees, not just the rate?** Yes. For maturities of one year or less, 1030.5(b)(2)(ii)(C) requires the notice to disclose any way the new account's terms differ, measured against the 1030.4(b) disclosures for the old one. Above a year, 1030.5(b)(1) requires the full set of account disclosures for the new account, penalty included.
 

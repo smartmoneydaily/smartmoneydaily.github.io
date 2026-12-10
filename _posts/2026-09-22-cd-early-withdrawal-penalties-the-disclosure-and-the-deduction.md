@@ -26,7 +26,7 @@ The content list at 1030.4(b) names what the disclosures must contain, to the ex
 - **(b)(6)(iii) Withdrawal of interest prior to maturity.** When interest compounds during the term and can be taken out before maturity, a statement that the annual percentage yield assumes the interest stays on deposit until maturity and that withdrawing it will lower earnings.
 - **(b)(6)(iv) Renewal policies.** Whether the account renews automatically at maturity. If it does, whether a grace period is provided and, if one is, how long it lasts.
 
-The calculation is the operative requirement; under the [official interpretations](https://www.consumerfinance.gov/rules-policy/regulations/1030/Interp-4/), the word "penalty" need not appear. A bank may use it to describe the interest a consumer can lose by pulling funds out of a time account early, but it doesn't have to. The penalty itself can take three forms:
+The calculation is the operative requirement; under the [official interpretations](https://www.consumerfinance.gov/rules-policy/regulations/1030/Interp-4/), the word "penalty" need not appear. A bank may use it to describe the interest a consumer can lose by pulling funds out of a time account early, but it doesn't have to. The interpretations list three forms it can take:
 
 1. Monetary penalties, such as a flat $10.00, or seven days' interest plus interest that has accrued but not yet been credited.
 2. Adverse changes to terms, such as a lower interest rate, annual percentage yield or compounding frequency on the funds left on deposit.

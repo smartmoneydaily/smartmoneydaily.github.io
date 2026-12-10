@@ -130,7 +130,7 @@ The couple's figure needs care. Medicare.gov ties the $2,400 to your own out-of-
 
 **The cap is an upper limit.** Holding $2,400 for the person in the second example ties up $1,425 more than their covered drugs cost ($2,400 − $975). Some households keep the full cap as a buffer against a new diagnosis; others hold their estimate plus a margin. Because the deductible and cap run on the calendar year, the need also returns each January for anyone on long-term medications.
 
-**Premiums need their own line.** There are four ways to pay them: automatic deduction from checking or savings, a credit or debit card (fees may apply), a monthly bill, or withholding from Social Security. It may be up to 3 months before Social Security withholding starts, and if it begins a month or two after you join a plan, you get a bill for the months that weren't withheld, so leave room for catch-up payments when you join a new plan.
+**Premiums need their own line.** Medicare.gov lists four ways to pay them: automatic deduction from checking or savings, a credit or debit card (fees may apply), a monthly bill, or withholding from Social Security. It may be up to 3 months before Social Security withholding starts, and if it begins a month or two after you join a plan, you get a bill for the months that weren't withheld, so leave room for catch-up payments when you join a new plan.
 
 For people with limited income and savings, Extra Help and the Medicare Savings Programs change the arithmetic; the Medicare Savings Programs resource limit is covered in [Medicare Savings Programs: The $9,950 Resource Limit and What Counts](/2026/10/06/medicare-savings-programs-the-9950-resource-limit-and-what-counts/). On the drug side alone, CMS's Table V-2 shows that for 2027, Extra Help enrollees in the group CMS calls category code 1 (non-institutionalized full-benefit dual eligible beneficiaries with incomes between 100% and 150% of the federal poverty level, plus full-subsidy beneficiaries who are not full-benefit dual eligibles) have a $0 deductible, and until they reach the out-of-pocket threshold their maximum copayments are $5.80 for a generic or preferred multi-source drug and $14.40 for other drugs.
 
@@ -185,7 +185,7 @@ What the comparison shows:
 
 - **The year's total does not change.** Both columns add up to $2,400. The program moves payments later; it does not shrink them.
 - **January cash need falls from $775 to $200.** For a household whose savings are thin at the start of the year, that is the main benefit.
-- **Bills rise after the first month.** Future payments might go up when you fill a new prescription or refill an existing one, because fewer months are left to spread the remaining balance over. Here the bill drops to $75 in February, then climbs to $261.41 by August and stays at about that level through December, after the pharmacy cost would have dropped to $0.
+- **Bills rise after the first month.** Medicare's page warns that future payments might go up when you fill a new prescription or refill an existing one, because fewer months are left to spread the remaining balance over. Here the bill drops to $75 in February, then climbs to $261.41 by August and stays at about that level through December, after the pharmacy cost would have dropped to $0.
 
 For the $150-a-month drug, the first-month comparison goes the other way: $150 in costs is less than the $200 maximum, so the January bill is the full $150. The bill then falls to $13.64 in February and climbs every month to about $156.59 in December, still $975 for the year. Those late-year bills are why Medicare.gov lists low yearly costs and costs that are the same each month among the situations where the option may not be the best choice.
 
@@ -235,7 +235,7 @@ Medicare.gov ties the threshold to your own out-of-pocket spending on covered Pa
 
 **Does the Medicare Prescription Payment Plan lower what I pay?**
 
-No. It might make monthly expenses easier to manage, but it won't save you money or reduce your drug costs. It replaces pharmacy payments with a monthly bill from your plan, at no cost and with no interest or fees even on late payments. The yearly total stays the same, but the timing changes, which can help when costs are high early in the year. If you miss a payment and don't pay by the date in the reminder, you are removed from the program and still owe the balance.
+No. Medicare.gov says it might make monthly expenses easier to manage, but it won't save you money or reduce your drug costs. It replaces pharmacy payments with a monthly bill from your plan, at no cost and with no interest or fees even on late payments. The yearly total stays the same, but the timing changes, which can help when costs are high early in the year. If you miss a payment and don't pay by the date in the reminder, you are removed from the program and still owe the balance.
 
 **If I switch plans during Open Enrollment, does my payment plan participation carry over?**
 

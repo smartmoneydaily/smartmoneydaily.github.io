@@ -52,7 +52,7 @@ Three limits in the releases matter for households.
 
 **Payments that were due before the window stay late.** The February deadline is for individuals who held a valid extension to file their 2025 individual income tax return. The tax payments tied to those 2025 returns are a different matter: they were due April 15, 2026, so the releases leave them out of this relief. A household on extension can file its 2025 return as late as Feb. 8 in Florida or Feb. 4 in Alabama, but tax it still owes for 2025 has been accruing interest and penalties since April 15, and the relief doesn't stop that.
 
-**Existing payment plans keep running.** Taxpayers on an installment agreement or payment plan will keep getting reminder notices, and direct debits will keep coming out. A payment missed during the postponement period won't put an installment agreement into default, but the normal interest and late-payment penalty charges keep building over that same stretch. Anyone who wants a debit from a checking or savings account stopped is told to ask the IRS or their bank for help.
+**Existing payment plans keep running.** Taxpayers on an installment agreement or payment plan will keep getting reminder notices, and direct debits will keep coming out. A payment missed during the postponement period won't put an installment agreement into default, the releases say, but the normal interest and late-payment penalty charges keep building over that same stretch. Anyone who wants a debit from a checking or savings account stopped is told to ask the IRS or their bank for help.
 
 **Information returns get no extra time.** The extra time to file and pay doesn't reach employment or excise tax deposits, Forms 1042-S, 3921, 3922 or 8027, or the information returns in the W-2, 1094, 1095, 1097, 1098 or 1099 series. The only exception is an act that Rev. Proc. 2018-58 lists specifically. Banks and credit unions in the covered counties get no extra time under this relief for the Forms 1099-INT that report 2026 interest to depositors.
 
@@ -105,7 +105,7 @@ If a major disaster is declared later, these rules would apply:
 - **Repayment.** The money can be put back in an eligible plan or IRA within three years, beginning the day after it was received, and is then treated as a direct trustee-to-trustee transfer.
 - **Plan loans.** An employer may raise the loan limit to the full vested balance, capped at $100,000 less any plan loans the person already has outstanding, and may allow up to an extra year to repay certain loans.
 
-Employers aren't required to offer these distributions or loan changes. If an employer doesn't treat a payout as a qualified disaster recovery distribution, a qualified individual can still treat it as one on their federal income tax return, as long as the distribution meets the requirements.
+Employers aren't required to offer these distributions or loan changes. If an employer doesn't treat a payout as a qualified disaster recovery distribution, the FAQs say, a qualified individual can still treat it as one on their federal income tax return, as long as the distribution meets the requirements.
 
 Because the window runs from the first day of the incident period, a distribution taken before a major disaster declaration could later qualify, if the declaration's incident period covers it and the person meets the other conditions. A major disaster declaration would set its own incident period, though, and nothing in FEMA's current records shows whether one will be issued.
 
@@ -157,7 +157,7 @@ The FBAR, the foreign account report filed with FinCEN rather than the IRS, had 
 
 The Disaster Related Extension of Deadlines Act, Public Law 119-64, approved Dec. 26, 2025, created Section 7508A(f). For purposes of section 6511(b)(2)(A), any period that Section 7508A disregards in counting the time to file a tax return is now treated as an extension of the time to file that return. Section 6511(b)(2)(A) is the lookback rule that limits how much tax a refund claim can recover, and the change applies to claims filed after Dec. 26, 2025. The IRS FAQs put it in plainer terms: when a federally declared disaster gives you extra time to file and pay, that extra time also lengthens the period you have to claim a refund.
 
-For records lost in the storm, the IRS will waive its usual fees when affected taxpayers ask for copies of returns they filed earlier. The request should carry the declaration number in bold letters at the top of [Form 4506](https://www.irs.gov/pub/irs-pdf/f4506.pdf) or Form 4506-T: 3655-EM for Florida and AL-0017-DR for Alabama. The usual fee on the April 2025 revision of Form 4506 is $30 for each return requested, and the IRS FAQs say expedited transcripts are free through the disaster hotline, 866-562-5227.
+For records lost in the storm, the IRS will waive its usual fees when affected taxpayers ask for copies of returns they filed earlier. The releases tell taxpayers to write the declaration number in bold letters at the top of [Form 4506](https://www.irs.gov/pub/irs-pdf/f4506.pdf) or Form 4506-T: 3655-EM for Florida and AL-0017-DR for Alabama. The usual fee on the April 2025 revision of Form 4506 is $30 for each return requested, and the IRS FAQs say expedited transcripts are free through the disaster hotline, 866-562-5227.
 
 ## Dates in order
 

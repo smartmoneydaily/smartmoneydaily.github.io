@@ -55,7 +55,7 @@ The second point comes with a qualification, shown in the examples below. Items 
 
 ## MAGI: the number that decides whether you owe it
 
-For most people, MAGI for the NIIT is simply adjusted gross income. If you haven't excluded any foreign earned income, your MAGI is generally the same as your regular AGI. On Form 8960 itself, if you don't own interests in certain foreign corporations or funds and don't use Form 2555 to exclude foreign earned income, you enter your AGI from Form 1040 or 1040-SR on line 13.
+For most people, MAGI for the NIIT is simply adjusted gross income. If you haven't excluded any foreign earned income, your MAGI is generally the same as your regular AGI. The Form 8960 instructions say that if you don't own interests in certain foreign corporations or funds and don't use Form 2555 to exclude foreign earned income, the figure on line 13 of Form 8960 is your AGI from Form 1040 or 1040-SR.
 
 People who use the foreign earned income exclusion add the excluded amount back, with an adjustment for related deductions. That is relevant to Americans abroad who keep savings in foreign banks, a group we covered in [Foreign Savings Accounts and the Oct. 15 FBAR Deadline: The $10,000 Test](/2026/10/14/foreign-savings-accounts-and-the-oct-15-fbar-deadline-the-10000-test/).
 
@@ -131,9 +131,9 @@ The same logic runs the other way for anything that lowers AGI. Pre-tax 401(k) e
 
 **Married filing separately.** The threshold for married filing separately is $125,000, half of the joint figure. Which spouse reports the interest isn't decided by the account title alone. For property held jointly, local law determines each person's share of the interest or dividends the property produces (Publication 550), and community property states have their own rules for splitting income between spouses.
 
-**A child's interest reported on your return.** If you elect to report a child's interest on your own return with Form 8814, the net investment income included on your Form 1040 because of Form 8814 counts in calculating your net investment income. Amounts excluded from your return under Form 8814's own thresholds don't count. Our article on [Savings Accounts for Kids: Custodial Rules and the Kiddie Tax](/2026/09/17/savings-accounts-for-kids-custodial-rules-and-the-kiddie-tax/) covers Form 8814 itself.
+**A child's interest reported on your return.** If you elect to report a child's interest on your own return with Form 8814, the IRS Q&A says the net investment income included on your Form 1040 because of Form 8814 counts in calculating your net investment income. Amounts excluded from your return under Form 8814's own thresholds don't count. Our article on [Savings Accounts for Kids: Custodial Rules and the Kiddie Tax](/2026/09/17/savings-accounts-for-kids-custodial-rules-and-the-kiddie-tax/) covers Form 8814 itself.
 
-**Foreign tax credits don't reduce it.** For savers with accounts abroad, foreign income tax credits can be used only against the tax imposed by chapter 1 of the Code, so they can't reduce your NIIT liability.
+**Foreign tax credits don't reduce it.** For savers with accounts abroad, the IRS Q&A says foreign income tax credits can be used only against tax under chapter 1 of the Code, so they can't reduce your NIIT liability.
 
 **Investment expenses.** Net investment income is gross investment income minus deductions "properly allocable" to it. The older IRS Q&A lists examples that include investment advisory and brokerage fees and tax preparation fees, but under the current Form 8960 instructions, miscellaneous investment expenses are generally no longer deductible, and P.L. 119-21 made that disallowance permanent. Deductions that can still apply include investment interest expense and, for taxpayers who itemize, the share of state, local and foreign income taxes attributable to net investment income, subject to the limits in the instructions. (If you took a credit for any portion of the foreign income taxes paid for the tax year, you can't deduct any of them.) One adjustment matters directly to savers and doesn't depend on itemizing: the early withdrawal penalty from Schedule 1 (Form 1040), line 18, is reported on Form 8960, line 10, and reduces net investment income. Beyond that, a saver whose investment income is all bank interest may have little to subtract.
 
@@ -168,9 +168,9 @@ This matters for trusts that file their own returns and keep their income. Some 
 
 ## Paying it: withholding and estimated tax
 
-The NIIT doesn't have to be withheld from your pay, but you may request that extra income tax be withheld from your wages.
+The IRS Q&A says the NIIT doesn't have to be withheld from your pay, but you may request that extra income tax be withheld from your wages.
 
-The tax is part of the estimated tax rules. To avoid certain penalties, you may need to increase your income tax withholding or estimated tax payments to cover any extra liability from the NIIT (see Publication 505).
+The tax is part of the estimated tax rules. Topic 559 adds that to avoid certain penalties, you may need to increase your income tax withholding or estimated tax payments to cover any extra liability from the NIIT, and it points to Publication 505.
 
 In practice, the NIIT is one more piece of the total tax that the estimated tax rules measure. January 15, 2027 is the last regular estimated payment date for 2026. Whether earlier installments were also needed depends on withholding, the safe harbors and when during the year the income came in. We walked through the $1,000 underpayment test in [Savings Interest and the Jan. 15, 2027 Estimated Tax: The $1,000 Test](/2026/10/07/savings-interest-and-the-jan-15-2027-estimated-tax-the-1000-test/).
 

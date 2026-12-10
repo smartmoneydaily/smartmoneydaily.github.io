@@ -28,7 +28,7 @@ That total is often called provisional income, and this article uses the term as
 
 On a joint return, both spouses' income counts even when only one of them gets benefits: you must add your spouse's income to yours when you work out whether any of your benefits are taxable, even if your spouse received none. A working spouse's wages and the interest on a [joint savings account](/2026/09/30/joint-savings-account-one-1099-int-who-reports-the-interest-and-how/) land in the same total.
 
-The benefit figure you halve is the net amount in box 5 of Form SSA-1099, which should arrive by early February for the benefits paid in the prior calendar year. Box 5 is not the deposit that reaches your bank. It is box 3, gross benefits, minus box 4, repayments. Publication 915 lists items you shouldn't subtract from box 5, and Medicare premiums deducted from your benefits are first on that list. Supplemental Security Income (SSI) stays out of the test entirely, because SSI payments aren't taxable and don't count as Social Security benefits.
+The benefit figure you halve is the net amount in box 5 of Form SSA-1099, which Tax Topic 423 says should arrive by early February, covering the benefits paid during the previous calendar year. Box 5 is not the deposit that reaches your bank. It is box 3, gross benefits, minus box 4, repayments. Publication 915 lists items that must not be subtracted from box 5, and Medicare premiums deducted from your benefits are first on that list. Supplemental Security Income (SSI) stays out of the test entirely, because SSI payments aren't taxable and don't count as Social Security benefits.
 
 ## Where savings interest enters the worksheet
 
