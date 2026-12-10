@@ -11,9 +11,9 @@ tags: [savings, inflation, cpi, real-return, tips, treasury-bills, i-bonds, fdic
 
 Consumer prices rose 0.4% in October on a seasonally adjusted basis, after a 0.6% rise in September. The number most people look for next, the change from a year earlier, isn't in the release. Table A has a dash where the all-items 12-month figure would normally be.
 
-The year-ago month is missing. "BLS did not collect survey data for October 2025 because of a lapse in appropriations," the Bureau of Labor Statistics says in the [October 2026 CPI release](https://www.bls.gov/news.release/archives/cpi_11102026.htm), published Nov. 10, and it "cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable." That includes the all-items index, the index without food and energy, food, energy and shelter.
+The year-ago month is missing. According to the Bureau of Labor Statistics' [October 2026 CPI release](https://www.bls.gov/news.release/archives/cpi_11102026.htm), published Nov. 10, a lapse in appropriations kept BLS from collecting survey data for October 2025, so it cannot publish 12-month percent changes for October 2026 for any index that lacks October 2025 data. That includes the all-items index, the index without food and energy, food, energy and shelter.
 
-There are two published ways to stand in for the missing month, and when I run the numbers they don't land in the same place. Measured from Treasury's substitute for October 2025, the index value it uses for TIPS, prices rose 3.7%. Measured from an estimate built with the approach BLS describes for missing data, they rose 4.0%. Both are my unofficial calculations, not BLS figures. September's official rate, the last one available, was 3.7%.
+There are two published ways to stand in for the missing month, and when I run the numbers they don't land in the same place. Measured from Treasury's substitute for October 2025, the index value it uses for TIPS, prices rose 3.7%. Measured from an estimate built with BLS's published method for missing data, they rose 4.0%. Both are my unofficial calculations, not BLS figures. September's official rate, the last one available, was 3.7%.
 
 If you're checking whether a 4% savings rate keeps up with prices, that gap decides it. Against 3.7% it's ahead by about a third of a point. Against 4.0% it roughly breaks even.
 
@@ -32,7 +32,7 @@ Gasoline is one index that does have an October 2025 value, so its 12-month chan
 
 ## Applying the BLS method gives about 4.0%
 
-The release points readers to a BLS fact sheet on [approximating missing data](https://www.bls.gov/cpi/factsheets/approximating-missing-data.htm). It's written for situations like a contract that calls for an index value that wasn't published: "If all parties agree, the missing data point can be approximated by taking the geometric mean of the index values." In practice you multiply the index for the month before by the index for the month after and take the square root.
+The release points readers to a BLS fact sheet on [approximating missing data](https://www.bls.gov/cpi/factsheets/approximating-missing-data.htm). It's written for situations like a contract that calls for an index value that wasn't published. When all parties agree, the missing value can be estimated as the geometric mean of the index values around it. In practice you multiply the index for the month before by the index for the month after and take the square root.
 
 Applied to the unadjusted all-items CPI-U, using values from the [BLS data series](https://data.bls.gov/timeseries/CUUR0000SA0), September 2025 was 324.800 and November 2025 was 324.122. Their geometric mean is 324.461. October 2026 came in at 337.511, which is 4.0% above that estimate.
 
@@ -46,25 +46,25 @@ The same steps work for the other indexes that lost their 12-month figure. These
 | Shelter | 418.598 | 418.593 | 418.595 | 432.745 | 3.4% |
 | Energy | 283.589 | 279.588 | 281.581 | 340.061 | 20.8% |
 
-BLS is plain about what these are. "Data calculated in this way cannot be interpreted as official CPI series," the fact sheet says, and "Percent changes based on approximated data should also be considered as unofficial estimates." It also warns that when the index moves around a lot between months, "less confidence should be placed in estimates for the missing months." Energy is the clearest case here. It dropped from 283.589 to 279.588 between September and November 2025, and the method just picks a point between the two.
+The fact sheet says these are not official numbers. Data calculated this way can't be interpreted as official CPI series, and percent changes based on approximated data are unofficial estimates as well. When an index moves around a lot between months, estimates for the missing months deserve less confidence. Energy is the clearest case here. It dropped from 283.589 to 279.588 between September and November 2025, and the method just picks a point between the two.
 
-Even with that caveat, energy stands out. The estimates put prices without food and energy up about 2.8%, food about 3.0% and shelter about 3.4%, while energy comes out near 20.8%. The table doesn't weight the categories, so it can't say how much each one added to the all-items figure.
+Even with that caveat, energy stands out. The estimates put prices without food and energy up about 2.8%, food about 3.0% and shelter about 3.4%, while energy comes out near 20.8%. The table doesn't weight the categories, so it can't show how much each one added to the all-items figure.
 
 ## Treasury picked a different October 2025 a year ago
 
-TIPS payments couldn't wait for a number BLS was never going to publish. Treasury's rules for the bonds, the Uniform Offering Circular in [Appendix B to 31 CFR Part 356](https://www.law.cornell.edu/cfr/text/31/appendix-B_to_part_356), cover this: "If the CPI for a particular month is not reported by the last day of the following month, we will announce an index number based on the last available twelve-month change in the CPI."
+TIPS payments couldn't wait for a number BLS was never going to publish. Treasury's rules for the bonds, the Uniform Offering Circular in [Appendix B to 31 CFR Part 356](https://www.law.cornell.edu/cfr/text/31/appendix-B_to_part_356), cover this. If a month's CPI hasn't been reported by the last day of the next month, Treasury will announce an index number based on the most recent twelve-month change in the CPI.
 
-On Nov. 26, 2025, Treasury [announced](https://home.treasury.gov/news/press-releases/sb0324) that "the index number for October 2025 is 325.604" and that it "will not replace this index number even if BLS subsequently reports actual CPI for October 2025."
+On Nov. 26, 2025, Treasury [announced](https://home.treasury.gov/news/press-releases/sb0324) an October 2025 index number of 325.604, one it will not replace even if BLS later reports actual CPI for October 2025.
 
 The formula carries the latest 12-month pace forward by one month. The CPI-U rose 3.0% from September 2024 (315.301) to September 2025 (324.800), so Treasury's October value is 324.800 multiplied by the twelfth root of the ratio 324.800/315.301. That gives 325.604, about a quarter of a percent above September. Then November 2025 came in at 324.122, below both September and Treasury's figure.
 
-So the two substitutes start from different places. Treasury's 325.604 is 1.143 points higher than the geometric mean of 324.461, and that alone explains the gap: October 2026 is 3.66% above Treasury's number and 4.02% above the BLS-method estimate.
+So the two substitutes start from different places. Treasury's 325.604 is 1.143 points higher than the geometric mean of 324.461, and that alone accounts for the gap: October 2026 is 3.66% above Treasury's number and 4.02% above the BLS-method estimate.
 
-For TIPS holders, Treasury's number is the one that counts. The circular says "The Ref CPI for the first day of any calendar month is the CPI for the third preceding calendar month." That made 325.604 the reference value for Jan. 1, 2026, and October 2026's 337.511 becomes the reference value for Jan. 1, 2027. Between those two dates the inflation adjustment on TIPS principal comes to 3.66%.
+For TIPS holders, Treasury's number is the one that counts. The Ref CPI that TIPS use for the first day of each calendar month is the CPI for the third calendar month before it. That made 325.604 the reference value for Jan. 1, 2026, and October 2026's 337.511 becomes the reference value for Jan. 1, 2027. Between those two dates the inflation adjustment on TIPS principal comes to 3.66%.
 
 ## How savings rates look against both numbers
 
-In the [FDIC's national rates](https://www.fdic.gov/national-rates-and-rate-caps) published October 19, 2026, which use rates available at the end of September and weight each institution's rate by its share of domestic deposits, the averages were 0.38% for savings, 0.63% for money market accounts and 1.76% for 12-month CDs. Individual accounts can pay much more or less than those averages. On Nov. 10, the day of the CPI release, Treasury's [daily bill rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026) put the coupon-equivalent yield at 4.22% for 13-week bills, 4.41% for 26-week bills and 4.54% for 52-week bills. The 52-week figure was 4.37% the day before.
+The averages in the [FDIC's national rates](https://www.fdic.gov/national-rates-and-rate-caps) published October 19, 2026, were 0.38% for savings, 0.63% for money market accounts and 1.76% for 12-month CDs; those figures use rates available at the end of September and weight each institution's rate by its share of domestic deposits. Individual accounts can pay much more or less than those averages. On Nov. 10, the day of the CPI release, Treasury's [daily bill rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026) put the coupon-equivalent yield at 4.22% for 13-week bills, 4.41% for 26-week bills and 4.54% for 52-week bills. The 52-week figure was 4.37% the day before.
 
 Here's a rough comparison of each rate after inflation, figured as (1 + rate) divided by (1 + inflation), minus 1, using the unrounded inflation estimates. The bill yields are coupon-equivalent yields, an annualized figure that isn't quite the same as an APY, so treat that row as approximate.
 
@@ -92,7 +92,7 @@ The 2027 Social Security cost-of-living adjustment was already set from third-qu
 
 November 2025 is in the data, so the November 2026 report can show an official 12-month change again. BLS has it scheduled for Thursday, Dec. 10, at 8:30 a.m. Eastern.
 
-Contracts that adjust on the October CPI are a different problem. The fact sheet offers the geometric mean "if all parties agree," so what a lease or other agreement says about missing data matters more than either number above.
+Contracts that adjust on the October CPI are a different problem. The fact sheet offers the geometric mean "if all parties agree," so the missing-data terms in a lease or other agreement matter more than either number above.
 
 ## Further Reading
 

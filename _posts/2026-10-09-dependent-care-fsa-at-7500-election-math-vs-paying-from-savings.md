@@ -11,43 +11,43 @@ tags: [savings, dependent-care-fsa, child-care-credit, open-enrollment, flexible
 
 A parent with two kids in daycare is clicking through the 2027 open enrollment screens at work, sees a dependent care FSA box that will accept up to $7,500, and wonders whether to fill it or keep paying the daycare bill from savings and claim the child care credit at tax time. The short answer: under current federal law the dependent care exclusion is $7,500 ($3,750 if married filing separately) for tax years that begin after Dec. 31, 2025, which covers 2027 elections. But every excluded dollar also shrinks the $3,000 or $6,000 of expenses that can count toward the child and dependent care credit, whose top rate rose to 50% for 2026. For a family with care costs above $7,500 whose tax rates stay about the same either way, the choice usually comes down to two endpoints, all of the FSA or none of it, and the deciding number is the share of each excluded dollar that would otherwise go to tax. Unspent FSA money is generally lost, so the election should match care you are confident you will buy.
 
-The main rules here come from six official sources. [Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm) contains the statutory changes in Sec. 70404 and Sec. 70405. [Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b) explains how employers apply the new limit. The IRS page [Working Families Tax Cuts](https://www.irs.gov/newsroom/working-families-tax-cuts), which lists the law's tax provisions, summarizes the credit change. [Publication 503 (2025), Child and Dependent Care Expenses](https://www.irs.gov/publications/p503) sets out how FSA benefits interact with the credit. [Publication 969 (2025)](https://www.irs.gov/publications/p969) describes the use-it-or-lose-it rule, and [Revenue Procedure 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) gives the 2026 health FSA figures. The [Instructions for Form 2441 (2025)](https://www.irs.gov/instructions/i2441) and [Form W-4 (2026)](https://www.irs.gov/pub/irs-pdf/fw4.pdf) fill in details on credit limits, forfeitures and withholding. This is general education, not advice for any household; a tax professional or your benefits administrator can check your own situation.
+The main rules here come from six official sources. The statutory changes are Sec. 70404 and Sec. 70405 of [Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm). How employers apply the new limit is in [Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits](https://www.irs.gov/publications/p15b), and the credit change is on the IRS page [Working Families Tax Cuts](https://www.irs.gov/newsroom/working-families-tax-cuts), an overview of the law's tax provisions. The way FSA benefits interact with the credit comes from [Publication 503 (2025), Child and Dependent Care Expenses](https://www.irs.gov/publications/p503). The use-it-or-lose-it rule is in [Publication 969 (2025)](https://www.irs.gov/publications/p969), and the 2026 health FSA figures are in [Revenue Procedure 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). Details on credit limits, forfeitures and withholding come from the [Instructions for Form 2441 (2025)](https://www.irs.gov/instructions/i2441) and [Form W-4 (2026)](https://www.irs.gov/pub/irs-pdf/fw4.pdf). This is general education, not advice for any household; a tax professional or your benefits administrator can check your own situation.
 
 ## What changed: $5,000 became $7,500
 
-Sec. 70404 of Public Law 119-21 is short. It amends Section 129(a)(2)(A) of the Internal Revenue Code "by striking ``$5,000 ($2,500'' and inserting ``$7,500 ($3,750''." Its effective date reads: "The amendment made by this section shall apply to taxable years beginning after December 31, 2025."
+Sec. 70404 of Public Law 119-21 is short. It amends Section 129(a)(2)(A) of the Internal Revenue Code by replacing $5,000 with $7,500, and the $2,500 figure for married filing separately with $3,750. The change applies to taxable years beginning after December 31, 2025.
 
 That is the entire provision: no inflation adjustment and no end date. So under current law, the $7,500 figure that applies to 2026 also applies to 2027 benefits, the ones being elected now. Only a new act of Congress would change it; nothing in the section schedules a change.
 
-Publication 15-B confirms it: "For the 2026 tax year, the annual dependent care FSA limit was raised from $5,000 to $7,500 ($2,500 to $3,750 for married filing separately)." From the employee's side: "An employee can generally exclude from gross income up to $7,500 ($3,750 if married filing separately) of benefits received under a DCAP each year." DCAP means dependent care assistance program; a dependent care FSA funded by salary reduction is one kind.
+Publication 15-B reflects the same change for the 2026 tax year: the annual dependent care FSA limit went from $5,000 to $7,500, and from $2,500 to $3,750 for married filing separately. An employee can generally exclude from gross income up to $7,500 a year of benefits received under a DCAP, or $3,750 if married filing separately. DCAP means dependent care assistance program; a dependent care FSA funded by salary reduction is one kind.
 
-The exclusion also reaches beyond income tax. Publication 15-B's table of how fringe benefits are treated under employment taxes lists dependent care assistance as "Exempt" up to certain limits, "$7,500 ($3,750 for married employee filing separate return)." A footnote adds that the exemption "doesn't apply to certain highly compensated employees under a program that favors those employees." Higher earners can ask the plan administrator whether that applies.
+The exclusion also reaches beyond income tax. Publication 15-B's table of how fringe benefits are treated under employment taxes marks dependent care assistance "Exempt" up to $7,500 ($3,750 for a married employee filing a separate return). A footnote carves out certain highly compensated employees under a program that favors them. Higher earners can ask the plan administrator whether that applies.
 
 One caution: the Publication 503 edition cited here is for 2025, so its exclusion figure is the old $5,000. For 2026 and 2027 benefits, the statute and Publication 15-B (2026) carry $7,500.
 
 ## Who the money can pay for and the earned income cap
 
-A dependent care FSA covers the same kind of care that qualifies for the credit. Publication 15-B says the services "must be for a qualifying person's care and must be provided to allow the employee to work," requirements it calls "basically the same" as the credit's tests. Publication 503 defines the people covered: you may be able to claim the credit "if you pay someone to care for your dependent who is under age 13 or for your spouse or dependent who isn't able to care for themselves."
+A dependent care FSA covers the same kind of care that qualifies for the credit. The care has to be for a qualifying person and has to let the employee work, requirements Publication 15-B calls "basically the same" as the credit's tests. A qualifying person is your dependent under age 13, or your spouse or a dependent who isn't able to care for themselves, and paying someone to care for one of them is what may let you claim the credit.
 
-That age line drives election sizing. Publication 503's test is a child "who was under age 13 when the care was provided," so care after a 13th birthday does not count unless the child isn't able to care for themselves. Count the months of eligible care before you pick a dollar figure.
+That age line drives election sizing. The child must have been under age 13 when the care was provided, so care after a 13th birthday does not count unless the child isn't able to care for themselves. Count the months of eligible care before you pick a dollar figure.
 
 Two caps sit alongside the $7,500:
 
-**Earned income.** Publication 15-B says "the exclusion can't be more than the smaller of the earned income of either the employee or employee's spouse." In a two-earner household where one spouse works part time and earns less than $7,500 in the year, the lower earnings set the ceiling. Special rules for a spouse who is a student or unable to self-care are in Publication 503.
+**Earned income.** The exclusion is capped at the smaller of the employee's earned income and the spouse's earned income. In a two-earner household where one spouse works part time and earns less than $7,500 in the year, the lower earnings set the ceiling. Special rules for a spouse who is a student or unable to self-care are in Publication 503.
 
-**Your actual expenses and your plan's maximum.** Publication 503 lists the amount you can exclude as the smallest of five figures: the dependent care benefits you received, the qualified expenses you incurred, your earned income, your spouse's earned income, and the maximum your plan allows. Because the plan's own maximum is one of the five, the figure on your enrollment screen may be lower than $7,500.
+**Your actual expenses and your plan's maximum.** The amount you can exclude is the smallest of five figures: the dependent care benefits you received, the qualified expenses you incurred, your earned income, your spouse's earned income, and the maximum your plan allows. Because the plan's own maximum is one of the five, the figure on your enrollment screen may be lower than $7,500.
 
-Employer money counts too. Publication 503 says dependent care benefits include amounts your employer paid directly to you or your provider, the fair market value of employer-provided or sponsored daycare, and "Pre-tax contributions you made under a dependent care flexible spending arrangement." If your employer adds a contribution to the account, your own election plus the employer amount is what runs into the $7,500.
+Employer money counts too. Dependent care benefits include amounts your employer paid directly to you or your provider, the fair market value of employer-provided or sponsored daycare, and your own pre-tax contributions under a dependent care flexible spending arrangement. If your employer adds a contribution to the account, your own election plus the employer amount is what runs into the $7,500.
 
 Couples where both spouses are offered a dependent care FSA should coordinate before electing more than $7,500 between them; the Common questions section below covers why.
 
 ## The credit you trade away: the reduced dollar limit
 
-The credit and the FSA exclusion cover the same expenses, and the same dollar can't count twice. Publication 503 says excluded benefits are not included in your work-related expenses and they reduce the dollar limit: "If you received dependent care benefits that you exclude or deduct from your income, you must subtract that amount from the dollar limit that applies to you. Your reduced dollar limit is figured on Form 2441, Part III."
+The credit and the FSA exclusion cover the same expenses, and the same dollar can't count twice. Publication 503 handles the overlap in two ways: excluded benefits are left out of your work-related expenses, and any dependent care benefits you exclude or deduct must be subtracted from the dollar limit that applies to you. The result, your reduced dollar limit, is figured on Form 2441, Part III.
 
-The dollar limits themselves did not change. The IRS Working Families Tax Cuts page says that "the maximum qualifying expenses remain $3,000 for one qualifying individual and $6,000 for two or more qualifying individuals." Publication 503 frames the exclusion test this way: "the total amount you exclude or deduct must be less than the dollar limit for qualifying expenses (generally, $3,000 if you had one qualifying person or $6,000 if you had two or more qualifying persons) in order for you to claim a credit on the remaining amount."
+The dollar limits themselves did not change: $3,000 of qualifying expenses with one qualifying individual, $6,000 with two or more. To claim a credit on the remaining amount, the total you exclude or deduct must be less than the limit that applies to you.
 
-The 2025 publication adds that with two or more qualifying persons, the excluded amount "will always be less than the dollar limit because the total amount you can exclude or deduct is limited to $5,000." With the cap at $7,500, that no longer holds. A full $7,500 exclusion is larger than both the $3,000 and $6,000 limits, leaving no credit on the same expenses. Sec. 70405 did not change this; it rewrote only paragraph (2) of section 21(a), the "applicable percentage."
+For two or more qualifying persons, the 2025 publication says the excluded amount will always stay below the dollar limit, because no more than $5,000 can be excluded or deducted. With the cap at $7,500, that no longer holds. A full $7,500 exclusion is larger than both the $3,000 and $6,000 limits, leaving no credit on the same expenses. Sec. 70405 did not change this; it rewrote only paragraph (2) of section 21(a), the "applicable percentage."
 
 | Election (excluded benefits) | One qualifying person: credit limit left | Two or more: credit limit left |
 |---|---|---|
@@ -64,9 +64,9 @@ So a household that elects the full $7,500, spends it on qualifying care and exc
 
 ## How the 50% credit rate phases down
 
-The credit is a percentage of the expenses that survive the limits above. Sec. 70405 replaced the old percentage with a new formula for tax years beginning after Dec. 31, 2025. The statute reads: "the term `applicable percentage' means 50 percent-- ``(A) reduced (but not below 35 percent) by 1 percentage point for each $2,000 or fraction thereof by which the taxpayer's adjusted gross income for the taxable year exceeds $15,000, and ``(B) further reduced (but not below 20 percent) by 1 percentage point for each $2,000 ($4,000 in the case of a joint return) or fraction thereof by which the taxpayer's adjusted gross income for the taxable year exceeds $75,000 ($150,000 in the case of a joint return)."
+The credit is a percentage of the expenses that survive the limits above. Sec. 70405 replaced the old percentage with a new formula for tax years beginning after Dec. 31, 2025. The applicable percentage starts at 50 percent and comes down in two stages tied to adjusted gross income, 1 percentage point per step. The first stage cannot take it below 35 percent; the second, which begins at a higher income, cannot take it below 20 percent.
 
-The IRS Working Families Tax Cuts page summarizes it: "Beginning with tax year 2026, the maximum credit rate increases from 35% to 50% of qualifying expenses."
+For tax year 2026 onward, that raises the maximum credit rate from 35% to 50% of qualifying expenses.
 
 Read the formula in two stages:
 
@@ -125,7 +125,7 @@ At a 30% combined rate, the full $7,500 comes out $2,250 − $2,100 = $150 ahead
 
 The middle choice loses for a structural reason. Each election dollar up to $6,000 swaps 35 cents of credit for 30 cents of tax savings; only the dollars from $6,000 to $7,500 add value without costing credit.
 
-That makes the comparison a two-way test between no FSA and the full $7,500. The full election wins when $7,500 × combined rate is more than $2,100. Solving: $2,100 ÷ $7,500 = 0.28. A household with a combined rate above 28% comes out ahead with the full FSA; one below 28% comes out ahead with the credit alone. That test assumes the couple owes enough income tax to use the whole $2,100. The Credit Limit Worksheet in the Instructions for Form 2441 caps the credit at your tax from Form 1040 line 18, less certain other credits, and says that if that figure is "zero or less, stop; you can't take the credit." A household with little income tax gets less from the credit than the table shows.
+That makes the comparison a two-way test between no FSA and the full $7,500. The full election wins when $7,500 × combined rate is more than $2,100. Solving: $2,100 ÷ $7,500 = 0.28. A household with a combined rate above 28% comes out ahead with the full FSA; one below 28% comes out ahead with the credit alone. That test assumes the couple owes enough income tax to use the whole $2,100. The Credit Limit Worksheet in the Instructions for Form 2441 caps the credit at your tax from Form 1040 line 18, less certain other credits; if that figure is zero or less, no credit can be taken. A household with little income tax gets less from the credit than the table shows.
 
 | Illustrative combined rate | No FSA (credit only) | $5,000 election | $7,500 election |
 |---|---|---|---|
@@ -160,9 +160,9 @@ The comparison changes if care costs less. If this parent expected only $4,000 o
 
 ## Use-it-or-lose-it: sizing the election to care you will buy
 
-The tax math assumes every dollar you elect gets spent on qualifying care. Publication 969 describes the default for FSAs: "FSAs are generally 'use-it-or-lose-it' plans. This means that amounts in the account at the end of the plan year can't generally be carried over to the next year. However, the plan can provide for either a grace period or a carryover."
+The tax math assumes every dollar you elect gets spent on qualifying care. FSAs are generally use-it-or-lose-it plans under Publication 969: money still in the account when the plan year ends generally can't be carried over to the next year, although a plan may offer either a grace period or a carryover.
 
-The rest of that passage is written for health FSAs. Publication 969 says a plan "can provide for a grace period of up to 2 1/2 months after the end of the plan year" for "qualified medical expenses," and "Your employer isn't permitted to refund any part of the balance to you." The carryover option in Publication 15-B sits under the heading "'Use-or-lose' rule for health FSAs." Neither says a dependent care FSA can carry money into the next year. The Instructions for Form 2441 (2025) do address dependent care plans: "your employer may have permitted you to carry forward any unused amount from 2024 to use during a grace period in 2025," and Form 2441 asks for "Any amount you forfeited. You forfeited an amount if you didn't receive it because you didn't incur the expense." Whether your dependent care account has a grace period is set by your plan document, so check before you elect.
+The rest of that passage is written for health FSAs. The grace period a plan can offer there runs up to 2 1/2 months past the end of the plan year, for qualified medical expenses, and the employer may not refund any unused balance to you. The carryover option in Publication 15-B sits under the heading "'Use-or-lose' rule for health FSAs." Neither passage provides for a dependent care FSA to carry money into the next year. The Instructions for Form 2441 (2025) do address dependent care plans: an employer may have let you carry unused 2024 amounts forward to use during a grace period in 2025. Form 2441 also asks for any amount you forfeited, meaning money you didn't receive because you didn't incur the expense. Whether your dependent care account has a grace period is set by your plan document, so check before you elect.
 
 The same caution applies to timing. Publication 969's rule that you must be able to receive your full elected amount at any time during the coverage period appears in its health FSA section; it does not tell you how a dependent care account pays claims, so check your plan's reimbursement rules.
 
@@ -175,19 +175,19 @@ If the plan has no grace period that rescues it, the $1,500 is gone. Without tha
 
 At a 20% combined rate, each over-elected dollar risks four times what it can gain: $1,200 against $300. The ratio shrinks as the rate rises, but at any combined rate below 50% the possible loss is larger than the possible gain. That imbalance is why the election should follow care you are confident of, not care you might buy.
 
-Common reasons care spending falls short:
+Common reasons care spending falls short (the last three come from Publication 503):
 
 - **A child turns 13.** Care after the 13th birthday does not qualify unless the child isn't able to care for themselves.
 - **Free care replaces paid care.** A relative, a school program with no fee, or a schedule change can remove a bill.
-- **Care is not work-related.** Publication 503 says a babysitter while you go out to eat isn't normally work-related, and "The cost of sending your child to an overnight camp isn't considered a work-related expense."
-- **A forfeited deposit.** Publication 503 says "a forfeited deposit isn't for the care of a qualifying person if care isn't provided."
-- **Payments to the wrong relative.** Publication 503 says not to count amounts paid to someone you can claim as a dependent, to your child who was under age 19 at the end of the year, to a person who was your spouse at any time during the year, or to the parent of your qualifying person if that person is your child under 13.
+- **Care is not work-related.** A babysitter while you go out to eat isn't normally work-related. The cost of sending your child to an overnight camp isn't a work-related expense at all.
+- **A forfeited deposit.** A deposit you forfeit doesn't count as paying for a qualifying person's care if the care is never provided.
+- **Payments to the wrong relative.** Don't count amounts paid to someone you can claim as a dependent, to your child who was under age 19 at the end of the year, to a person who was your spouse at any time during the year, or to the parent of your qualifying person if that person is your child under 13.
 
 ## Paying from savings instead: cash flow and timing
 
 A family that skips the FSA pays the daycare bill from checking or savings and claims the credit on Form 2441 with its 2027 return, filed in 2028. That route has one clear advantage: no forfeiture risk. If care changes midyear, the cash simply stays in savings.
 
-The trade-off is timing. With an FSA, the election comes out of each paycheck before tax, so the tax effect shows up in pay during the year; Publication 503 notes that "Your salary may have been reduced to pay for these benefits." With the credit, the benefit for care paid in 2027 usually arrives when the 2027 return is filed and processed. One exception: Form W-4 (2026), Step 3, lets you include "other tax credits for which you are eligible" with your dependent credits, and says "Including these credits will increase your paycheck and reduce the amount of any refund you may receive when you file your tax return."
+The trade-off is timing. With an FSA, the election comes out of each paycheck before tax as a salary reduction, so the tax effect shows up in pay during the year. With the credit, the benefit for care paid in 2027 usually arrives when the 2027 return is filed and processed. One exception: Step 3 of Form W-4 (2026) lets you include other tax credits you are eligible for along with your dependent credits, which raises your paycheck and lowers any refund you may receive when you file.
 
 The per-paycheck cost of a full election depends on the pay schedule:
 
@@ -200,7 +200,7 @@ The per-paycheck cost of a full election depends on the pay schedule:
 
 Calculated as $7,500 divided by paychecks. Your plan may spread the election differently if you enroll midyear.
 
-Cash still has to be on hand in both cases. If your plan reimburses after you pay the provider and file a claim, you need enough in checking or savings to cover the gap. Under the credit route, unless you adjust withholding, you carry the full cost until the return is processed.
+Cash still has to be on hand in both cases. If your plan reimburses after you pay the provider and file a claim, you need enough in checking or savings to cover the gap. On the credit route, unless you adjust withholding, you carry the full cost until the return is processed.
 
 The interest effect is small next to the tax effect. Suppose, purely for illustration, a savings account pays 4%. In the two-child example, the credit route delivers $2,100 at filing instead of a $2,250 benefit spread across the year's paychecks. If withholding is not adjusted and the credit arrives about a year after the average dollar of care is paid, the forgone interest is $2,100 × 0.04 = $84. The combined-rate test and the forfeiture risk usually matter more.
 
@@ -210,7 +210,7 @@ Where savings matter most is as a buffer. For the $14,000 family, one month of c
 
 If your enrollment screen also offers a health FSA, it is a separate account with separate limits.
 
-Revenue Procedure 2025-32 states: "For taxable years beginning in 2026, the dollar limitation under § 125(i) on voluntary employee salary reductions for contributions to health flexible spending arrangements is $3,400. If the cafeteria plan permits the carryover of unused amounts, the maximum carryover amount is $680." Publication 15-B repeats it: "For plan years beginning in 2026, a cafeteria plan may not allow an employee to request salary reduction contributions for a health FSA in excess of $3,400."
+For taxable years beginning in 2026, Revenue Procedure 2025-32 sets the § 125(i) limit on voluntary employee salary reductions for health FSA contributions at $3,400, with a maximum carryover of $680 if the cafeteria plan permits carryovers of unused amounts. Publication 15-B applies the same $3,400 cap to plan years beginning in 2026: a cafeteria plan may not let an employee request more than that in salary reduction contributions to a health FSA.
 
 | Account | 2026 figure | 2027 figure | Grace period or carryover |
 |---|---|---|---|
@@ -220,9 +220,9 @@ Revenue Procedure 2025-32 states: "For taxable years beginning in 2026, the doll
 
 Sources: Public Law 119-21; Publication 15-B (2026); Revenue Procedure 2025-32; Publication 969 (2025).
 
-The 2027 health FSA numbers were not out when this post was checked: the IRS [news releases page](https://www.irs.gov/newsroom/news-releases-for-current-month), through IR-2026-119 on Oct. 2, 2026, includes no 2027 inflation adjustments. Publication 969 notes that a plan "may specify a lower dollar amount as the maximum carryover amount," so your plan's own figure is the one that applies. If enrollment closes before the IRS figures appear, use the number in your employer's materials.
+The 2027 health FSA numbers were not out when this post was checked: the IRS [news releases page](https://www.irs.gov/newsroom/news-releases-for-current-month), through IR-2026-119 on Oct. 2, 2026, includes no 2027 inflation adjustments. A plan may also set its own maximum carryover below the IRS figure, so your plan's number is the one that applies. If enrollment closes before the IRS figures appear, use the number in your employer's materials.
 
-Publication 969 adds that under a carryover plan, "any unused amounts in excess of the carryover amount are forfeited." The dependent care $7,500, by contrast, is written into the statute with no indexing, so it needs no annual IRS announcement.
+With a carryover plan, any unused amount above the carryover limit is forfeited. The dependent care $7,500, by contrast, is written into the statute with no indexing, so it needs no annual IRS announcement.
 
 ## An open enrollment checklist
 
@@ -243,23 +243,23 @@ Work through these before the enrollment window closes:
 
 **Is the $7,500 dependent care FSA limit also the limit for 2027?**
 
-Under current law, yes. Sec. 70404 of Public Law 119-21 changed the figure from $5,000 to $7,500 ($3,750 for married filing separately) for tax years beginning after Dec. 31, 2025. The section contains no inflation indexing and no end date, so the same amount applies to 2027. Your employer's plan can set a lower maximum, so check the enrollment screen.
+Yes, under current law. Sec. 70404 of Public Law 119-21 changed the figure from $5,000 to $7,500 ($3,750 for married filing separately) for tax years beginning after Dec. 31, 2025. The section contains no inflation indexing and no end date, so the same amount applies to 2027. Your employer's plan can set a lower maximum, so check the enrollment screen.
 
 **Can I use the dependent care FSA and still claim the child care credit?**
 
-Sometimes, but the two overlap. Publication 503 says excluded benefits reduce the $3,000 or $6,000 dollar limit for the credit, and a credit is possible only on whatever limit remains. A full $7,500 exclusion is larger than both limits, so it leaves no credit on the same expenses. A smaller election leaves a credit on the gap; under the assumptions in the examples above, that mix does not beat the better of the two full routes.
+Sometimes, but the two overlap. Excluded benefits reduce the $3,000 or $6,000 dollar limit for the credit, and a credit is possible only on whatever limit remains. A full $7,500 exclusion is larger than both limits, so it leaves no credit on the same expenses. A smaller election leaves a credit on the gap; under the assumptions in the examples above, that mix does not beat the better of the two full routes.
 
 **Does the 50% credit rate apply to most families?**
 
-Only at low incomes. Under Sec. 70405, the 50% rate falls 1 point for each $2,000 or fraction of AGI above $15,000, stopping at 35%, and then falls further above $75,000 of AGI ($150,000 on a joint return) until it reaches 20%. A married couple filing jointly with AGI between $45,000 and $150,000 lands at 35%. Above those levels the rate keeps dropping, which makes the FSA relatively more attractive.
+Only at low incomes. The 50% rate falls 1 point for each $2,000 or fraction of AGI above $15,000, stopping at 35%, and then falls further above $75,000 of AGI ($150,000 on a joint return) until it reaches 20%. A married couple filing jointly with AGI between $45,000 and $150,000 lands at 35%. Above those levels the rate keeps dropping, which makes the FSA relatively more attractive.
 
 **What happens to money left in my dependent care FSA at the end of the year?**
 
-Publication 969 describes FSAs as generally use-it-or-lose-it, with grace periods and carryovers allowed only if the plan provides them. The detailed grace period and carryover rules in Publication 969 and Publication 15-B are written for health FSAs. Check your dependent care plan's own terms for any grace period and the claim deadline, and size your election to care you are confident will happen.
+FSAs are generally use-it-or-lose-it, with grace periods and carryovers allowed only if the plan provides them. The detailed grace period and carryover rules in Publication 969 and Publication 15-B are written for health FSAs. Check your dependent care plan's own terms for any grace period and the claim deadline, and size your election to care you are confident will happen.
 
 **My spouse and I both have access to a dependent care FSA. Can we each elect $7,500?**
 
-The sources reviewed for this post do not describe $7,500 as a separate allowance for each working spouse. Benefits are totaled on Form 2441, Part III, and Publication 15-B says amounts an employer can't exclude are added to wages in boxes 1, 3 and 5 of Form W-2. Before electing more than $7,500 combined, check with both plan administrators or a tax professional.
+The sources reviewed for this post do not describe $7,500 as a separate allowance for each working spouse. Benefits are totaled on Form 2441, Part III, and amounts an employer can't exclude are added to wages in boxes 1, 3 and 5 of Form W-2 (Publication 15-B). Before electing more than $7,500 combined, check with both plan administrators or a tax professional.
 
 **What is the health FSA limit for 2027?**
 

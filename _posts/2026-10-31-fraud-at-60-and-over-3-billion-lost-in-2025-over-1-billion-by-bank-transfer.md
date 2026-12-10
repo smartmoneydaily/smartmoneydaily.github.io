@@ -11,7 +11,7 @@ tags: [savings, ftc, elder-fraud, consumer-sentinel, bank-impersonation-scams, b
 
 On Oct. 19, 2026, the Federal Trade Commission sent Congress its yearly report on fraud against older adults, *Protecting Older Consumers 2025–2026*. Drawing on reports filed with the FTC's Consumer Sentinel Network in 2025, it says people 60 and over reported losing more than $3 billion to fraud that year, up from about $2.4 billion in 2024 and about $600 million in 2020. Among the payment methods older adults named, bank transfers and payments carried the largest losses, $1,033 million, and cryptocurrency came second at $603 million. Credit and debit cards together accounted for $133 million.
 
-Scammers posing as businesses ranked third among fraud types by dollars lost to people 60 and over, and the costliest of them pretended to be banks. The report describes how those scams work: "These scams often work by convincing people that a security issue has put their accounts at risk. People report that they were directed to transfer money, mail cash, or deposit cash into Bitcoin ATMs to keep it 'safe.'"
+Scammers posing as businesses ranked third among fraud types by dollars lost to people 60 and over, and the costliest of them pretended to be banks. According to the report, these scams often work by persuading people that a security problem has put their accounts at risk. Victims then describe being told to transfer money, mail cash or put cash into Bitcoin ATMs to keep it "safe."
 
 This article is based on the FTC's [report](https://www.ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf) and its [Oct. 19 news release](https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults). Dollar amounts by year, age, fraud type, first contact and payment method come from the report's Figures 1, 2, 5, 6 and 7; the averages per report are this article's arithmetic from those charts. Reporting steps come from the FTC's consumer page [What To Do if You Were Scammed](https://consumer.ftc.gov/articles/what-do-if-you-were-scammed) and the Justice Department's [National Elder Fraud Hotline](https://ovc.ojp.gov/program/stop-elder-fraud/providing-help-restoring-hope) page. The figures come from reports people chose to file, not from a survey. This article describes them; it isn't legal or financial advice.
 
@@ -55,7 +55,7 @@ A footnote in the report sorts the 2025 loss reports into three sizes, and Figur
 | $10,000 to $100,000 | 22,655 | $781 million | about $34,000 |
 | Over $100,000 | 6,769 | $2.1 billion | roughly $310,000 |
 
-Spread across about 123,000 loss reports, $3 billion averages out to about $24,000 per report. The median is about $900. The two figures are that far apart because about three in four loss reports were under $10,000, while the six-figure reports, about 6% of the total, carried about 70% of the dollars. Controlling for population, the FTC says older adults were more than twice as likely as younger adults to report a six-figure loss, and these reports "were often about investment scams, romance scams, and scammers impersonating the FTC, banks, Publishers Clearing House, and Microsoft."
+Spread across about 123,000 loss reports, $3 billion averages out to about $24,000 per report. The median is about $900. The two figures are that far apart because about three in four loss reports were under $10,000, while the six-figure reports, about 6% of the total, carried about 70% of the dollars. Controlling for population, the FTC says older adults were more than twice as likely as younger adults to report a six-figure loss, and those reports often involved investment scams, romance scams, or scammers posing as the FTC, banks, Publishers Clearing House or Microsoft.
 
 ## The scams that cost the most
 
@@ -71,11 +71,11 @@ Figure 5 ranks fraud types by the dollars older adults reported losing. The last
 | Tech support scams | $126 million | -21% | 5,334 | about $24,000 |
 | Online shopping | $59 million | +22% | 31,116 | about $1,900 |
 
-Online shopping drew more loss reports from older adults than any other type and had the smallest average per report in the chart. Investment scams had the highest average, about $100,000 per report. People who lost money to them "often described being lured to fake cryptocurrency-investment platforms after being targeted on social media."
+Online shopping drew more loss reports from older adults than any other type and had the smallest average per report in the chart. Investment scams had the highest average, about $100,000 per report. People who lost money to them often said they had been targeted on social media and then lured to fake cryptocurrency-investment platforms.
 
 Government imposters were second by dollars, and the largest share of those losses came from people impersonating the FTC, the FBI and the Social Security Administration. Counting all ages, reported losses to scams impersonating those agencies were $161 million for the FTC, $144 million for SSA and $28 million for the FBI. Among reports that included an age, people 60 and over accounted for 92%, 85% and 75% of those losses.
 
-Business imposters came third, and among them, scams impersonating banks had the highest reported losses. The report also notes "an increasingly blurred line between government and business impersonation, with many scammers impersonating more than one entity in a single scam."
+Business imposters came third, and among them, scams impersonating banks had the highest reported losses. The report adds that the line between government and business impersonation is increasingly blurred, with many scammers posing as more than one organization in a single scam.
 
 ## How the money was paid
 
@@ -94,7 +94,7 @@ Figure 7 shows how older adults paid, measured by total dollars and by share of 
 | Debit card | $39 million | +27% | 15% |
 | Money order | $16 million | -10% | 1% |
 
-Since 2020, the report says, older adults' reported losses have grown more than tenfold on scams paid by bank transfer and more than twenty-sevenfold on scams paid with cryptocurrency. "The largest share of aggregated reported losses by older adults using bank transfers or cryptocurrency was on investment scams and scams impersonating well-known businesses, particularly banks and Microsoft."
+Since 2020, the report says, older adults' reported losses have grown more than tenfold on scams paid by bank transfer and more than twenty-sevenfold on scams paid with cryptocurrency. For both of those payment methods, the biggest share of older adults' combined reported losses went to investment scams and to scams impersonating well-known businesses, especially banks and Microsoft.
 
 Credit cards were the payment method in 28% of the loss reports in the chart and carried $94 million. Bank transfers appeared in 11% and carried $1,033 million. Because both shares come from the same pool of reports, the average bank-transfer loss works out to roughly 28 times the average credit-card loss ($1,033 million ÷ 11 against $94 million ÷ 28). Rounding in the chart means the true multiple could be somewhat higher or lower. The same arithmetic puts the average cash loss at about four times the average gift-card loss. Bank transfers, cash, wires and checks together come to about $1.5 billion, about 60% of the roughly $2.5 billion across the ten methods shown. That total is below $3 billion because the chart leaves out reports that named no payment method and methods people wrote in.
 
@@ -115,13 +115,13 @@ Figure 6 shows how the fraud first reached people 60 and over.
 
 Social media and phone calls average out to about the same loss per report, roughly $29,000, but their medians are $599 and $3,000. The report's breakdown by fraud type helps explain the gap. On social media, older adults most often lost money to online shopping scams (34% of those loss reports), while investment scams took 56% of the dollars. On phone calls, the most common loss reports were business impersonation (36%), government impersonation (26%) and prize, sweepstakes and lottery scams (15%), and government imposters took 41% of the dollars. People 80 and over reported much higher losses from phone calls than from any other contact method.
 
-Texts grew fastest: losses rose 61% from 2024 and the median rose 60%. The largest share of older adults' text loss reports, 31%, involved texts impersonating well-known businesses, "particularly Amazon, Apple, and banks." In the report's words, "These texts often look like account security alerts about suspicious activity or unauthorized purchases."
+Texts grew fastest: losses rose 61% from 2024 and the median rose 60%. The largest share of older adults' text loss reports, 31%, involved texts impersonating well-known businesses, "particularly Amazon, Apple, and banks." Such texts often look like account security alerts about suspicious activity or purchases the person never authorized.
 
 ## The "keep it safe" script
 
-The report spells the script out in its section on people who impersonate the FTC. These scammers "tell people their money is at risk due to a security issue or identity theft, and the FTC can help them." People are often "directed to 'protect' their money by mailing cash, handing cash to couriers, buying gift cards and sharing the codes, or depositing funds into Bitcoin ATM machines." The report says losses from these scams can involve hundreds of thousands of dollars and "can completely drain their life savings."
+The report spells the script out in its section on people who impersonate the FTC. The caller says the person's money is at risk because of a security problem or identity theft and that the FTC can help. The person is then often told to "protect" the money by mailing cash, handing cash to a courier, buying gift cards and passing along the codes, or putting money into a Bitcoin ATM. Losses from these scams can run to hundreds of thousands of dollars and can wipe out a person's life savings.
 
-It also describes how the scammers keep control. Older adults "describe harrowing experiences where scammers kept them on the phone for extended periods, directing them to their bank to withdraw cash, to retailers to buy gift cards, or to Bitcoin ATM machines to deposit cash. These scammers coach people on what to say to bank employees and tell people not to speak to friends or family members."
+It also describes how the scammers keep control. Older adults have told of harrowing experiences: kept on the phone for long stretches while the scammer sent them to their bank to withdraw cash, to stores to buy gift cards, or to Bitcoin ATMs to deposit cash. The scammers coach people on what to tell bank employees and warn them not to talk to friends or family.
 
 Two details in that description matter for anyone with money in a savings account. In the versions the report describes, the scammer gets the person to move the money: a cash withdrawal at the bank, a transfer, cash mailed or handed to a courier, or cash fed into a Bitcoin ATM. And the explanation given to a bank employee may be one the scammer supplied. Our earlier guide, [You Wired It Yourself: Why Regulation E Will Not Get That Money Back](/2026/09/27/you-wired-it-yourself-why-regulation-e-will-not-get-that-money-back/), looks at what federal rules cover when the account holder sent the money.
 

@@ -15,7 +15,7 @@ The figures come from two federal sources. The Centers for Medicare & Medicaid S
 
 ## The 2027 Part D numbers CMS has already set
 
-CMS updates the defined standard Part D benefit each year, and the 2027 figures are final. Table V-2 in Attachment V of the announcement lists both years side by side.
+CMS updates the defined standard Part D benefit each year, and the 2027 figures are final. Both years appear side by side in Table V-2 in Attachment V of the announcement.
 
 | Standard Part D benefit | 2026 | 2027 | Change |
 |---|---|---|---|
@@ -24,36 +24,36 @@ CMS updates the defined standard Part D benefit each year, and the 2027 figures 
 | Your share in the initial coverage stage | 25% | 25% | No change |
 | What you pay after reaching the threshold | $0 for covered Part D drugs | $0 for covered Part D drugs | No change |
 
-Medicare.gov's wording on the deductible is precise: "No Medicare drug plan may have a deductible more than $700 in 2027 ($615 in 2026), and some plans have no deductible." The $700 is a maximum; plans can set a lower deductible or none. The out-of-pocket threshold is a single number: $2,400 in 2027.
+The deductible figure is a ceiling: no Medicare drug plan may charge a deductible above $700 in 2027 ($615 in 2026). Plans can set a lower deductible, and some have none. The out-of-pocket threshold, by contrast, is a single number: $2,400 in 2027.
 
-The increases follow a fixed formula. The announcement says the 2027 deductible is updated "by multiplying the 2026 amount of $615 by the 2027 API and rounding to the nearest multiple of $5," and the out-of-pocket threshold is updated by multiplying the 2026 amount of $2,100 by the same factor "and rounding to the nearest multiple of $50." API stands for the annual percentage increase in average per capita aggregate expenditures for covered Part D drugs, as the announcement defines it, and Table V-1 puts the 2027 API at 13.65%.
+The increases follow a fixed formula in the announcement. The 2027 deductible is the 2026 amount of $615 multiplied by the 2027 API and rounded to the nearest multiple of $5. The out-of-pocket threshold is the 2026 amount of $2,100 multiplied by the same factor and rounded to the nearest multiple of $50. API is the annual percentage increase in average per capita aggregate expenditures for covered Part D drugs, and Table V-1 shows a 2027 API of 13.65%.
 
 You can check the result yourself:
 
 - Deductible: $615 × 1.1365 = about $698.95, which rounds to the nearest $5 as $700.
 - Out-of-pocket threshold: $2,100 × 1.1365 = about $2,386.65, which rounds to the nearest $50 as $2,400.
 
-CMS notes that its percentages are carried to more decimal places than the tables show, so a hand calculation may be off by a few cents, but the rounded results match. For savings planning, a reserve sized to the 2026 cap is now $300 short per person.
+CMS carries its percentages to more decimal places than the tables show, so a hand calculation may be off by a few cents, but the rounded results match. For savings planning, a reserve sized to the 2026 cap is now $300 short per person.
 
 ## How the three drug coverage stages work in 2027
 
-Medicare.gov says Medicare drug plans and Medicare Advantage Plans with drug coverage generally have three stages. The stages run on the calendar year, so knowing where the money goes in each one is what turns the $2,400 figure into a cash plan.
+Medicare drug plans and Medicare Advantage Plans with drug coverage generally have three stages. The stages run on the calendar year, so knowing where the money goes in each one is what turns the $2,400 figure into a cash plan.
 
-**Deductible stage.** "If your Medicare plan has a deductible, you pay all out-of-pocket costs until you reach the full deductible." In 2027 that can be as much as $700. CMS's Table V-6 shows cost sharing of 100% in this phase of the standard benefit. If your plan has no deductible, you skip this stage.
+**Deductible stage.** If your plan has a deductible, you pay all of your out-of-pocket costs until you have met it in full. In 2027 that can be as much as $700. CMS's Table V-6 shows cost sharing of 100% in this phase of the standard benefit. If your plan has no deductible, you skip this stage.
 
-**Initial coverage stage.** After the deductible, "you'll pay 25% of the cost as coinsurance for your generic and brand-name drugs until your out-of-pocket spending on covered Part D drugs reaches $2,100 in 2026 ($2,400 in 2027)." Medicare's page adds that this spending includes "certain payments made on your behalf, like through the Extra Help program." Then, in the page's words, "you'll automatically get 'catastrophic coverage.'"
+**Initial coverage stage.** After the deductible, you pay 25% coinsurance on the cost of generic and brand-name drugs, and that lasts until your out-of-pocket spending on covered Part D drugs hits $2,400 in 2027 ($2,100 in 2026). That spending includes certain payments made for you, such as through the Extra Help program. Reaching the threshold moves you into catastrophic coverage automatically.
 
-**Catastrophic coverage stage.** "You won't have to pay out-of-pocket for covered Part D drugs for the rest of the calendar year."
+**Catastrophic coverage stage.** For the rest of the calendar year, you pay nothing out of pocket for covered Part D drugs.
 
-Two details shape the cash flow. The deductible is the first part of the $2,400, not an extra charge on top of it. And the 25% share is the defined standard benefit; Medicare.gov says that, depending on the plan, you could pay a copayment (a fixed amount) or coinsurance (a percentage), so your plan's charges may look different. The $2,400 ceiling applies either way.
+Two details shape the cash flow. The deductible is the first part of the $2,400, not an extra charge on top of it. And the 25% share is the defined standard benefit; depending on the plan, you could pay a copayment (a fixed amount) or coinsurance (a percentage), so your plan's charges may look different. The $2,400 ceiling applies either way.
 
 How much in total drug costs does it take to reach the cap under the standard benefit? You pay the first $700 in full. The remaining $1,700 of out-of-pocket spending ($2,400 − $700) comes at 25%, which takes $1,700 ÷ 0.25 = $6,800 in further drug costs, for $7,500 in total. That is our calculation from the published parameters, not a CMS figure, and a plan with copays or a lower deductible reaches the cap on a different path.
 
-Your plan keeps the running count. Medicare.gov says the Explanation of Benefits you get the month after the pharmacy bills your plan shows "your coverage stage, and what counts toward your out-of-pocket costs and your total drug costs."
+Your plan keeps the running count. The Explanation of Benefits you get the month after the pharmacy bills your plan shows your coverage stage and what has counted so far toward both your out-of-pocket costs and your total drug costs.
 
 ## What the $2,400 cap covers and what it leaves out
 
-The $2,400 limit is narrower than "everything I spend on prescriptions." Medicare.gov ties it to "out-of-pocket spending on covered Part D drugs."
+The $2,400 limit does not cover everything you spend on prescriptions. It applies to out-of-pocket spending on covered Part D drugs.
 
 | Cost | Counts toward the 2027 $2,400 cap? | What it means for the reserve |
 |---|---|---|
@@ -63,13 +63,13 @@ The $2,400 limit is narrower than "everything I spend on prescriptions." Medicar
 | Monthly plan premium | No, it is a separate charge | Budget it in addition to the $2,400 |
 | Drugs your plan doesn't cover | Not under the cap, which applies to covered Part D drugs | Planned and paid outside the $2,400 |
 
-**Premiums.** Medicare.gov defines the premium as "a monthly amount you pay for coverage, whether you get covered drugs or not." It depends on the plan you choose, and "you may have to pay more, depending on your income." 2027 plan premiums and income-related amounts were not on the pages reviewed for this article, so budget with the premium your chosen plan shows, times 12.
+**Premiums.** The premium is a monthly charge for coverage, and you owe it whether or not you get any covered drugs. It depends on the plan you choose, and you may have to pay more depending on your income. 2027 plan premiums and income-related amounts were not on the pages reviewed for this article, so budget with the premium your chosen plan shows, times 12.
 
 **Drugs your plan doesn't cover.** The cap applies to covered Part D drugs, so checking that each of your drugs is covered matters for cash planning as much as for health care.
 
-**Help from other programs.** Medicare's page says contributions from State Pharmaceutical Assistance Programs "may count toward your Medicare drug coverage out-of-pocket limit," depending on each program's rules. If you get such help, ask the program and your plan how it is counted.
+**Help from other programs.** Contributions from State Pharmaceutical Assistance Programs may count toward the out-of-pocket limit on your Medicare drug coverage, depending on each program's rules. If you get such help, ask the program and your plan how it is counted.
 
-One premium-side cost deserves a warning. Medicare.gov says the Part D late enrollment penalty is figured by multiplying 1% times the "national base beneficiary premium" ($38.99 in 2026) times the number of full, uncovered months you were eligible for drug coverage but went without it and without other creditable coverage. For a 14-month gap at the 2026 base, that is 0.14 × $38.99 = about $5.46, which Medicare rounds to the nearest 10 cents, or $5.50 a month added to the premium. Dropping coverage to save on premiums can cost more than it saves.
+One premium-side cost deserves a warning: the Part D late enrollment penalty. It equals 1% of the "national base beneficiary premium" ($38.99 in 2026) times the number of full, uncovered months you were eligible for drug coverage but went without it and without other creditable coverage. For a 14-month gap at the 2026 base, that is 0.14 × $38.99 = about $5.46, which Medicare rounds to the nearest 10 cents, or $5.50 a month on top of the premium. Dropping coverage to save on premiums can cost more than it saves.
 
 ## Worked example: a brand-name prescription and the January hit
 
@@ -77,7 +77,7 @@ Take a single person enrolled in a 2027 plan that follows the standard benefit: 
 
 **January.** The first $700 is the deductible, paid in full. The other $300 of the fill is in the initial coverage stage at 25%: $300 × 0.25 = $75. January out of pocket: $700 + $75 = $775.
 
-**February through July.** Each fill costs 25% of $1,000 = $250. Six months at $250 adds $1,500, bringing the running total to $775 + $1,500 = $2,275 by the end of July.
+**February through July.** Each fill costs 25% of $1,000 = $250. Six months at $250 comes to $1,500, bringing the running total to $775 + $1,500 = $2,275 by the end of July.
 
 **August.** Only $2,400 − $2,275 = $125 of room is left under the cap. At 25%, that is used up by the first $500 of the August fill ($125 ÷ 0.25). The person pays $125.
 
@@ -97,7 +97,7 @@ Take a single person enrolled in a 2027 plan that follows the standard benefit: 
 
 Total for the year: $775 + (6 × $250) + $125 = $2,400, exactly the cap.
 
-The lesson is in the January row: $775 of the $2,400, nearly a third, lands in the first month. Someone who budgeted "$200 a month for prescriptions" would be $575 short in January, and the shortfall would keep growing to $875 by the end of July ($2,275 paid against $1,400 budgeted) before the monthly budget catches up in December. A reserve in savings absorbs that front-loading. For comparison, under the 2026 figures the same January would have cost $615 + (25% × $385) = $711.25.
+The lesson is in the January row: $775 of the $2,400, nearly a third, lands in the first month. Someone who budgeted $200 a month for prescriptions would be $575 short in January, and the shortfall would keep growing to $875 by the end of July ($2,275 paid against $1,400 budgeted) before the monthly budget catches up in December. A reserve in savings absorbs that front-loading. For comparison, under the 2026 figures the same January would have cost $615 + (25% × $385) = $711.25.
 
 ## Worked example: a lower-cost prescription and a $975 year
 
@@ -130,30 +130,30 @@ The couple's figure needs care. Medicare.gov ties the $2,400 to your own out-of-
 
 **The cap is an upper limit.** Holding $2,400 for the person in the second example ties up $1,425 more than their covered drugs cost ($2,400 − $975). Some households keep the full cap as a buffer against a new diagnosis; others hold their estimate plus a margin. Because the deductible and cap run on the calendar year, the need also returns each January for anyone on long-term medications.
 
-**Premiums need their own line.** Medicare.gov lists four ways to pay: automatic deduction from checking or savings, a credit or debit card ("fees may apply"), a monthly bill, or withholding from Social Security. Withholding "may take up to 3 months to start," and if withholding starts a month or two after you join a plan, you get a bill for the months that weren't withheld, so leave room for catch-up payments when you join a new plan.
+**Premiums need their own line.** There are four ways to pay them: automatic deduction from checking or savings, a credit or debit card (fees may apply), a monthly bill, or withholding from Social Security. It may be up to 3 months before Social Security withholding starts, and if it begins a month or two after you join a plan, you get a bill for the months that weren't withheld, so leave room for catch-up payments when you join a new plan.
 
 For people with limited income and savings, Extra Help and the Medicare Savings Programs change the arithmetic; the Medicare Savings Programs resource limit is covered in [Medicare Savings Programs: The $9,950 Resource Limit and What Counts](/2026/10/06/medicare-savings-programs-the-9950-resource-limit-and-what-counts/). On the drug side alone, CMS's Table V-2 shows that for 2027, Extra Help enrollees in the group CMS calls category code 1 (non-institutionalized full-benefit dual eligible beneficiaries with incomes between 100% and 150% of the federal poverty level, plus full-subsidy beneficiaries who are not full-benefit dual eligibles) have a $0 deductible, and until they reach the out-of-pocket threshold their maximum copayments are $5.80 for a generic or preferred multi-source drug and $14.40 for other drugs.
 
 ## How the Medicare Prescription Payment Plan spreads the bill
 
-The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) is the main alternative to paying out of a savings reserve at the pharmacy counter. It "works with your current drug coverage to help you manage your out-of-pocket costs for drugs covered by your plan by spreading them across the calendar year (January – December)." Medicare.gov says, "All plans offer this payment option, and participation is voluntary."
+The [Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan) is the main alternative to paying out of a savings reserve at the pharmacy counter. It works with your current drug coverage and helps you manage out-of-pocket costs for drugs your plan covers by spreading them over the calendar year, from January through December. Every plan offers this payment option, and joining is voluntary.
 
 How it changes the cash flow:
 
-- You don't pay the pharmacy for covered Part D prescriptions. Instead, "you'll get a bill from your health or drug plan to pay for your prescription drugs."
+- You don't pay the pharmacy for covered Part D prescriptions. Instead, your health or drug plan sends you a bill for your prescription drugs.
 - You still pay your plan premium (if you have one) each month, and Medicare's [Using the Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan/using-payment-option) page says it comes as a separate bill.
-- "There's no cost to participate," and if a payment is late, "you won't pay any interest or fees."
-- It does not reduce what you owe. Medicare.gov is direct: "it doesn't save you money or lower your drug costs."
+- Taking part costs nothing, and a late payment brings no interest or fees.
+- It does not reduce what you owe. The program won't save you money or lower your drug costs.
 
-The billing formula is the same at every plan. According to Medicare's [Before you use the Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan/before-payment-option) page, "Your monthly bill is based on what you would have paid for any prescriptions you get, plus your previous month's balance, divided by the number of months left in the year. All plans use the same formula to calculate your monthly payments."
+The billing formula is the same at every plan. According to Medicare's [Before you use the Medicare Prescription Payment Plan](https://www.medicare.gov/prescription-payment-plan/before-payment-option) page, each monthly bill takes what you would have paid for the prescriptions you get, adds your balance from the previous month, and divides that sum by the number of months left in the year.
 
-The first month works differently. Medicare's [Examples of this payment option](https://www.medicare.gov/prescription-payment-plan/examples) page explains that the plan first works out a "maximum possible payment" for that month: the annual out-of-pocket maximum, minus any out-of-pocket costs you had before joining, divided by the months left in the year. It then compares that figure with your actual costs for the month, and in Medicare's words, "Your plan will bill you the lesser of the two amounts." Whatever is not billed carries into the next month's balance, and from the second month on, the formula above applies.
+The first month works differently, as Medicare's [Examples of this payment option](https://www.medicare.gov/prescription-payment-plan/examples) page shows. The plan first works out a "maximum possible payment" for that month: the annual out-of-pocket maximum, minus any out-of-pocket costs you had before joining, divided by the months left in the year. It then compares that figure with your actual costs for the month and bills you whichever of the two is less. Whatever is not billed carries into the next month's balance, and from the second month on, the formula above applies.
 
-The "Before you use" page also sets a ceiling. In a calendar year, you'll never pay more than what you would have paid the pharmacy without the program, or the out-of-pocket maximum for covered drugs. That page states the maximum as $2,100 for 2026. For 2027, Medicare.gov's costs page puts the out-of-pocket threshold for covered Part D drugs at $2,400.
+There is also a ceiling. In a calendar year, you'll never pay more than what you would have paid the pharmacy without the program, or the out-of-pocket maximum for covered drugs. The "Before you use" page gives that maximum as $2,100 for 2026; for 2027, the out-of-pocket threshold for covered Part D drugs on Medicare.gov's costs page is $2,400.
 
-**The full-cap January case.** Suppose a person enrolled from January has prescriptions that bring their out-of-pocket costs to the full $2,400 in January alone. The first month's maximum possible payment is $2,400 ÷ 12 = $200, which is less than the $2,400 in costs, so the January bill is $200. The remaining $2,200 is spread over the 11 months left, or $200 a month from February through December, with nothing added later. That is our calculation using Medicare's stated method and the 2027 cap, and it shows the program's main use: $200 a month instead of $2,400 in cash in January.
+**The full-cap January case.** Suppose a person enrolled from January has prescriptions that bring their out-of-pocket costs to the full $2,400 in January alone. The first month's maximum possible payment is $2,400 ÷ 12 = $200, which is less than the $2,400 in costs, so the January bill is $200. The remaining $2,200 is spread over the 11 months left, or $200 a month from February through December, with nothing more billed later. That is our calculation using Medicare's published method and the 2027 cap, and it shows the program's main use: $200 a month instead of $2,400 in cash in January.
 
-That is also the program's limit. Spreading the bill is only possible over the months that remain. Medicare's page says you can start "at any time in the year," but "starting earlier in the year (like before September), gives you more months to spread out your drug costs."
+That is also the program's limit. Spreading the bill is only possible over the months that remain. You can sign up at any time in the year, but starting earlier (before September, for example) leaves more months to spread out your drug costs.
 
 ## Worked example: payment plan bills month by month
 
@@ -179,19 +179,19 @@ Continuing the same way gives this schedule:
 | December | $0 | $261.40 |
 | Year total | $2,400.00 | $2,400.00 |
 
-Check: January through July adds to $1,092.96, and 4 × $261.41 + $261.40 = $1,307.04 for August through December, for $2,400.00. Figures are rounded to the cent, with December absorbing the rounding; your plan's bill is the number that counts.
+Check: January through July comes to $1,092.96, and 4 × $261.41 + $261.40 = $1,307.04 for August through December, for $2,400.00. Figures are rounded to the cent, with December absorbing the rounding; your plan's bill is the number that counts.
 
 What the comparison shows:
 
 - **The year's total does not change.** Both columns add up to $2,400. The program moves payments later; it does not shrink them.
 - **January cash need falls from $775 to $200.** For a household whose savings are thin at the start of the year, that is the main benefit.
-- **Bills rise after the first month.** Medicare's page warns that "future payments might increase when you fill a new prescription (or refill an existing prescription)" because there are fewer months left to spread the remaining balance. Here the bill drops to $75 in February, then climbs to $261.41 by August and stays at about that level through December, after the pharmacy cost would have dropped to $0.
+- **Bills rise after the first month.** Future payments might go up when you fill a new prescription or refill an existing one, because fewer months are left to spread the remaining balance over. Here the bill drops to $75 in February, then climbs to $261.41 by August and stays at about that level through December, after the pharmacy cost would have dropped to $0.
 
 For the $150-a-month drug, the first-month comparison goes the other way: $150 in costs is less than the $200 maximum, so the January bill is the full $150. The bill then falls to $13.64 in February and climbs every month to about $156.59 in December, still $975 for the year. Those late-year bills are why Medicare.gov lists low yearly costs and costs that are the same each month among the situations where the option may not be the best choice.
 
 ## When paying from savings may beat spreading the bill
 
-Medicare's "Before you use" page says, "You're most likely to benefit from participating in the Medicare Prescription Payment Plan if you have high drug costs earlier in the calendar year." The same page lists situations where the payment option "may not be the best choice," including:
+Medicare's "Before you use" page says you're most likely to benefit from the payment plan if your drug costs are high early in the calendar year. It also flags situations where the option may not be the best choice, including:
 
 - Your yearly drug costs are low.
 - Your drug costs are the same each month.
@@ -202,13 +202,13 @@ Medicare's "Before you use" page says, "You're most likely to benefit from parti
 
 You can also combine the two. A household with enough cash can pay the pharmacy and keep the reserve as the backstop; one with less can use the payment option and keep a smaller reserve sized to the monthly bill plus the premium.
 
-Missed payments carry consequences even without interest. Medicare's "Using" page says you'll get a reminder if you miss a payment, and "if you don't pay your bill by the date listed in that reminder, you'll be removed from the Medicare Prescription Payment Plan." You still owe the balance, though you stay enrolled in your drug plan. The page also sets a priority: "Always pay your health or drug plan monthly premium first (if you have one), so you don't lose your drug coverage."
+Missed payments carry consequences even without interest. If you miss a payment, you'll get a reminder, and if you still haven't paid by the date shown in it, you're removed from the program. You still owe the balance, though you stay enrolled in your drug plan. Medicare's advice on priorities is to pay your health or drug plan's monthly premium first, if you have one, so you don't lose your drug coverage.
 
-Switching plans has a specific effect. "If you leave your current plan, or change to a new Medicare drug plan or Medicare health plan with drug coverage (like a Medicare Advantage Plan with drug coverage), your participation in the Medicare Prescription Payment Plan will end." Medicare's instruction is to "contact your new plan if you'd like to participate in the Medicare Prescription Payment Plan again." The pages reviewed here do not say whether participation carries into a new calendar year for someone who stays in the same plan, so ask your plan instead of assuming.
+Switching plans has a specific effect. Your participation in the payment plan ends if you leave your current plan or move to a different Medicare drug plan or Medicare health plan with drug coverage, such as a Medicare Advantage Plan with drug coverage. To use the option again, contact the new plan. The pages reviewed here do not say whether participation carries into a new calendar year for someone who stays in the same plan, so ask your plan instead of assuming.
 
 ## Open Enrollment dates and where the reserve sits
 
-The Open Enrollment Period runs from Oct. 15 to Dec. 7. Medicare's Joining a plan page says that during it you can join, drop or switch Medicare Advantage and Medicare drug plans. Coverage starts Jan. 1 of the next year, and "the plan must get your request to join by December 7." A plan choice the plan receives by Dec. 7, 2026, sets the deductible, the cost sharing and the premium you start paying on Jan. 1, 2027.
+The Open Enrollment Period runs from Oct. 15 to Dec. 7. During it you can join, drop or switch Medicare Advantage and Medicare drug plans. Coverage starts Jan. 1 of the next year, and the plan must receive your request to join by December 7. A plan choice the plan receives by Dec. 7, 2026, sets the deductible, the cost sharing and the premium you start paying on Jan. 1, 2027.
 
 That calendar gives a reserve plan a natural order:
 
@@ -217,29 +217,29 @@ That calendar gives a reserve plan a natural order:
 3. **In January:** if early costs will be high, consider signing up for the payment option with your plan; Medicare's guidance favors starting early.
 4. **Each month:** read the Explanation of Benefits to see how much of the $2,400 is used.
 
-Where the reserve is held matters less than whether you can reach it the day a prescription is filled. Medicare.gov lists "having your plan deduct it from your checking or savings account" as one way to pay premiums. A savings account you can move to checking without delay fits a January pharmacy bill or deductible. Money in investments that can fall in value, or in deposits with early-withdrawal penalties, is a weaker match for a bill likely to arrive in the first weeks of the year. How much to keep there, and where the rest of your money belongs, depends on your whole situation. Check with your plan for plan-specific costs, and with a financial professional for questions about the rest of your savings.
+Where the reserve is held matters less than whether you can reach it the day a prescription is filled. One way to pay premiums is to have your plan take them from your checking or savings account. A savings account you can move to checking without delay fits a January pharmacy bill or deductible. Money in investments that can fall in value, or in deposits with early-withdrawal penalties, is a weaker match for a bill likely to arrive in the first weeks of the year. How much to keep there, and where the rest of your money belongs, depends on your whole situation. Check with your plan for plan-specific costs, and with a financial professional for questions about the rest of your savings.
 
 ## Common questions
 
 **Does the $2,400 cap in 2027 include my monthly Part D premium?**
 
-No. Medicare.gov describes the cap as a limit on "out-of-pocket spending on covered Part D drugs," and it describes the premium separately as a monthly amount you pay for coverage "whether you get covered drugs or not." The premium depends on the plan you choose and may be higher depending on your income. Budget 12 months of your plan's premium in addition to any drug-cost reserve.
+No. The cap limits out-of-pocket spending on covered Part D drugs. The premium is separate: a monthly amount you pay for coverage whether or not you get covered drugs. The premium depends on the plan you choose and may be higher depending on your income. Budget 12 months of your plan's premium in addition to any drug-cost reserve.
 
 **Is the $700 deductible the same in every 2027 plan?**
 
-No. The $700 is the most any Medicare drug plan may charge as a deductible in 2027, up from $615 in 2026. Medicare.gov notes that "some plans have no deductible," and others may set a lower one. Your plan's actual deductible is listed in its materials during Open Enrollment, and it is the figure that sets how much cash you may need in January.
+No. The $700 is the most any Medicare drug plan may charge as a deductible in 2027, up from $615 in 2026. Some plans have no deductible, and others may set a lower one. Your plan's actual deductible is listed in its materials during Open Enrollment, and it is the figure that sets how much cash you may need in January.
 
 **Does a married couple share one $2,400 limit?**
 
-Medicare.gov describes the threshold in terms of your own out-of-pocket spending on covered Part D drugs, and the pages reviewed for this article do not describe a shared household cap. A couple where both spouses reach their own limit would pay up to $2,400 each, or $4,800 combined. That $4,800 is arithmetic, not an official figure. A couple where only one spouse has high drug costs would plan around one cap plus the other spouse's expected drug costs.
+Medicare.gov ties the threshold to your own out-of-pocket spending on covered Part D drugs, and the pages reviewed for this article do not describe a shared household cap. A couple where both spouses reach their own limit would pay up to $2,400 each, or $4,800 combined. That $4,800 is arithmetic, not an official figure. A couple where only one spouse has high drug costs would plan around one cap plus the other spouse's expected drug costs.
 
 **Does the Medicare Prescription Payment Plan lower what I pay?**
 
-No. Medicare.gov says it "might help you manage your monthly expenses, but it doesn't save you money or lower your drug costs." It replaces pharmacy payments with a monthly bill from your plan, at no cost and with no interest or fees even on late payments. The yearly total stays the same, but the timing changes, which can help when costs are high early in the year. If you miss a payment and don't pay by the date in the reminder, you are removed from the program and still owe the balance.
+No. It might make monthly expenses easier to manage, but it won't save you money or reduce your drug costs. It replaces pharmacy payments with a monthly bill from your plan, at no cost and with no interest or fees even on late payments. The yearly total stays the same, but the timing changes, which can help when costs are high early in the year. If you miss a payment and don't pay by the date in the reminder, you are removed from the program and still owe the balance.
 
 **If I switch plans during Open Enrollment, does my payment plan participation carry over?**
 
-No. Medicare's "Using the Medicare Prescription Payment Plan" page says participation ends if you leave your current plan or change to a new Medicare drug plan or Medicare health plan with drug coverage. To use the option in 2027 with a new plan, contact that plan to participate again. If you are staying with the same plan, ask the plan how participation works for the new year, because the pages reviewed here do not address that case.
+No. Participation ends when you leave your current plan or switch to another Medicare drug plan or Medicare health plan with drug coverage. To use the option in 2027 with a new plan, contact that plan to participate again. If you are staying with the same plan, ask the plan how participation works for the new year, because the pages reviewed here do not address that case.
 
 Below, set the balance you would actually deposit and the rate you are being quoted.
 

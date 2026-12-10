@@ -9,7 +9,7 @@ tags: [savings, net-investment-income-tax, niit, form-8960, savings-interest, ma
 
 ![The 3.8% Tax on Savings Interest: Who Owes It and How It Is Figured](/assets/pin-images/2026-10-15-the-38-tax-on-savings-interest-who-owes-it-and-how-it-is-figured.png)
 
-Take a hypothetical married couple with $240,000 of wages and $30,000 of interest from high-yield savings and CDs. Under the 2026 rules, their return would show $760 of net investment income tax, because their income is above a threshold that has stayed at the same dollar amount since 2013.
+Take a hypothetical married couple with $240,000 of wages and $30,000 of interest from high-yield savings and CDs. On a 2026 return, they would owe $760 of net investment income tax, because their income is above a threshold that has stayed at the same dollar amount since 2013.
 
 Interest from savings accounts, CDs, money market accounts and Treasury bills counts as net investment income for the federal net investment income tax (NIIT). The tax is 3.8% of whichever is smaller: your net investment income, or the amount by which your modified adjusted gross income (MAGI) is above $250,000 for married couples filing jointly, $200,000 for single filers and heads of household, or $125,000 for married filing separately. Those thresholds are not indexed for inflation. Below the line, savings interest owes no NIIT at all. A little above it, only the excess is taxed. Once the excess is at least as large as your net investment income, all of that income, interest included, pays 3.8% on top of regular income tax.
 
@@ -17,9 +17,9 @@ The principal sources are [Topic No. 559, Net investment income tax](https://www
 
 ## What the 3.8% tax is
 
-The NIIT comes from section 1411 of the Internal Revenue Code. The IRS Q&A describes it this way: "The NIIT applies at a rate of 3.8% to certain net investment income of individuals, estates and trusts that have income above the statutory threshold amounts." It "went into effect on Jan. 1, 2013."
+The NIIT comes from section 1411 of the Internal Revenue Code and went into effect on Jan. 1, 2013. It is a 3.8% tax on certain net investment income of individuals, estates and trusts, and it applies only when their income is above the statutory thresholds.
 
-For individuals, Topic 559 gives the formula: "the NIIT is 3.8 percent on the lesser of: the net investment income, or the excess of modified adjusted gross income (MAGI) over the following threshold amounts":
+For individuals, the tax is 3.8 percent of the smaller of two figures: net investment income, or the amount by which modified adjusted gross income (MAGI) exceeds the threshold for the filing status:
 
 | Filing status | MAGI threshold |
 |---|---|
@@ -29,15 +29,15 @@ For individuals, Topic 559 gives the formula: "the NIIT is 3.8 percent on the le
 | Single | $200,000 |
 | Head of household | $200,000 |
 
-The IRS Q&A adds one sentence that matters more each year: "Taxpayers should be aware that these threshold amounts are not indexed for inflation." The tax brackets and the standard deduction are adjusted for inflation; Revenue Procedure 2025-32 did that for 2026. The NIIT lines aren't. A household whose income has merely kept pace with inflation since 2013 can cross a threshold it used to be under.
+These threshold amounts are not indexed for inflation, a point that matters more each year. The tax brackets and the standard deduction are adjusted for inflation; Revenue Procedure 2025-32 did that for 2026. The NIIT lines aren't. A household whose income has merely kept pace with inflation since 2013 can cross a threshold it used to be under.
 
-The NIIT is separate from the 0.9% Additional Medicare Tax on wages. The IRS Q&A says "You may be subject to both taxes, but not on the same type of income." The 0.9% tax applies to wages and self-employment income over its own thresholds, "but it does not apply to income items included in Net Investment Income."
+The NIIT is separate from the 0.9% Additional Medicare Tax on wages. You can owe both, but never on the same type of income: the 0.9% tax applies to wages and self-employment income over its own thresholds, and nothing counted as net investment income is subject to it.
 
 ## Savings interest is net investment income
 
-The IRS Q&A lists what goes in: "In general, investment income includes, but is not limited to: interest, dividends, capital gains, rental and royalty income, non-qualified annuities," and income from passive businesses and trading.
+Investment income generally includes interest, dividends, capital gains, rental and royalty income, non-qualified annuities, and income from passive businesses and trading, and the list isn't limited to those.
 
-On Form 8960, interest is the very first line. The instructions for Line 1, Taxable Interest, say to "Enter the amount of taxable interest received," and for most people that means the amount from "Form 1040 or 1040-SR, line 2b." Whatever taxable interest you report on your return, including interest from:
+On Form 8960, interest is the very first line. Line 1, Taxable Interest, is for the taxable interest you received; for most people that's the amount on Form 1040 or 1040-SR, line 2b. Whatever taxable interest you report on your return, including interest from:
 
 - high-yield savings accounts and regular savings accounts
 - CDs, including the yearly interest on multi-year CDs you can't touch yet
@@ -48,20 +48,20 @@ all of it flows to line 1. Treasury interest is exempt from state and local inco
 
 What doesn't count, from Topic 559 and the IRS Q&A:
 
-- **Tax-exempt interest.** Topic 559 says the NIIT doesn't apply to income excluded for regular income tax purposes "such as tax-exempt state or municipal bond interest."
-- **Wages, Social Security and retirement-plan distributions.** The Q&A lists "Wages, unemployment compensation; operating income from a nonpassive business, Social Security Benefits, alimony, tax-exempt interest, self-employment income," and "distributions from certain Qualified Plans (those described in sections 401(a), 403(a), 403(b), 408, 408A or 457(b))." Publication 550 notes that its interest rules "do not apply to investments held in individual retirement arrangements (IRAs), section 401(k) plans, and other qualified retirement plans," and the distribution from those plans isn't net investment income when it comes out.
+- **Tax-exempt interest.** Income that's excluded for regular income tax purposes, such as tax-exempt state or municipal bond interest, isn't subject to the NIIT.
+- **Wages, Social Security and retirement-plan distributions.** Wages, unemployment compensation, self-employment income, operating income from a nonpassive business, Social Security benefits, alimony and tax-exempt interest are all excluded. So are distributions from certain qualified plans, the ones described in sections 401(a), 403(a), 403(b), 408, 408A or 457(b). Publication 550's interest rules don't cover investments held in IRAs, section 401(k) plans and other qualified retirement plans, and the distribution from those plans isn't net investment income when it comes out.
 
 The second point comes with a qualification, shown in the examples below. Items that aren't net investment income can still raise your MAGI, and MAGI decides whether the tax applies at all.
 
 ## MAGI: the number that decides whether you owe it
 
-For most people, MAGI for the NIIT is simply adjusted gross income. Topic 559 says: "For individual taxpayers who haven't excluded any foreign earned income, their MAGI is generally the same as their regular AGI." The Form 8960 instructions say the same: if you don't own interests in certain foreign corporations or funds "and don't exclude any foreign earned income on Form 2555," you "enter your AGI from Form 1040 or 1040-SR on line 13 of Form 8960."
+For most people, MAGI for the NIIT is simply adjusted gross income. If you haven't excluded any foreign earned income, your MAGI is generally the same as your regular AGI. On Form 8960 itself, if you don't own interests in certain foreign corporations or funds and don't use Form 2555 to exclude foreign earned income, you enter your AGI from Form 1040 or 1040-SR on line 13.
 
-People who use the foreign earned income exclusion add the excluded amount back, with an adjustment for related deductions. That is relevant to Americans abroad who keep savings in foreign banks, a group we wrote about in [Foreign Savings Accounts and the Oct. 15 FBAR Deadline: The $10,000 Test](/2026/10/14/foreign-savings-accounts-and-the-oct-15-fbar-deadline-the-10000-test/).
+People who use the foreign earned income exclusion add the excluded amount back, with an adjustment for related deductions. That is relevant to Americans abroad who keep savings in foreign banks, a group we covered in [Foreign Savings Accounts and the Oct. 15 FBAR Deadline: The $10,000 Test](/2026/10/14/foreign-savings-accounts-and-the-oct-15-fbar-deadline-the-10000-test/).
 
 Because MAGI is mostly AGI, everything in AGI counts toward the threshold: wages, the taxable part of Social Security benefits, the taxable part of IRA and 401(k) withdrawals, capital gains and the interest itself. Taxable interest enters the calculation twice: once as net investment income and once as part of MAGI.
 
-The form requirement follows the same line. The Form 8960 instructions say: "Attach Form 8960 to your return if your modified adjusted gross income (MAGI) is greater than the applicable threshold amount."
+The form requirement follows the same line: Form 8960 has to be attached to your return whenever your MAGI is above the threshold for your filing status.
 
 ## Example 1: just over the line
 
@@ -87,9 +87,9 @@ Same couple, but wages are $240,000.
 - The lesser: $20,000
 - NIIT: $20,000 × 3.8% = **$760**
 
-Suppose the couple had an extra $1,000 of interest. MAGI becomes $271,000, the excess becomes $21,000 and net investment income becomes $31,000. The lesser is $21,000, and the NIIT is $21,000 × 3.8% = $798, or $38 more. Once MAGI is over the threshold, a dollar of added interest raises both numbers in the formula, so it adds 3.8 cents of NIIT whichever one is smaller. A dollar of added wages works differently: it raises the excess but not net investment income, so it adds NIIT only while the excess is the smaller number.
+Suppose the couple had an extra $1,000 of interest. MAGI becomes $271,000, the excess becomes $21,000 and net investment income becomes $31,000. The lesser is $21,000, and the NIIT is $21,000 × 3.8% = $798, or $38 more. Once MAGI is over the threshold, an extra dollar of interest raises both numbers in the formula, so it means 3.8 cents more NIIT whichever one is smaller. An extra dollar of wages works differently: it raises the excess but not net investment income, so it increases the NIIT only while the excess is the smaller number.
 
-The regular income tax applies at the same time. Using the 2026 standard deduction for married couples filing jointly, $32,200 under Revenue Procedure 2025-32, the couple's taxable income is $270,000 − $32,200 = $237,800. The 2026 joint table puts taxable income "Over $211,400 but not over $403,550" in the 24% bracket. So the extra $1,000 of interest costs:
+The regular income tax applies at the same time. Using the 2026 standard deduction for married couples filing jointly, $32,200 under Revenue Procedure 2025-32, the couple's taxable income is $270,000 − $32,200 = $237,800. In the 2026 joint table, taxable income over $211,400 and up to $403,550 falls in the 24% bracket. So the extra $1,000 of interest costs:
 
 | Item | Extra tax on $1,000 more interest |
 |---|---|
@@ -109,7 +109,7 @@ A single filer earns $400,000 in wages and has $10,000 of interest.
 - The lesser: $10,000
 - NIIT: $10,000 × 3.8% = **$380**
 
-Here the interest itself is the smaller number, so all of it is taxed at 3.8%. With the 2026 single standard deduction of $16,100, taxable income is $393,900, which falls in the 2026 single bracket "Over $256,225 but not over $640,600," taxed at 35%. Each extra dollar of interest carries 35% regular tax plus 3.8% NIIT, or 38.8% federal. At the top 37% bracket, the combined federal rate on interest would be 40.8%.
+Here the interest itself is the smaller number, so all of it is taxed at 3.8%. With the 2026 single standard deduction of $16,100, taxable income is $393,900, which falls in the 2026 single bracket for taxable income over $256,225 and up to $640,600, taxed at 35%. Each extra dollar of interest carries 35% regular tax plus 3.8% NIIT, or 38.8% federal. At the top 37% bracket, the combined federal rate on interest would be 40.8%.
 
 ## Example 4: retirement withdrawals push savings interest into the tax
 
@@ -121,31 +121,31 @@ This case involves retirement income. A single filer takes $170,000 from a tradi
 - The lesser: $15,000
 - NIIT: $15,000 × 3.8% = **$570**
 
-The IRA withdrawal isn't taxed by the NIIT, but it's in AGI, so it pushes MAGI over the threshold and exposes the interest. Had the same person taken $150,000 from the IRA instead, MAGI would have been $195,000 and the NIIT would have been zero. The IRS Q&A has a parallel example with wages: a single filer with "$180,000 and $15,000 of dividends and capital gains" has MAGI of $195,000, "which is less than the $200,000 statutory threshold," and "is not subject to the Net Investment Income Tax."
+The IRA withdrawal isn't taxed by the NIIT, but it's in AGI, so it pushes MAGI over the threshold and exposes the interest. Had the same person taken $150,000 from the IRA instead, MAGI would have been $195,000 and the NIIT would have been zero. The IRS Q&A has a parallel example with wages: a single filer with $180,000 of wages and $15,000 of dividends and capital gains has MAGI of $195,000, below the $200,000 statutory threshold, so no NIIT is due.
 
-The same logic runs the other way for anything that lowers AGI. IRS Topic 424 says pre-tax 401(k) elective deferrals generally aren't reported as wages on Form 1040, so they don't count in AGI or MAGI. Whether any particular change affects your NIIT depends on where your MAGI and net investment income land, so the answer depends on the full return.
+The same logic runs the other way for anything that lowers AGI. Pre-tax 401(k) elective deferrals generally aren't reported as wages on Form 1040 (IRS Topic 424), so they don't count in AGI or MAGI. Whether any particular change affects your NIIT depends on where your MAGI and net investment income land, so the answer depends on the full return.
 
 ## Special cases for savers
 
 **Joint accounts and who reports the interest.** The NIIT is figured return by return, so when joint owners file separate returns, how the interest on a joint account is divided between them matters. We cover how the 1099-INT is divided in [Joint Savings Account, One 1099-INT: Who Reports the Interest and How](/2026/09/30/joint-savings-account-one-1099-int-who-reports-the-interest-and-how/).
 
-**Married filing separately.** The threshold for married filing separately is $125,000, half of the joint figure. Which spouse reports the interest isn't decided by the account title alone. Publication 550 says that for property held jointly, "each person's share of any interest or dividends from the property is determined by local law," and community property states have their own rules for splitting income between spouses.
+**Married filing separately.** The threshold for married filing separately is $125,000, half of the joint figure. Which spouse reports the interest isn't decided by the account title alone. For property held jointly, local law determines each person's share of the interest or dividends the property produces (Publication 550), and community property states have their own rules for splitting income between spouses.
 
-**A child's interest reported on your return.** For parents who elect to report a child's interest on their own return with Form 8814, the IRS Q&A says "The amounts of Net Investment Income that are included on your Form 1040 by reason of Form 8814 are included in calculating your Net Investment Income." Amounts excluded from your return under Form 8814's own thresholds don't count. Our article on [Savings Accounts for Kids: Custodial Rules and the Kiddie Tax](/2026/09/17/savings-accounts-for-kids-custodial-rules-and-the-kiddie-tax/) covers Form 8814 itself.
+**A child's interest reported on your return.** If you elect to report a child's interest on your own return with Form 8814, the net investment income included on your Form 1040 because of Form 8814 counts in calculating your net investment income. Amounts excluded from your return under Form 8814's own thresholds don't count. Our article on [Savings Accounts for Kids: Custodial Rules and the Kiddie Tax](/2026/09/17/savings-accounts-for-kids-custodial-rules-and-the-kiddie-tax/) covers Form 8814 itself.
 
-**Foreign tax credits don't reduce it.** For savers with accounts abroad, the IRS Q&A says foreign income tax credits "are allowed as credits only against the tax imposed by chapter 1 of the Code, and therefore may not be used to reduce your NIIT liability."
+**Foreign tax credits don't reduce it.** For savers with accounts abroad, foreign income tax credits can be used only against the tax imposed by chapter 1 of the Code, so they can't reduce your NIIT liability.
 
-**Investment expenses.** Net investment income is gross investment income minus deductions "properly allocable" to it. The older IRS Q&A lists examples that include investment advisory and brokerage fees and tax preparation fees, but the current Form 8960 instructions say "Miscellaneous investment expenses are generally no longer deductible," and that P.L. 119-21 made that disallowance permanent. Deductions that can still apply include investment interest expense and, for taxpayers who itemize, the share of state, local and foreign income taxes attributable to net investment income, subject to the limits in the instructions. (The instructions add that you "may not take a deduction for any foreign income taxes paid for the tax year if you took a credit for any portion of them.") One adjustment matters directly to savers and doesn't depend on itemizing: "Early withdrawal penalty (Schedule 1 (Form 1040), line 18) is reported on Form 8960, line 10," which reduces net investment income. Beyond that, a saver whose investment income is all bank interest may have little to subtract.
+**Investment expenses.** Net investment income is gross investment income minus deductions "properly allocable" to it. The older IRS Q&A lists examples that include investment advisory and brokerage fees and tax preparation fees, but under the current Form 8960 instructions, miscellaneous investment expenses are generally no longer deductible, and P.L. 119-21 made that disallowance permanent. Deductions that can still apply include investment interest expense and, for taxpayers who itemize, the share of state, local and foreign income taxes attributable to net investment income, subject to the limits in the instructions. (If you took a credit for any portion of the foreign income taxes paid for the tax year, you can't deduct any of them.) One adjustment matters directly to savers and doesn't depend on itemizing: the early withdrawal penalty from Schedule 1 (Form 1040), line 18, is reported on Form 8960, line 10, and reduces net investment income. Beyond that, a saver whose investment income is all bank interest may have little to subtract.
 
-**Nonresidents.** The IRS Q&A says "Nonresident Aliens (NRAs) are not subject to the Net Investment Income Tax," with special rules for an NRA married to a U.S. citizen or resident who elects to file jointly.
+**Nonresidents.** Nonresident aliens (NRAs) aren't subject to the NIIT, with special rules for an NRA married to a U.S. citizen or resident who elects to file jointly.
 
 ## How the 3.8% changes yield comparisons
 
 Savers compare accounts on after-tax yield, and the NIIT changes that math only in specific cases.
 
-Between two kinds of taxable interest, it changes nothing. A CD, a high-yield savings account and a Treasury bill all produce federally taxable interest, and all of it goes on Form 8960 line 1, so the NIIT treats them the same way. The Treasury bill's advantage over a bank product is still the state and local exemption, not anything about the NIIT.
+Between two kinds of taxable interest, it changes nothing. A CD, a high-yield savings account and a Treasury bill all produce federally taxable interest, and all of it is reported on Form 8960 line 1, so the NIIT treats them the same way. The Treasury bill's advantage over a bank product is still the state and local exemption, not anything about the NIIT.
 
-Between taxable interest and tax-exempt interest, it widens the gap. Because Topic 559 excludes "tax-exempt state or municipal bond interest," a household paying the NIIT gives up 3.8 more cents of each taxable interest dollar that it wouldn't give up on tax-exempt interest. A common way to compare the two is the taxable-equivalent yield: the tax-exempt yield divided by (1 minus the combined marginal rate).
+Between taxable interest and tax-exempt interest, it widens the gap. Because tax-exempt state or municipal bond interest is outside the NIIT, a household paying the NIIT gives up 3.8 more cents of each taxable interest dollar that it wouldn't give up on tax-exempt interest. A common way to compare the two is the taxable-equivalent yield: the tax-exempt yield divided by (1 minus the combined marginal rate).
 
 Using a hypothetical 3% tax-exempt yield and a hypothetical 4% taxable yield, ignoring state taxes:
 
@@ -160,21 +160,21 @@ The math: 3 ÷ (1 − 0.278) = 4.16, and $40 × (1 − 0.278) = $28.88. These ar
 
 ## Savings held in a trust or estate
 
-The NIIT also applies to estates and trusts, and the threshold there is far lower. Topic 559 says that for an estate or trust, the tax is 3.8% on the lesser of "the undistributed net investment income, or the excess (if any) of: the adjusted gross income over the dollar amount at which the highest tax bracket begins for an estate or trust for the tax year." It gives the 2025 threshold: "$15,650."
+The NIIT also applies to estates and trusts, and the threshold there is far lower. For an estate or trust, the tax is 3.8% of the lesser of its undistributed net investment income or the amount, if any, by which its adjusted gross income exceeds the dollar amount where the top estate and trust tax bracket begins for the year. For 2025 that amount was $15,650 (Topic 559).
 
 For 2026, Revenue Procedure 2025-32's table for estates and trusts starts the top 37% bracket at taxable income "Over $16,000," so that is the 2026 figure under the same rule. A trust that holds CDs and keeps the interest instead of distributing it can cross $16,000 of AGI quickly. It then owes 3.8% on the excess, or on its undistributed net investment income if that is smaller, at an income level where an individual would owe nothing.
 
-This matters for trusts that file their own returns and keep their income. The Form 8960 instructions list trusts that aren't subject to the NIIT at the trust level, including "Trusts that are classified as 'grantor trusts' under sections 671–679." Whether a particular trust is a grantor trust, so that its income is reported by the grantor under the individual thresholds, is a question for the trust's tax preparer. The IRS Q&A also lists trusts that aren't subject to the tax, including "Trusts that are exempt from income taxes imposed by Subtitle A of the Internal Revenue Code (e.g., charitable trusts and qualified retirement plan trusts exempt from tax under section 501, and Charitable Remainder Trusts exempt from tax under section 664)."
+This matters for trusts that file their own returns and keep their income. Some trusts aren't subject to the NIIT at the trust level. The list in the Form 8960 instructions includes trusts classified as grantor trusts under sections 671–679, and whether a particular trust is a grantor trust, so that its income is reported by the grantor under the individual thresholds, is a question for the trust's tax preparer. The IRS Q&A also lists trusts exempt from the income taxes imposed by Subtitle A of the Internal Revenue Code, for example charitable trusts and qualified retirement plan trusts that are exempt under section 501, and charitable remainder trusts exempt under section 664.
 
 ## Paying it: withholding and estimated tax
 
-The IRS Q&A, answering whether the tax has to be withheld from wages, says: "No, but you may request that additional income tax be withheld from your wages."
+The NIIT doesn't have to be withheld from your pay, but you may request that extra income tax be withheld from your wages.
 
-The tax is part of the estimated tax rules. The Q&A says: "The Net Investment Income Tax is subject to the estimated tax provisions." Topic 559 adds that taxpayers "may need to increase their income tax withholding or estimated taxes because of any additional tax liability from the NIIT to avoid certain penalties," and points to Publication 505.
+The tax is part of the estimated tax rules. To avoid certain penalties, you may need to increase your income tax withholding or estimated tax payments to cover any extra liability from the NIIT (see Publication 505).
 
 In practice, the NIIT is one more piece of the total tax that the estimated tax rules measure. January 15, 2027 is the last regular estimated payment date for 2026. Whether earlier installments were also needed depends on withholding, the safe harbors and when during the year the income came in. We walked through the $1,000 underpayment test in [Savings Interest and the Jan. 15, 2027 Estimated Tax: The $1,000 Test](/2026/10/07/savings-interest-and-the-jan-15-2027-estimated-tax-the-1000-test/).
 
-On the return, the tax is figured on Form 8960 and carried over. The Form 8960 instructions for Line 17 say Form 1040 filers "Include this amount on Schedule 2 (Form 1040), line 12."
+On the return, the tax is figured on Form 8960 and carried over. Form 1040 filers enter the Line 17 amount on Schedule 2 (Form 1040), line 12.
 
 ## A fourth-quarter check
 
@@ -210,19 +210,19 @@ From state and local income tax, yes. From the NIIT, no. It's federally taxable 
 
 **Do municipal bond funds avoid it?**
 
-Topic 559 says the NIIT doesn't apply to "tax-exempt state or municipal bond interest." Whether a particular fund's income is fully tax-exempt is a question for the fund's tax reporting.
+Tax-exempt state or municipal bond interest isn't subject to the NIIT. Whether a particular fund's income is fully tax-exempt is a question for the fund's tax reporting.
 
 **Will the thresholds go up for 2027?**
 
-Not under current law. The IRS says "these threshold amounts are not indexed for inflation." The yearly inflation revenue procedure adjusts many other figures but not these.
+Not under current law. The thresholds are not indexed for inflation, and the yearly inflation revenue procedure adjusts many other figures but not these.
 
 **Does Social Security count?**
 
-Social Security benefits aren't net investment income. The taxable part of benefits is in AGI, so it does count toward MAGI. Our article [Does Savings Interest Make Your Social Security Taxable?](/2026/10/11/does-savings-interest-make-your-social-security-taxable/) explains how interest affects that taxable part.
+Social Security benefits aren't net investment income. The taxable part of benefits is in AGI, so it does count toward MAGI. Our article [Does Savings Interest Make Your Social Security Taxable?](/2026/10/11/does-savings-interest-make-your-social-security-taxable/) covers how interest affects that taxable part.
 
 **I'm under the threshold. Do I need Form 8960?**
 
-The instructions say to attach it "if your modified adjusted gross income (MAGI) is greater than the applicable threshold amount." Below the threshold, the tax doesn't apply.
+You attach it when your MAGI is greater than the applicable threshold amount. Below the threshold, the tax doesn't apply.
 
 The formula itself is short: 3.8% of the smaller of net investment income or MAGI above the threshold. Estimating it takes a projected MAGI, total net investment income and the filing-status threshold; interest alone is enough only when, as in the examples, it's the household's only investment income. Tax software or a tax professional can confirm the exact figure on Form 8960.
 
