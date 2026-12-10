@@ -114,8 +114,10 @@
   </script>
   <!-- Google AdSense — 계산기 페이지는 제외한다. 자동광고가 입력 폼과 Calculate 버튼
        사이에 삽입되면 독자가 광고를 도구의 일부로 오인하는 배치가 되어 정책 위반이다.
+       front matter 에 no_ads: true 를 단 페이지(404 오류 화면 등 콘텐츠 없는 화면)도 뺀다
+       (게시자 정책 'Error pages' 예시, 2026-12-11 진단).
        소유권 확인용 meta 태그(google-adsense-account)는 전 페이지에 그대로 둔다. -->
-  {% unless page.layout == 'tool' %}
+  {% unless page.layout == 'tool' or page.no_ads %}
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5723595008598292" crossorigin="anonymous"></script>
   {% endunless %}
 </head>
@@ -129,7 +131,7 @@
       <nav class="main-nav">
         <a href="{{ '/' | relative_url }}">Home</a>
         <a href="{{ '/tools/' | relative_url }}">Calculators</a>
-        <a href="{{ '/topics/' | relative_url }}">Topics</a>
+        <a href="{{ '/topics/' | relative_url }}">Archive</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
         <a href="{{ '/privacy-policy/' | relative_url }}">Privacy</a>
@@ -148,7 +150,7 @@
       <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. Written by Kkuma Park. All rights reserved.</p>
       <nav>
         <a href="{{ '/tools/' | relative_url }}">Calculators</a>
-        <a href="{{ '/topics/' | relative_url }}">Topics</a>
+        <a href="{{ '/topics/' | relative_url }}">Archive</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
         <a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a>

@@ -1,0 +1,45 @@
+---
+layout: default
+title: "All Articles by Month"
+permalink: /topics/
+description: "Every SmartMoneyDaily article in one list, newest first and grouped by month, plus the ten savings and CD calculators."
+---
+{%- comment -%}
+  2026-12-11: 8/19 에 모든 글을 categories: [savings] 한 분류로 합친 뒤 옛 분류별 목록이 0개가 됐다
+  (애드센스 '정책 위반' 진단). 분류가 하나뿐이라 공개된 글 전체를 월별로 보여 준다.
+  site.posts 는 최신순이고 future: false 라 예약 글은 그날이 오기 전까지 여기에도 안 나온다.
+{%- endcomment -%}
+
+<h1>All articles by month</h1>
+
+<p>Every article published on SmartMoneyDaily is listed below, newest first ({{ site.posts.size }} so far). Older pieces that were merged into a newer guide send you to that guide, so each subject appears once.</p>
+
+{%- assign current_month = "" -%}
+{%- for post in site.posts -%}
+{%- assign post_month = post.date | date: "%B %Y" -%}
+{%- if post_month != current_month -%}
+{%- unless forloop.first %}
+</ul>
+{%- endunless %}
+<h2>{{ post_month }}</h2>
+<ul>
+{%- assign current_month = post_month -%}
+{%- endif %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span style="color:#94a3b8; font-size:0.85em;">{{ post.date | date: "%b %-d" }}</span></li>
+{%- if forloop.last %}
+</ul>
+{%- endif -%}
+{%- endfor %}
+
+<h2>Calculators</h2>
+
+<p>Ten browser-based tools for the arithmetic behind these decisions: comparing two offers, pricing a CD
+penalty, checking insurance coverage, and seeing what a yield is worth after fees, tax, and inflation.</p>
+
+<ul>
+  {%- for t in site.data.tools %}
+  <li><a href="{{ t.url | relative_url }}">{{ t.title }}</a> — {{ t.blurb }}</li>
+  {%- endfor %}
+</ul>
+
+<p><a href="{{ '/tools/' | relative_url }}">What all of them assume, and where the inputs come from</a></p>
