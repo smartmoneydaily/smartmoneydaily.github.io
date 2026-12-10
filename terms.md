@@ -42,7 +42,7 @@ To the maximum extent permitted by law, Kkuma Park is not liable for any direct,
 
 ## 5. External links and affiliate disclosure
 
-The Site links to third-party websites, mostly the government agencies and primary sources behind each article. It does not currently contain affiliate links. If an affiliate link is ever added, the article will disclose it next to the link, and any commission would come at no extra cost to you. See also our [Disclaimer]({{ '/disclaimer/' | relative_url }}).
+The Site links to third-party websites, such as the government agencies and primary sources behind each article. It does not currently contain affiliate links. If an affiliate link is ever added, the article will disclose it next to the link, and any commission would come at no extra cost to you. See also our [Disclaimer]({{ '/disclaimer/' | relative_url }}).
 
 ## 6. Comments and user submissions
 

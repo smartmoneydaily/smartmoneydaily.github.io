@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "All Articles by Month"
+title: "Article Archive"
 permalink: /topics/
 description: "Every SmartMoneyDaily article in one list, newest first and grouped by month, plus the ten savings and CD calculators."
 ---
@@ -10,9 +10,9 @@ description: "Every SmartMoneyDaily article in one list, newest first and groupe
   site.posts 는 최신순이고 future: false 라 예약 글은 그날이 오기 전까지 여기에도 안 나온다.
 {%- endcomment -%}
 
-<h1>All articles by month</h1>
+<h1>Article archive</h1>
 
-<p>Every article published on SmartMoneyDaily is listed below, newest first ({{ site.posts.size }} so far). Older pieces that were merged into a newer guide send you to that guide, so each subject appears once.</p>
+<p>Every article published on SmartMoneyDaily is listed below by month, newest first ({{ site.posts.size }} so far). Older pieces that were merged into a newer guide redirect to it and are not listed separately.</p>
 
 {%- assign current_month = "" -%}
 {%- for post in site.posts -%}

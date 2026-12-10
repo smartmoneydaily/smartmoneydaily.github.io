@@ -18,7 +18,7 @@ By using this Site, you agree to the practices described below.
 We collect only the information necessary to operate the Site:
 
 - **Log data** (IP address, browser type, pages visited, time on page) — automatically collected by our hosting provider (GitHub Pages) and analytics tools.
-- **Analytics data** — anonymized usage statistics via Google Analytics.
+- **Analytics data** — usage and interaction data collected by Google Analytics, which uses cookies with pseudonymous identifiers rather than your name.
 - **Contact information** — only if you voluntarily email us at [200kgBrothers@gmail.com](mailto:200kgBrothers@gmail.com).
 
 We do **not** collect names, phone numbers, payment details, or sensitive personal data directly on this Site.
@@ -29,7 +29,8 @@ This Site uses cookies and similar technologies from the following providers:
 
 - **Google Analytics** — measures site traffic and user behavior in aggregate. [Google Analytics privacy policy](https://policies.google.com/privacy).
 - **Google AdSense** — Google's advertising service. It uses advertising cookies, as described in section 3.
-- **Pinterest** — each article has a plain link to Pinterest's share page. No Pinterest script runs on this Site, so Pinterest sets no cookies here; its own privacy policy applies only if you follow the link.
+
+Each article also has a plain link to Pinterest's share page. No Pinterest script runs on this Site, so Pinterest does not set cookies here; its own privacy policy applies only if you follow that link.
 
 You can disable cookies in your browser settings. Disabling cookies will not prevent you from reading the Site but may affect how some features behave.
 
