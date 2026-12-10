@@ -37,6 +37,8 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - manual_posts.json
+  - rewrite_todo.json
 
 include:
   - ads.txt
