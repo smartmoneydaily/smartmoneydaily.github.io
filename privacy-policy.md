@@ -7,7 +7,7 @@ description: "How SmartMoneyDaily handles your information, cookies, and third-p
 
 # Privacy Policy
 
-_Last updated: April 19, 2026_
+_Last updated: December 11, 2026_
 
 This Privacy Policy describes how **SmartMoneyDaily** ("we", "us", or "the Site"), operated by Kkuma Park, collects, uses, and shares information when you visit https://smartmoneydaily.github.io.
 
@@ -28,14 +28,18 @@ We do **not** collect names, phone numbers, payment details, or sensitive person
 This Site uses cookies and similar technologies from the following providers:
 
 - **Google Analytics** — measures site traffic and user behavior in aggregate. [Google Analytics privacy policy](https://policies.google.com/privacy).
-- **Google AdSense** — serves advertisements and may use cookies to personalize ads based on your browsing history on this Site and other sites. As a third-party vendor, Google uses the DART cookie. You can opt out of personalized advertising by visiting [Google's Ads Settings](https://www.google.com/settings/ads).
-- **Pinterest** — loads a share button; may set cookies when the button is rendered.
+- **Google AdSense** — Google's advertising service. It uses advertising cookies, as described in section 3.
+- **Pinterest** — each article has a plain link to Pinterest's share page. No Pinterest script runs on this Site, so Pinterest sets no cookies here; its own privacy policy applies only if you follow the link.
 
 You can disable cookies in your browser settings. Disabling cookies will not prevent you from reading the Site but may affect how some features behave.
 
 ## 3. Third-party advertising
 
-Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet. You may opt out of personalized advertising by visiting [www.aboutads.info](https://www.aboutads.info/choices/).
+This Site uses Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.
+
+You may opt out of personalized advertising by visiting Google's [Ads Settings](https://www.google.com/settings/ads). You can also opt out of some third-party vendors' use of cookies for personalized advertising at [www.aboutads.info](https://www.aboutads.info/choices/).
+
+To learn how Google collects and uses data when you visit sites that use its advertising and analytics services, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
 ## 4. How we use information
 

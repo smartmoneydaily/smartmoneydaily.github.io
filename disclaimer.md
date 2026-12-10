@@ -7,7 +7,7 @@ description: "Important disclaimers regarding the information on SmartMoneyDaily
 
 # Disclaimer
 
-_Last updated: April 19, 2026_
+_Last updated: December 11, 2026_
 
 ## General disclaimer
 
@@ -23,7 +23,7 @@ Many posts on SmartMoneyDaily are drafted with the help of AI tools (including l
 
 ## Affiliate disclosure
 
-Some links on this Site are affiliate links. This means that, at no extra cost to you, I may earn a small commission if you click a link and make a purchase. Affiliate relationships never change my honest opinion of a product, and I only recommend products I have used or that I believe would be genuinely helpful.
+SmartMoneyDaily does not currently use affiliate links, and no article earns a commission when you open an account or buy something through a link here. If that ever changes, the article that contains an affiliate link will say so next to the link, and the commission would come at no extra cost to you. Banks, products, and services are named in articles to explain how they work, not because anyone paid for the mention.
 
 ## Third-party advertising
 

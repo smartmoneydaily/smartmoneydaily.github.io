@@ -7,7 +7,7 @@ description: "The terms under which you may use SmartMoneyDaily."
 
 # Terms of Service
 
-_Last updated: April 19, 2026_
+_Last updated: December 11, 2026_
 
 By accessing or using **SmartMoneyDaily** (https://smartmoneydaily.github.io), you agree to be bound by the following terms. If you do not agree, please do not use the Site.
 
@@ -42,7 +42,7 @@ To the maximum extent permitted by law, Kkuma Park is not liable for any direct,
 
 ## 5. External links and affiliate disclosure
 
-The Site may contain links to third-party websites and affiliate links. Affiliate links mean we may earn a commission if you click and purchase, at no extra cost to you. We only link to products we believe may be genuinely useful. See also our [Disclaimer]({{ '/disclaimer/' | relative_url }}).
+The Site links to third-party websites, mostly the government agencies and primary sources behind each article. It does not currently contain affiliate links. If an affiliate link is ever added, the article will disclose it next to the link, and any commission would come at no extra cost to you. See also our [Disclaimer]({{ '/disclaimer/' | relative_url }}).
 
 ## 6. Comments and user submissions
 
