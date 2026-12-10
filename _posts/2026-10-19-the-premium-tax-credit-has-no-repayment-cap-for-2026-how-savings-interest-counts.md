@@ -9,7 +9,7 @@ tags: [savings, premium-tax-credit, form-8962, aptc-repayment, savings-interest,
 
 ![The Premium Tax Credit Has No Repayment Cap for 2026: How Savings Interest Counts](/assets/pin-images/2026-10-19-the-premium-tax-credit-has-no-repayment-cap-for-2026-how-savings-interest-counts.png)
 
-A 61-year-old who retired early and buys her health coverage through HealthCare.gov, a hypothetical case, estimated her 2026 household income at $52,000 when she signed up, and she has had the full advance premium tax credit paid to her insurer every month since. What she left out of that estimate was about $6,000 of interest from Treasury bills and CDs she bought during the year. On a 2025 return, a single filer in her income range would have repaid at most $1,625 of any overpaid credit. For 2026 there is no such ceiling. Whatever the advance payments exceed the credit she's actually allowed is added to her tax on the 2026 return, and that interest is part of the income the credit is measured against. In her case the shortfall turns out to be smaller than the old limit, but the same rule applies in full to larger gaps and to income that ends up just over 400% of the poverty line, as the examples below show.
+A 61-year-old who retired early and buys her health coverage through HealthCare.gov, a hypothetical case, estimated her 2026 household income at $52,000 when she signed up, and she has had the full advance premium tax credit paid to her insurer every month since. What she left out of that estimate was about $6,000 of interest from Treasury bills and CDs she bought during the year. On a 2025 return, a single filer in her income range would have repaid at most $1,625 of any overpaid credit. For 2026 there is no such ceiling. Any amount by which the advance payments exceed the credit she's actually allowed increases her tax on the 2026 return, and that interest is part of the income the credit is measured against. In her case the shortfall turns out to be smaller than the old limit, but the same rule applies in full to larger gaps and to income that ends up just over 400% of the poverty line, as the examples below show.
 
 The repayment caps were removed by the 2025 tax law, effective for tax years beginning after December 31, 2025. On October 14, 2026, Treasury and the IRS issued proposed regulations to write that change, and the law's other premium tax credit changes, into the rules under section 36B of the tax code. The 2026 figures are also different in a second way: the credit is again limited to households with income of no more than 400% of the federal poverty line, so a few hundred dollars of interest at the top of the range can decide whether any credit is allowed at all. Interest on savings accounts, CDs and Treasury bills counts toward household income, and so does tax-exempt interest.
 
@@ -17,15 +17,15 @@ The rules here come from the IRS news release [IR-2026-121](https://www.irs.gov/
 
 ## What the October 14 proposal does
 
-The IRS news release describes the proposal mostly in terms of eligibility. Its summary list includes two items: starting in 2027, taxpayer-funded health insurance subsidies are to go only to Americans who qualify under federal law, and PTC eligibility is limited to U.S. citizens, U.S. nationals and certain lawfully present noncitizens.
+Eligibility is the main subject of the IRS news release on the proposal. Its summary list includes two items: starting in 2027, taxpayer-funded health insurance subsidies are to go only to Americans who qualify under federal law, and PTC eligibility is limited to U.S. citizens, U.S. nationals and certain lawfully present noncitizens.
 
-The repayment change is in the proposal itself. The background section explains that section 71305 of the 2025 law, which the document calls the One, Big, Beautiful Bill Act (OBBBA), took away the repayment limitation in section 36B(f)(2)(B) for taxable years beginning after December 31, 2025. The consequence, it goes on, is that for those taxable years a taxpayer's tax liability for the year of coverage rises by the entire amount of excess APTC. APTC is the advance premium tax credit, the part of the credit paid to the insurer during the year. Excess APTC is the amount by which those advance payments exceed the credit figured on the tax return.
+The repayment change is in the proposal itself, in its background section. Section 71305 of the 2025 law, which the document calls the One, Big, Beautiful Bill Act (OBBBA), took away the repayment limitation in section 36B(f)(2)(B) for taxable years beginning after December 31, 2025. For those taxable years, a taxpayer's tax liability for the year of coverage therefore rises by the entire amount of excess APTC. APTC is the advance premium tax credit, the part of the credit paid to the insurer during the year. Excess APTC is the amount by which those advance payments exceed the credit figured on the tax return.
 
-The proposed regulations don't create that rule; the statute already did. The document notes that some of its provisions would apply from the date of publication, but adds that the underlying statutory provisions are effective for tax years and plan years beginning on or after December 31, 2025, and that from that date they override anything in the existing regulations that conflicts with them. The regulations conform the existing rules to a law that already applies to 2026 coverage.
+The proposed regulations don't create that rule; the statute already did. Some of the proposal's provisions would apply from the date of publication, but the underlying statutory provisions already govern tax years and plan years that begin on or after December 31, 2025, and from that date they override anything in the existing regulations that conflicts with them. The regulations conform the existing rules to a law that already applies to 2026 coverage.
 
 The proposal's economic analysis puts a number on it. Treasury and the IRS estimate that about 3.7 million returns will include a repayment of excess APTC in 2028.
 
-The IRS had already described the change in its December 2025 update to the premium tax credit questions and answers. Question 31 there says tax years after 2025 have no repayment cap, so for those years you must pay back the whole amount by which your advance credit payments exceed your Premium Tax Credit. The same answer adds that this amount goes onto your total tax liability, which lowers your refund or raises the balance you owe.
+The IRS had already covered the change in its December 2025 update to the premium tax credit Q&A. Its question 31 rules out a repayment cap for tax years after 2025: for those years you must pay back the whole amount by which your advance credit payments exceed your Premium Tax Credit, and that amount goes onto your total tax liability, which lowers your refund or raises the balance you owe.
 
 ## The caps that applied through 2025
 
@@ -38,11 +38,11 @@ For 2025 returns, line 28 of Form 8962 generally limits the repayment for househ
 | At least 300 but less than 400 | $1,625 | $3,250 |
 | 400 or more | Leave line 28 blank (no limit) | Leave line 28 blank (no limit) |
 
-According to the instructions, when the entry on Form 8962, line 5, is 400 or more, no repayment limitation applies and the amount shown on line 27 has to be repaid. For 2026 coverage, every row works like that last one. The full excess is repaid, whatever the household's income.
+When the entry on Form 8962, line 5, is 400 or more, no repayment limitation applies and the amount shown on line 27 has to be repaid. For 2026 coverage, every row works like that last one. The full excess is repaid, whatever the household's income.
 
 ## The 400% line is back for 2026
 
-The repayment change came from the 2025 law. A separate change for 2026 comes from the end of a temporary rule. The IRS's question 7 describes the general income limit. As a rule, individuals and families can be eligible for the Premium Tax Credit when their household income for the year falls between 100 percent and 400 percent of the federal poverty line for their family size, both ends included. It then describes the exception that ended with 2025: for tax years 2021 through 2025, Congress temporarily widened eligibility by dropping the requirement that household income be no more than 400 percent of the federal poverty line. The 2025 Form 8962 instructions say the same thing from the other side: for tax year 2025, a PTC may be allowed to taxpayers whose household income is above 400% of the federal poverty line for their family size.
+The repayment change came from the 2025 law. A separate change for 2026 comes from the end of a temporary rule, and the IRS's question 7 has both the general income limit and the exception. As a rule, individuals and families can be eligible for the Premium Tax Credit when their household income for the year falls between 100 percent and 400 percent of the federal poverty line for their family size, both ends included. For tax years 2021 through 2025, Congress temporarily widened eligibility by dropping the requirement that household income be no more than 400 percent of the federal poverty line, and that exception ended with 2025. The 2025 Form 8962 instructions reflect that: for tax year 2025, a PTC may be allowed to taxpayers whose household income is above 400% of the federal poverty line for their family size.
 
 The applicable percentage table the IRS published for 2026 in Rev. Proc. 2025-25 shows the share of household income a family is expected to pay toward the benchmark plan, and its last row ends at 400%:
 
@@ -55,7 +55,7 @@ The applicable percentage table the IRS published for 2026 in Rev. Proc. 2025-25
 | At least 250% but less than 300% | 8.44% | 9.96% |
 | At least 300% but not more than 400% | 9.96% | 9.96% |
 
-Which poverty guidelines apply is set by timing. Under question 7, eligibility for the credit in a given year rests on whichever federal poverty guidelines were most recently published as of the first day of the annual open enrollment period. Its example is that the 2025 credit uses the 2024 FPL. By the same rule, 2026 coverage uses the 2025 guidelines. HealthCare.gov's poverty level table lists them, and HHS's [computation page for 2025](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines/prior-hhs-poverty-guidelines-federal-register-references/2025-poverty-guidelines-computations) identifies these figures as the guidelines for the 48 contiguous states and the District of Columbia. The IRS fact sheet notes that HHS publishes separate guidelines for Alaska and Hawaii.
+Which poverty guidelines apply is set by timing. Eligibility for the credit in a given year rests on whichever federal poverty guidelines were most recently published as of the first day of the annual open enrollment period, and question 7's example is that the 2025 credit uses the 2024 FPL. By the same rule, 2026 coverage uses the 2025 guidelines, shown in HealthCare.gov's poverty level table and identified on HHS's [computation page for 2025](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines/prior-hhs-poverty-guidelines-federal-register-references/2025-poverty-guidelines-computations) as the guidelines for the 48 contiguous states and the District of Columbia. HHS publishes separate guidelines for Alaska and Hawaii.
 
 | Family size | 2025 poverty guideline | 300% | 400% |
 |---|---|---|---|
@@ -64,24 +64,24 @@ Which poverty guidelines apply is set by timing. Under question 7, eligibility f
 | 3 | $26,650 | $79,950 | $106,600 |
 | 4 | $32,150 | $96,450 | $128,600 |
 
-On the form, the line is a hard one. Worksheet 2 in the Form 8962 instructions compares household income with four times the poverty guideline, and if it's higher, the worksheet notes that the line 1 amount is over 400% of the federal poverty line and has you enter 401 there and on line 5 of Form 8962. Income exactly at 400% is within the limit, for a household that meets the other eligibility requirements; one dollar more is not.
+On the form, the line is a hard one. Worksheet 2 in the Form 8962 instructions compares household income with four times the poverty guideline, and if it's higher, the line 1 amount is over 400% of the federal poverty line, and the worksheet has you enter 401 there and on line 5 of Form 8962. Income exactly at 400% is within the limit, for a household that meets the other eligibility requirements; one dollar more is not.
 
 ## Where savings interest enters household income
 
-The credit is measured against household income, which is built from modified adjusted gross income. Question 8 of the IRS fact sheet defines it as the AGI on your federal return plus three items: foreign income you excluded, nontaxable Social Security benefits (tier 1 railroad retirement benefits included), and tax-exempt interest received or accrued during the taxable year. Worksheet 1-1 of the Form 8962 instructions builds it line by line: AGI from Form 1040, line 11a, plus tax-exempt interest from line 2a, plus amounts from Form 2555, plus any Social Security benefits that weren't taxable.
+The credit is measured against household income, which is built from modified adjusted gross income. Modified AGI is the AGI on your federal return plus three items (question 8 of the IRS fact sheet): foreign income you excluded, nontaxable Social Security benefits (tier 1 railroad retirement benefits included), and tax-exempt interest received or accrued during the taxable year. Worksheet 1-1 of the Form 8962 instructions builds it line by line: AGI from Form 1040, line 11a, plus tax-exempt interest from line 2a, plus amounts from Form 2555, plus any Social Security benefits that weren't taxable.
 
-HealthCare.gov gives the same instruction for the estimate on the application. Under investment income, applicants are told to count the interest and dividends they expect to earn on investments, with tax-exempt interest included.
+HealthCare.gov gives the same instruction for the estimate on the application: in the investment income section, applicants are told to count the interest and dividends they expect to earn on investments, with tax-exempt interest included.
 
-For savers, that has several practical effects:
+For savers, that has several practical effects, with the timing rules coming from Publication 550:
 
-- **Savings and money market account interest** is part of AGI for the year it's credited. Under Publication 550, interest on a bank deposit or account counts as received once it has been credited to your account and you are free to withdraw it.
-- **Treasury bill interest** counts even though states don't tax it. Publication 550 says interest from Treasury bills, notes and bonds is subject to federal income tax but exempt from all state and local income taxes. A bill's interest is generally reported when the bill is paid at maturity, so a bill that matures in January puts its interest into the new year.
-- **CDs of one year or less** generally put their interest into the year you actually receive it, or the year you can withdraw it without a substantial penalty, according to Publication 550.
-- **CDs longer than one year** put a share of interest into each year, paid out or not. Under Publication 550, if you buy a CD with a maturity of more than 1 year, you must include part of the total interest due in income every year and report it the way you would other OID. The details are in [Why You Owe Tax on a 5-Year CD You Cannot Touch Yet](/2026/09/25/why-you-owe-tax-on-a-5-year-cd-you-cannot-touch-yet/).
-- **Series EE and I savings bonds** held by cash-method taxpayers, which is most individuals, are reported under Method 1 unless the owner chooses to report the interest every year. Under Method 1, you hold off on reporting the interest until the year you cash or dispose of the bonds or the year they mature, whichever comes first. Cashing bonds held for years under that method generally puts all of the deferred interest into one year's income, unless an exclusion such as the education savings bond exclusion described in Publication 550 applies.
-- **Tax-exempt interest** isn't in AGI, but Worksheet 1-1 adds it back from Form 1040, line 2a. Publication 550 says interest from state or local government obligations is generally tax-free. For the premium tax credit, that interest still counts.
+- **Savings and money market account interest** is part of AGI for the year it's credited. Interest on a bank deposit or account counts as received once it has been credited to your account and you are free to withdraw it.
+- **Treasury bill interest** counts despite its state tax exemption: interest from Treasury bills, notes and bonds is subject to federal income tax but exempt from all state and local income taxes. A bill's interest is generally reported when the bill is paid at maturity, so a bill that matures in January puts its interest into the new year.
+- **CDs of one year or less** generally put their interest into the year you actually receive it, or the year you can withdraw it without a substantial penalty.
+- **CDs longer than one year** put a share of interest into each year, paid out or not. With a CD whose maturity is more than 1 year, you must include part of the total interest due in income every year and report it the way you would other OID. The details are in [Why You Owe Tax on a 5-Year CD You Cannot Touch Yet](/2026/09/25/why-you-owe-tax-on-a-5-year-cd-you-cannot-touch-yet/).
+- **Series EE and I savings bonds** held by cash-method taxpayers, which is most individuals, are reported under Method 1 unless the owner chooses to report the interest every year. Method 1 lets you hold off on reporting the interest until the year you cash or dispose of the bonds or the year they mature, whichever comes first. Cashing bonds held for years under that method generally puts all of the deferred interest into one year's income, unless an exclusion such as the education savings bond exclusion described in Publication 550 applies.
+- **Tax-exempt interest** isn't in AGI, but Worksheet 1-1 brings it back in from Form 1040, line 2a. Interest from state or local government obligations is generally tax-free. For the premium tax credit, that interest still counts.
 
-A dependent's savings count only in some cases. Household income includes, besides your own and your spouse's modified AGI, the modified AGI of every dependent you claim who has to file an income tax return because their income reaches the filing threshold. A dependent who isn't required to file a return adds nothing, even if the dependent's account earns some interest. Parents who report a child's interest on their own return using Form 8814 have a separate rule in the instructions, which for 2025 applies when the amount on Form 8814, line 4, is more than $1,350.
+A dependent's savings count only in some cases. Household income includes, besides your own and your spouse's modified AGI, the modified AGI of every dependent you claim who has to file an income tax return because their income reaches the filing threshold. A dependent who isn't required to file a return contributes nothing, even if the dependent's account earns some interest. Parents who report a child's interest on their own return using Form 8814 have a separate rule in the instructions, which for 2025 applies when the amount on Form 8814, line 4, is more than $1,350.
 
 The timing of short-term interest matters here as much as it does for the tax bill itself, since the credit for 2026 is measured only against 2026 income. How T-bill and CD timing works around the turn of the year is laid out in [T-Bills and Short CDs Bought Now: Which Tax Year Gets the Interest](/2026/10/16/t-bills-and-short-cds-bought-now-which-tax-year-gets-the-interest/).
 
@@ -89,7 +89,7 @@ The timing of short-term interest matters here as much as it does for the tax bi
 
 The IRS's question 24 gives the basic formula. Generally, the credit equals the premium for the second lowest cost silver plan available through the Marketplace for the members of your coverage family, less a certain percentage of your household income. The credit also can't be more than the premiums for the plan the family actually enrolls in.
 
-That "certain percentage" is the applicable percentage from the table above. Between 300% and 400% of the poverty line it's a flat 9.96% for 2026, so for someone covered all year, each additional $1,000 of household income in that range raises the expected contribution by $99.60. The credit falls by the same amount as long as some credit remains and the credit is set by the benchmark premium minus that contribution, not by the lower cost of the plan actually chosen. Between 133% and 300%, the percentage itself rises as income rises, so each added dollar lowers the credit by somewhat more than the percentage alone suggests. Below 133% it stays at 2.10%.
+That "certain percentage" is the applicable percentage from the table above. Between 300% and 400% of the poverty line it's a flat 9.96% for 2026, so for someone covered all year, each additional $1,000 of household income in that range raises the expected contribution by $99.60. The credit falls by the same amount as long as some credit remains and the credit is set by the benchmark premium minus that contribution, not by the lower cost of the plan actually chosen. Between 133% and 300%, the percentage itself rises as income rises, so each extra dollar lowers the credit by somewhat more than the percentage alone suggests. Below 133% it stays at 2.10%.
 
 When the advance payments were based on a lower estimate, that reduction shows up as excess APTC on the return, and for 2026 all of it is repaid.
 
@@ -101,7 +101,7 @@ Back to the 61-year-old from the opening. She's single, lives in one of the 48 c
 
 **On the return.** Her actual household income is $58,000, about 370% of the poverty line, because of the interest. Her expected contribution is $58,000 × 9.96% = $5,776.80, and her credit is $9,600 − $5,776.80 = $3,823.20.
 
-**The repayment.** $4,420.80 − $3,823.20 = $597.60 of excess APTC, which is 9.96% of the $6,000. All of it is added to her 2026 tax. On the 2025 form, that repayment amount flows from Form 8962, line 29, to Schedule 2 (Form 1040), line 1a.
+**The repayment.** $4,420.80 − $3,823.20 = $597.60 of excess APTC, which is 9.96% of the $6,000. All of it increases her 2026 tax. On the 2025 form, that repayment amount flows from Form 8962, line 29, to Schedule 2 (Form 1040), line 1a.
 
 At this income level, the old cap wouldn't have made a difference: $597.60 is under the $1,625 limit that applied to single filers between 300% and 400%. The bigger effects come at the 400% line and when income moves up across brackets.
 
@@ -124,33 +124,33 @@ The caps mattered most when a household's income at tax time was much higher tha
 - **Actual income: $62,000, about 396%.** Applicable percentage 9.96%. Expected contribution $6,175.20. Credit: $3,424.80.
 - **Excess APTC: $6,297.85 − $3,424.80 = $2,873.05.**
 
-Under the 2025 Table 5, a single filer at 300% to 400% would have repaid at most $1,625. Applied to these 2026 figures, only to show the size of the old limit, the cap would have saved $1,248.05. For 2026 the full $2,873.05 is owed.
+A single filer at 300% to 400% would have repaid at most $1,625 under the 2025 Table 5. Applied to these 2026 figures, only to show the size of the old limit, the cap would have saved $1,248.05. For 2026 the full $2,873.05 is owed.
 
 ## What lowers household income on the return
 
 Household income starts from AGI, and AGI is figured after the adjustments on Part II of Schedule 1 (Form 1040). Two of those adjustments relate directly to savers. On the 2025 Schedule 1, line 13 is the "Health savings account deduction" and line 18 is the "Penalty on early withdrawal of savings," where the penalty for breaking a CD or other deferred interest account early is deducted. Both reduce AGI and so reduce modified AGI for the credit. The rules for that deduction are covered in [CD Early Withdrawal Penalties: The Disclosure and the Deduction](/2026/09/22/cd-early-withdrawal-penalties-the-disclosure-and-the-deduction/).
 
-The HSA route is newly open to some Marketplace enrollees. The IRS's Working Families Tax Cuts page says that starting Jan. 1, 2026, bronze and catastrophic health insurance plans count as HSA-compatible, whether or not they are bought through an insurance exchange. Publication 969 lists the 2026 contribution limits as $4,400 for self-only HDHP coverage and $8,750 for family HDHP coverage. Those are the base limits. Publication 969 adds that an eligible individual who is 55 or older at the end of the tax year gets a limit $1,000 higher. The other HSA eligibility rules in the publication still apply. Contributions for a year don't have to be made by December 31; the 2025 edition of Publication 969 says contributions for 2025 could be made through April 15, 2026.
+The HSA route is newly open to some Marketplace enrollees. Starting Jan. 1, 2026, bronze and catastrophic health insurance plans count as HSA-compatible, whether or not they are bought through an insurance exchange. The 2026 contribution limits in Publication 969 are $4,400 for self-only HDHP coverage and $8,750 for family HDHP coverage. Those are the base limits; an eligible individual who is 55 or older at the end of the tax year gets a limit $1,000 higher. The other HSA eligibility rules in the publication still apply. Contributions for a year don't have to be made by December 31; under the 2025 edition of Publication 969, contributions for 2025 could be made through April 15, 2026.
 
 A catastrophic plan, though, doesn't come with a premium tax credit. The proposed regulations' background restates that a catastrophic plan described in section 1302(e) of the Affordable Care Act is not a "qualified health plan" for purposes of the credit.
 
-On the application, HealthCare.gov lets enrollees subtract [a short list of expenses](https://www.healthcare.gov/reporting-deductions/) from their income estimate, including IRA contributions for people without a retirement account through a job, student loan interest, and, in limited situations, HSA deposits. It also lists expenses that don't count, among them charitable contributions, medical expenses and mortgage interest.
+On the application, HealthCare.gov lets enrollees subtract [a short list of expenses](https://www.healthcare.gov/reporting-deductions/) from their income estimate, including IRA contributions for people without a retirement account through a job, student loan interest, and, in limited situations, HSA deposits. Expenses that don't count include charitable contributions, medical expenses and mortgage interest.
 
 ## Updating the estimate during the year
 
 The advance credit is set from the income estimate, not last year's return. HealthCare.gov makes the same point: Marketplace savings depend on the household income you expect in the year you want coverage, not on last year's income.
 
-Its page on [reporting changes](https://www.healthcare.gov/reporting-changes/) describes what happens if income goes up and the estimate isn't changed: when you file your federal tax return, you'll have to repay the difference between the amount you used and the amount you actually qualify for. The IRS's question 4 lists events that can raise household income significantly during the year, among them realized capital gains, including gains from sales of stocks, bonds or cryptocurrency, and taxable lump-sum distributions from an individual retirement account or other retirement arrangement.
+Its page on [reporting changes](https://www.healthcare.gov/reporting-changes/) covers what happens if income goes up and the estimate isn't changed: when you file your federal tax return, you'll have to repay the difference between the amount you used and the amount you actually qualify for. The IRS's question 4 gives examples of events that can raise household income significantly during the year, among them realized capital gains, including gains from sales of stocks, bonds or cryptocurrency, and taxable lump-sum distributions from an individual retirement account or other retirement arrangement.
 
-Enrollees also choose how much of the credit to take in advance. HealthCare.gov tells people who are worried about repaying advance payments of the premium tax credit that they can apply less of the credit, or none of it, to their premium each month. The change is made by updating the application through "Report a Life Change," where the eligibility results offer "use all, use some, or use none." Taking less in advance doesn't reduce the credit allowed; any credit not taken in advance is claimed on Form 8962 with the return.
+Enrollees also choose how much of the credit to take in advance. People who are worried about repaying advance payments of the premium tax credit can apply less of the credit, or none of it, to their premium each month. The change is made by updating the application through "Report a Life Change," where the eligibility results offer "use all, use some, or use none." Taking less in advance doesn't reduce the credit allowed; any credit not taken in advance is claimed on Form 8962 with the return.
 
-For 2027 coverage, the estimate is made this fall. HealthCare.gov's [dates page](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) says that starting November 1 you can apply for 2027 coverage or change your application to reflect what you expect next year. For savers, under the reporting rules described earlier, that generally means the interest expected during 2027, including Treasury bills maturing in 2027, the yearly share of interest on CDs longer than a year, and any savings bonds expected to be cashed under Method 1.
+For 2027 coverage, the estimate is made this fall. Starting November 1 you can apply for 2027 coverage or change your application to reflect what you expect next year; the schedule is on HealthCare.gov's [dates page](https://www.healthcare.gov/quick-guide/dates-and-deadlines/). For savers, under the reporting rules described earlier, that generally means the interest expected during 2027, including Treasury bills maturing in 2027, the yearly share of interest on CDs longer than a year, and any savings bonds expected to be cashed under Method 1.
 
 ## When the repayment comes due
 
-Anyone who had advance payments must reconcile them. Under the IRS's question 28, APTC in any amount means you must file Form 8962 and attach it to that year's federal income tax return. That holds even if you otherwise wouldn't have to file a return, and skipping it has a cost: if APTC was paid on behalf of you or someone in your family and you don't file a tax return, you won't be eligible for APTC to help pay for Marketplace health insurance coverage in future years.
+Anyone who had advance payments must reconcile them. APTC in any amount means you must file Form 8962 and attach it to that year's federal income tax return (the IRS's question 28). That holds even if you otherwise wouldn't have to file a return, and skipping it has a cost: if APTC was paid on behalf of you or someone in your family and you don't file a tax return, you won't be eligible for APTC to help pay for Marketplace health insurance coverage in future years.
 
-The numbers for the form come from Form 1095-A, which, according to question 29, the Marketplace sends "by early February." The repayment reduces the refund or adds to the balance due on the 2026 return. If the amount is more than a household can pay at once, question 32 says the IRS routinely works with taxpayers who can't afford to pay what they owe, and that payment arrangements work the same way as for other tax balances.
+The numbers for the form come from Form 1095-A, which the Marketplace sends "by early February" (question 29). The repayment reduces the refund or increases the balance due on the 2026 return. If the amount is more than a household can pay at once, question 32 says the IRS routinely works with taxpayers who can't afford to pay what they owe, and that payment arrangements work the same way as for other tax balances.
 
 Compared with the interest that caused it, the repayment can be small or large. In the first example, $6,000 of extra interest led to a $597.60 repayment. In the 400% example, $400 of extra interest led to $3,365.04 more in repayment, more than eight times the interest itself.
 
@@ -177,11 +177,11 @@ Comments on the proposal are due by November 30, 2026. A telephonic public heari
 
 **Does interest on a regular savings account count toward household income for the credit?**
 
-Yes. It's part of AGI, and household income starts with AGI. HealthCare.gov tells applicants to include the interest and dividends they expect from investments, tax-exempt interest among them.
+Yes. It's part of AGI, and household income starts with AGI. Applicants on HealthCare.gov are told to include the interest and dividends they expect from investments, tax-exempt interest among them.
 
 **Does tax-exempt municipal bond interest count?**
 
-Yes. It isn't in AGI, but the modified AGI worksheet adds tax-exempt interest from Form 1040, line 2a, back in.
+Yes. It isn't in AGI, but the modified AGI worksheet brings tax-exempt interest from Form 1040, line 2a, back in.
 
 **Do the balances in my savings or CDs count, or only the interest?**
 
@@ -193,7 +193,7 @@ Yes. The removal applies to tax years beginning after December 31, 2025. The 202
 
 **Is there a cap if my income stays under 400%?**
 
-Not for 2026. Under question 31, for tax years after 2025 the entire amount by which advance credit payments exceed the Premium Tax Credit must be repaid.
+Not for 2026. For tax years after 2025, the entire amount by which advance credit payments exceed the Premium Tax Credit must be repaid (question 31).
 
 **Does my teenager's savings account interest count?**
 

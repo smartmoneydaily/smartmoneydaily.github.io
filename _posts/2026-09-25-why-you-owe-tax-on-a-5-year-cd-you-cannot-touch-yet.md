@@ -21,9 +21,9 @@ The alternative is a CD that pays interest out monthly. It earns less in total, 
 
 Two separate rules are at work, and they meet at the crediting schedule.
 
-The first is constructive receipt, which Publication 550 states as a general principle before applying it to deposits. Income counts as received once it is credited to your account or made available to you, and you don't need to have it physically in hand. The publication's example is interest, dividends or other earnings on a deposit or account at a bank, savings and loan association or similar financial institution: they count as received when they are credited to your account and you are free to withdraw them.
+The first is constructive receipt, a general principle that Publication 550 then applies to deposits. Income counts as received once it is credited to your account or made available to you, and you don't need to have it physically in hand. The publication's example is interest, dividends or other earnings on a deposit or account at a bank, savings and loan association or similar financial institution: they count as received when they are credited to your account and you are free to withdraw them.
 
-The words "subject to your withdrawal" are doing less work than they appear to, because the same passage lists four obstacles that do not break constructive receipt. Income is still constructively received even if the depositor must:
+The words "subject to your withdrawal" are doing less work than they appear to, because four obstacles named in the same passage do not break constructive receipt. Income is still constructively received even if the depositor must:
 
 - withdraw only in multiples of even amounts,
 - give advance notice before taking money out,
@@ -40,11 +40,11 @@ Interest deferred past a year leaves Form 1099-INT entirely and becomes original
 
 ## Original issue discount on a bank deposit
 
-Publication 550 opens its CD section with a six-word sentence that explains everything downstream of it: "A CD is a debt instrument."
+Publication 550 opens its CD section with a six-word sentence that everything downstream of it depends on: "A CD is a debt instrument."
 
-The definition follows from that. OID is a form of interest, and you generally pick it up as income a piece at a time while it accrues across the debt instrument's term, even in a year when the issuer pays you nothing. Structurally, it is the gap between the stated redemption price at maturity and the issue price — so a $40,000 deposit that will return $48,666 in five years was bought at a discount to what it pays back. The publication states the presumption directly: any debt instrument that pays no interest before maturity is presumed to have been issued at a discount.
+The definition follows from that. OID is a form of interest, and you generally pick it up as income a piece at a time while it accrues across the debt instrument's term, even in a year when the issuer pays you nothing. Structurally, it is the gap between the stated redemption price at maturity and the issue price — so a $40,000 deposit that will return $48,666 in five years was bought at a discount to what it pays back. Any debt instrument that pays no interest before maturity is presumed to have been issued at a discount.
 
-The application to deposits is explicit. Buy a CD with a maturity of more than 1 year, and each year you must include part of the total interest due in income, reporting it the same way as other OID. And the same treatment reaches a list of products that are not always called CDs:
+Deposits are covered by name: buy a CD with a maturity of more than 1 year, and each year you must include part of the total interest due in income, reporting it the same way as other OID. And the same treatment reaches a list of products that are not always called CDs:
 
 - Time deposits
 - Bonus plans
@@ -57,9 +57,9 @@ Marketing names on a rate sheet do not change the classification. What matters i
 
 The bank's filing duty is spelled out in the 1099 instructions, which require Form 1099-OID from the issuer of any certificate of deposit made, purchased or renewed after 1970 that has OID and a term of more than 1 year. The same instructions set the reporting floor at a total of $10 in daily portions of OID for a holder — daily portions, because OID accrues by the day rather than on a crediting date, which is why the figure on a 1099-OID for the first partial year of a CD often matches no line on any statement.
 
-Publication 550 works a deposit example in full, under *Time deposit open account arrangement*. You agree with your bank to deposit $100 a month for 5 years. Interest compounds twice a year at 7 1/2%, but none of it is payable until the 5-year period ends. You still include part of the interest in income as OID every year, and every year the bank has to send a Form 1099-OID showing how much. The defining feature is stated one sentence earlier — no interest is actually or constructively received until the fixed maturity date arrives — and that is exactly the condition that makes the money untouchable and the tax annual at the same time.
+Publication 550 works a deposit example in full, under *Time deposit open account arrangement*. You agree with your bank to deposit $100 a month for 5 years. Interest compounds twice a year at 7 1/2%, but none of it is payable until the 5-year period ends. You still include part of the interest in income as OID every year, and every year the bank has to send a Form 1099-OID showing how much. The defining feature comes one sentence earlier: no interest is actually or constructively received until the fixed maturity date arrives. That is exactly the condition that makes the money untouchable and the tax annual at the same time.
 
-The OID rules carry a de minimis escape hatch, and the numbers show why it almost never reaches a bank CD. Under Publication 550, the discount can be treated as zero if it falls below a cutoff: one-fourth of 1% (0.0025) of the stated redemption price at maturity, multiplied by the number of full years from the original issue date to maturity. For a five-year CD redeeming at $48,666.11, that threshold is 0.0025 × $48,666.11 × 5, or **$608.33**. The deferred interest is $8,666.11, more than fourteen times it.
+The OID rules carry a de minimis escape hatch, and the numbers show why it almost never reaches a bank CD. A discount below a set cutoff can be treated as zero. The cutoff is the stated redemption price at maturity times one-fourth of 1% (0.0025), times the number of full years from the original issue date to maturity. For a five-year CD redeeming at $48,666.11, that threshold is 0.0025 × $48,666.11 × 5, or **$608.33**. The deferred interest is $8,666.11, more than fourteen times it.
 
 ## Five years of tax on a balance that has not moved
 
@@ -74,9 +74,9 @@ Take $40,000 in a five-year CD at a hypothetical 4%, compounded annually, with e
 | 5 | $1,871.77 | $1,871.77 | $411.79 | $48,666.11 |
 | **Total** | **$8,666.11** | **$8,666.11** | **$1,906.54** | — |
 
-The fourth column is the whole problem. By the time the CD matures, **$1,494.75** of tax has already been paid on it — the first four years added together — out of money that came from somewhere other than the CD. The account itself produced no cash at all until the final row.
+The fourth column is the whole problem. By the time the CD matures, **$1,494.75** of tax has already been paid on it — the first four years combined — out of money that came from somewhere other than the CD. The account itself produced no cash at all until the final row.
 
-Now the same $40,000 for five years at a stated 4% paid out monthly, $133.33 a month, nothing compounding inside the account:
+Now the same $40,000 for five years at the same 4%, paid out monthly, $133.33 a month, nothing compounding inside the account:
 
 | Year | Interest paid out | Reported as income | Tax at 22% | Cash received during the year |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ The compounding CD wins by **$519.57** over five years, about 1.3% of the origin
 
 Nothing is withheld from a CD by default. A bank takes 24% off the top only when backup withholding has been triggered, which is a name-and-number problem rather than a feature of the account, covered in [Backup Withholding on Savings Interest: Why the Bank Took 24%](/2026/09/21/backup-withholding-on-savings-interest-why-the-bank-took-24/). Absent that, the full accrual is reported and none of it is prepaid. The obligation lands whole, once a year, on a return.
 
-For a $40,000 CD that is a manageable number. Scale it up and the arithmetic changes character. On $250,000 at the same hypothetical 4%, the first year's accrual is $10,000 and the tax at 22% is $2,200, rising each year as the balance compounds — and at higher incomes the net investment income tax sits on top of it. Publication 550 describes it as a 3.8% tax on whichever is smaller, your net investment income or the part of your modified adjusted gross income (MAGI) above a threshold that depends on filing status. The thresholds are $250,000 for married filing jointly or qualifying surviving spouse, $125,000 for married filing separately, and $200,000 for single or head of household. A locked CD can push a return over one of those lines using money the taxpayer cannot spend.
+For a $40,000 CD that is a manageable number. Scale it up and the arithmetic changes character. On $250,000 at the same hypothetical 4%, the first year's accrual is $10,000 and the tax at 22% is $2,200, rising each year as the balance compounds — and at higher incomes the net investment income tax sits on top of it. That tax is 3.8% of whichever is smaller: your net investment income, or the part of your modified adjusted gross income (MAGI) above a threshold that depends on filing status. The thresholds are $250,000 for married filing jointly or qualifying surviving spouse, $125,000 for married filing separately, and $200,000 for single or head of household. A locked CD can push a return over one of those lines using money the taxpayer cannot spend.
 
 Four ways to close the gap, in rough order of cost:
 
@@ -117,9 +117,9 @@ Worth checking before any of these: some deposit agreements permit withdrawal of
 
 Everything above turns on a term longer than twelve months. On the other side of that line the treatment reverses, and the reversal is not always an improvement.
 
-Publication 550 handles short accounts in the same paragraph as the deferral rule, applying the same receipt test to accounts that mature in 1 year or less and pay their interest in one payment at maturity — meaning the interest is income when received or made available, not as it accrues. An explicit carve-out switches the OID machinery off for them: the OID accrual rules generally don't apply to short-term obligations, defined as those with a fixed maturity date 1 year or less from the date of issue. The list of exceptions to reporting OID as current income repeats the point as item 3, which covers short-term debt instruments whose fixed maturity date is no more than 1 year after issue.
+Publication 550 handles short accounts in the same paragraph as the deferral rule, applying the same receipt test to accounts that mature in 1 year or less and pay their interest in one payment at maturity — meaning the interest is income when received or made available, not as it accrues. An explicit carve-out switches the OID machinery off for them: the OID accrual rules generally don't apply to short-term obligations, defined as those with a fixed maturity date 1 year or less from the date of issue. Item 3 on the list of exceptions to reporting OID as current income makes the same point, covering short-term debt instruments whose fixed maturity date is no more than 1 year after issue.
 
-The reporting follows the same split. The 1099 instructions tell issuers that OID on obligations with a term of 1 year or less goes on Form 1099-INT, so a 12-month CD paying everything at maturity generates one Form 1099-INT in the year it matures and nothing in the year it was opened.
+The reporting follows the same split. The 1099 instructions send OID on an obligation whose term is 1 year or less to Form 1099-INT, so a 12-month CD paying everything at maturity generates one Form 1099-INT in the year it matures and nothing in the year it was opened.
 
 That is simpler, and it concentrates. An 11-month CD opened in March pays all of its interest in one calendar year. A 60-month CD spreads the same total across five returns in roughly equal slices, which is usually the friendlier outcome for anyone near a bracket edge, and the less convenient one for anyone expecting to be in a lower bracket later. The choice of term is a tax-timing decision as much as a rate decision, and the underlying arithmetic of what a rate is worth after tax is worked through in [The Tax Bite on Savings Interest: What Your Real Yield Is](/2026/08/26/the-tax-bite-on-savings-interest-what-your-real-yield-is/).
 
@@ -127,11 +127,11 @@ That is simpler, and it concentrates. An 11-month CD opened in March pays all of
 
 Two events end a CD early or start a new one, and both have their own line in Publication 550.
 
-Automatic renewal is not a continuation. Publication 550 treats a CD renewed at maturity as a redemption of the old certificate plus the purchase of a new one, and it adds that the terms of the renewal make no difference. That second point forecloses the argument that a rollover the depositor never touched is somehow the same deposit. The old CD is redeemed, with whatever that implies for the accrued interest, and a new instrument begins — new term, new rate, and a fresh OID clock if that term runs past a year. [What happens when](/2026/09/13/what-happens-when-you-deposit-more-than-10000-in-cash/) the institution behind the CD changes hands mid-term is a separate question, covered in [When Your Bank Is Acquired, Not Failed: What Happens to Your CD](/2026/09/03/when-your-bank-is-acquired-not-failed-what-happens-to-your-cd/).
+Automatic renewal is not a continuation. Publication 550 treats a CD renewed at maturity as a redemption of the old certificate plus the purchase of a new one, whatever the terms of the renewal. That last point forecloses the argument that a rollover the depositor never touched is somehow the same deposit. The old CD is redeemed, with whatever that implies for the accrued interest, and a new instrument begins — new term, new rate, and a fresh OID clock if that term runs past a year. [What happens when](/2026/09/13/what-happens-when-you-deposit-more-than-10000-in-cash/) the institution behind the CD changes hands mid-term is a separate question, covered in [When Your Bank Is Acquired, Not Failed: What Happens to Your CD](/2026/09/03/when-your-bank-is-acquired-not-failed-what-happens-to-your-cd/).
 
 Early redemption creates the mirror image of the annual accrual: income was reported in past years that will never be collected. Publication 550 provides the correction under *Redemption before maturity*. If you cash in a deferred interest account before its maturity date and get less than its stated redemption price at maturity, you can deduct the OID you previously reported as income but never received.
 
-The penalty itself is reported separately. On Form 1099-OID it lands in Box 3, which the instructions reserve for interest or principal lost to an early withdrawal of a time deposit, such as breaking a CD, that the recipient can deduct from gross income. The instructions repeat the warning from the 1099-INT version: the forfeiture is not subtracted from the amounts in boxes 1 and 2. Publication 550 points to the same box, telling readers that if an early withdrawal costs them interest or principal on the obligation, box 3 of Form 1099-OID is where the deductible amount appears.
+The penalty itself is reported separately. On Form 1099-OID it lands in Box 3, which the instructions reserve for interest or principal lost to an early withdrawal of a time deposit, such as breaking a CD, that the recipient can deduct from gross income. The forfeiture is not subtracted from the amounts in boxes 1 and 2, the same warning the 1099-INT version carries. Publication 550 points to the same box: if an early withdrawal costs you interest or principal on the obligation, box 3 of Form 1099-OID is where the deductible amount appears.
 
 Note what Box 2 of Form 1099-OID is not. It holds qualified stated interest paid or credited on the obligation during the year — actual periodic interest on an instrument that also carries OID. On Form 1099-INT, Box 2 is the early withdrawal penalty. Same box number, two meanings. Whether breaking the CD is worth it at all, before the tax layer, is run in [When Breaking a CD Actually Pays: Run the Break-Even](/2026/08/25/when-breaking-a-cd-actually-pays-run-the-break-even/).
 
@@ -148,11 +148,11 @@ Both triggers involve the institution's condition. Neither is satisfied by a con
 
 The measurement rule closes the door further. The amount excluded is the credited interest minus two figures: the net amount withdrawn from these deposits during the year, and the amount that could have been withdrawn at year-end, which is not reduced by any penalty for taking money out of a time deposit early. That qualifier is decisive: an amount that could have been withdrawn by paying a penalty counts as available, so the penalty does not create a freeze.
 
-A Form 1099-INT that arrives for frozen deposits still goes on the return. Publication 550 sets out the mechanics: include the full amount on Schedule B (Form 1040), Part I, line 1. Under that subtotal, write "Frozen Deposits" next to the interest being excluded, take that amount off the subtotal, and carry the result to Schedule B (Form 1040), Part I, line 2. Receiving that form is itself one of the conditions requiring Schedule B. What happens to a deposit and a CD contract when an institution actually fails is a separate chain of events, set out in [What Happens to Your Money When a Bank Fails](/2026/08/23/what-happens-to-your-money-when-a-bank-fails/).
+A Form 1099-INT that arrives for frozen deposits still has to be reported. Include the full amount on Schedule B (Form 1040), Part I, line 1. Below that subtotal, write "Frozen Deposits" next to the interest being excluded, take that amount off the subtotal, and carry the result to Schedule B (Form 1040), Part I, line 2. Receiving that form is itself one of the conditions requiring Schedule B. What happens to a deposit and a CD contract when an institution actually fails is a separate chain of events, set out in [What Happens to Your Money When a Bank Fails](/2026/08/23/what-happens-to-your-money-when-a-bank-fails/).
 
 ## Where the numbers land on the return
 
-The destination is ordinary. Taxable interest income generally goes on Form 1040 or 1040-SR, line 2b, and OID goes to the same line — Publication 550 says that in most cases the entire amount in Form 1099-OID, boxes 1, 2, and 8, is reported as interest income.
+The destination is ordinary. Taxable interest income generally belongs on Form 1040 or 1040-SR, line 2b, and OID lands on the same line. In most cases the entire amount in Form 1099-OID, boxes 1, 2, and 8, is reported as interest income.
 
 Schedule B (Form 1040), Part I becomes mandatory in nine listed situations. Three of them are reachable from an ordinary deposit portfolio: more than $1,500 of taxable interest or ordinary dividends, a Form 1099-INT for interest on frozen deposits, and OID reported in a smaller amount than the one on Form 1099-OID. The instruction for listing payers is specific about brokered holdings: if a Form 1099-INT or Form 1099-OID came from a brokerage firm, the brokerage firm is the payer you list.
 
@@ -176,9 +176,9 @@ The calculator below runs a CD's rate against a marginal bracket and an inflatio
 
 **Is a locked CD the same as a frozen deposit for tax purposes?** No. A deposit is frozen only where the institution is bankrupt or insolvent, or may become so, or a state has limited withdrawals for that reason. The exclusion calculation also counts money that could be withdrawn by paying a penalty as available, since the withdrawable amount is not reduced by any early withdrawal penalty on a time deposit.
 
-**Does a shorter CD avoid the problem?** It changes it. Under the short-term carve-out, the OID accrual rules generally don't reach obligations with a fixed maturity date 1 year or less from issue, so a 12-month CD paying at maturity reports once, on Form 1099-INT, in the year it pays — no annual accrual, and the entire amount in a single tax year.
+**Does a shorter CD avoid the problem?** It changes it. With the short-term carve-out, the OID accrual rules generally don't reach obligations with a fixed maturity date 1 year or less from issue, so a 12-month CD paying at maturity reports once, on Form 1099-INT, in the year it pays — no annual accrual, and the entire amount in a single tax year.
 
-The 1099-OID that arrives for a CD with years left to run is not a mistake, and not a preview of a bill that waits for maturity. It is the deferral rule doing what it says, on a deposit whose term crossed twelve months. How much cash that costs was settled at the counter, in the box marked compound or pay out.
+The 1099-OID that arrives for a CD with years left to run is not a mistake, and not a preview of a bill that waits for maturity. It is the deferral rule working as written, on a deposit whose term crossed twelve months. How much cash that costs was settled at the counter, in the box marked compound or pay out.
 
 Sources: [Instructions for Forms 1099-INT and 1099-OID](https://www.irs.gov/instructions/i1099int) · [IRS Publication 550](https://www.irs.gov/publications/p550) · [FDIC National Rates and Rate Caps](https://www.fdic.gov/national-rates-and-rate-caps)
 

@@ -38,7 +38,7 @@ The 60-day clock runs from transmittal of the statement, not from the day the ch
 
 There is one release valve. Under 1005.6(b)(4), when extenuating circumstances caused the consumer's delay in notifying the financial institution, the institution must extend the time limits above to a reasonable period. Hospitalization and extended travel are the standard examples. The provision exists, it is written as a duty rather than a courtesy, and it is worth naming explicitly on the call rather than hoping the representative thinks of it.
 
-One more piece of 1005.6 gets overlooked because it sits in paragraph (a). A consumer can be held liable at all only if the financial institution has provided the disclosures required by § 1005.7(b)(1), (2), and (3). Those are the initial disclosures covering liability, the phone number and address for reporting, and the institution's business days. If they never arrived, the tiers above never attach.
+One more piece of 1005.6 gets overlooked because it sits in paragraph (a). A consumer can be held liable at all only if the institution has given the disclosures that § 1005.7(b)(1), (2), and (3) require. Those are the initial disclosures covering liability, the phone number and address for reporting, and the institution's business days. If they never arrived, the tiers above never attach.
 
 ## What counts as unauthorized, and what quietly does not
 

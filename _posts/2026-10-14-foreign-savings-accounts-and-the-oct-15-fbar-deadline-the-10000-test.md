@@ -17,9 +17,9 @@ The rules here come from the IRS page [Report of Foreign Bank and Financial Acco
 
 ## Who has to file
 
-The IRS FBAR page states the rule in two parts. The first is a connection: a U.S. person has a financial interest in, or signature or other authority over, at least one financial account outside the United States. The second is size: the combined value of those foreign accounts went over $10,000 at some point during the calendar year being reported. When both are true, that person must file an FBAR.
+The rule has two parts. The first is a connection: a U.S. person has signature or other authority over, or a financial interest in, at least one financial account located outside the United States. The second is size: the combined value of those foreign accounts went over $10,000 at some point during the calendar year being reported. When both are true, that person must file an FBAR.
 
-"U.S. person" covers more than citizens. Under the FinCEN instructions the term takes in U.S. citizens, minor children included, and U.S. residents. It also covers entities created or organized in the United States or under its laws, a group that includes corporations, partnerships and limited liability companies without being limited to them, along with trusts and estates formed under U.S. law. The instructions say residency is decided by the tax residency tests in 26 U.S.C. section 7701(b), so a green card holder living in Ohio with a childhood savings account in Manila is generally a U.S. person for this purpose. So is a U.S.-citizen child whose grandparents opened an account for her abroad.
+"U.S. person," as the FinCEN instructions use the term, covers more than citizens. It includes U.S. citizens, minor children among them, and U.S. residents. It also covers entities created or organized in the United States or under its laws, a group that includes corporations, partnerships and limited liability companies without being limited to them, along with trusts and estates formed under U.S. law. Residency is decided by the tax residency tests in 26 U.S.C. section 7701(b), so a green card holder living in Ohio with a childhood savings account in Manila is generally a U.S. person for this purpose. So is a U.S.-citizen child whose grandparents opened an account for her abroad.
 
 Two kinds of connection to an account count:
 
@@ -39,13 +39,13 @@ Location is about where the account is kept, not who owns the bank. The instruct
 
 So a time deposit at the Seoul branch of a U.S. bank counts, while a savings account at the New York branch of a Korean bank does not.
 
-The same location rule matters for deposit insurance. Under the [FDIC](https://www.fdic.gov/resources/deposit-insurance)'s rules at [12 CFR 330.3(e)](https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/section-330.3), an obligation of an insured bank is not an insured deposit when it is carried on the books and records of one of the bank's offices outside any State. That is true even if the obligation can also be paid at one of the bank's offices inside a State. The rule carves out overseas military banking facilities and branches in a few Pacific nations. A savings account at a U.S. bank's branch abroad is generally not FDIC-insured, even though it's a U.S. bank.
+The same location rule matters for deposit insurance. An obligation of an insured bank is not an insured deposit under the [FDIC](https://www.fdic.gov/resources/deposit-insurance)'s rules at [12 CFR 330.3(e)](https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/section-330.3) when it is carried on the books and records of one of the bank's offices outside any State. That is true even if the obligation can also be paid at one of the bank's offices inside a State. The rule carves out overseas military banking facilities and branches in a few Pacific nations. A savings account at a U.S. bank's branch abroad is generally not FDIC-insured, even though it's a U.S. bank.
 
-The IRS page lists accounts that don't need to be reported, and the FinCEN instructions add the conditions. They include a foreign account held in an IRA you own or are a beneficiary of; a foreign account held by or for a retirement plan you participate in, when the plan is one described in Internal Revenue Code section 401(a), 403(a) or 403(b); accounts kept at a U.S. military banking facility; accounts of any U.S. governmental entity; accounts of an international financial institution that has the U.S. government as a member; and some trust and correspondent accounts. The plan exception is tied to those U.S. Code sections, so it isn't a general exemption for a pension or retirement account kept abroad.
+Some accounts don't need to be reported, on conditions set out in the FinCEN instructions. The exceptions include a foreign account held in an IRA you own or are a beneficiary of; a foreign account held by or for a retirement plan you participate in, when the plan is one described in Internal Revenue Code section 401(a), 403(a) or 403(b); accounts kept at a U.S. military banking facility; accounts of any U.S. governmental entity; accounts of an international financial institution that has the U.S. government as a member; and some trust and correspondent accounts. The plan exception is tied to those U.S. Code sections, so it isn't a general exemption for a pension or retirement account kept abroad.
 
 ## The $10,000 test: maximum values, added together
 
-The test is not your balance on December 31 and not your average balance. It is the highest value each account reached during the year, converted to dollars, and then added across accounts.
+The test is not your balance on December 31 and not your average balance. It is the highest value each account reached during the year, converted to dollars, and then totaled across accounts.
 
 The FinCEN instructions lay it out in two steps:
 
@@ -54,9 +54,9 @@ The FinCEN instructions lay it out in two steps:
 
 The last step is the comparison. An FBAR must be filed when one account's maximum value, or the total of the maximum values of several accounts, is more than $10,000.
 
-Two smaller rules come with the arithmetic. Each dollar amount is rounded up to the next whole dollar, and the instructions' own example is that $15,265.25 is entered as $15,266. And if an account's value works out negative, such as an overdrawn account, the instructions say to "enter zero (0)."
+Two smaller rules come with the arithmetic. Each dollar amount is rounded up to the next whole dollar, and the instructions' own example is that $15,265.25 is entered as $15,266. And an account whose value works out negative, such as an overdrawn account, gets an entry of "zero (0)."
 
-Because the test adds maximums, two accounts can trigger a filing even if their balances were never high on the same day. A savings account that peaked in March and a second account that peaked in August are added at their separate peaks.
+Because the test is a sum of maximums, two accounts can trigger a filing even if their balances were never high on the same day. A savings account that peaked in March and a second account that peaked in August each count at their separate peaks.
 
 **Worked example: the nurse's two accounts.** The balances are hypothetical. The exchange rates are Treasury's published rates for December 31, 2025: 1,443.75 won per dollar and 0.851 euro per dollar.
 
@@ -74,9 +74,9 @@ If you can't tell whether you crossed the line, the instructions address that to
 
 ## Which exchange rate to use
 
-The FBAR instructions don't let you pick any rate. The conversion uses the Treasury's Financial Management Service rate for the last day of the calendar year. When no such Treasury rate is available, the instructions say to use some other exchange rate that can be verified and to give the source of that rate.
+The FBAR instructions don't let you pick any rate. The conversion uses the Treasury's Financial Management Service rate for the last day of the calendar year. When no such Treasury rate is available, you use some other exchange rate that can be verified and give the source of that rate.
 
-Treasury publishes these rates as the Treasury Reporting Rates of Exchange on its Fiscal Data site. The site calls them the U.S. government's authoritative exchange rates and gives their purpose as consistency: foreign currency amounts and their dollar equivalents should match across all reporting by government agencies. The rates are stated as units of foreign currency per one U.S. dollar, so you divide the foreign balance by the rate.
+Treasury publishes these rates as the Treasury Reporting Rates of Exchange on its Fiscal Data site. The site calls them the U.S. government's authoritative exchange rates and gives their purpose as consistency: foreign currency amounts and their dollar equivalents should match across all reporting by government agencies. Each rate is the number of units of foreign currency per one U.S. dollar, so you divide the foreign balance by the rate.
 
 For calendar year 2025, here is what the $10,000 line equals in several currencies at Treasury's December 31, 2025 rates. These are simple conversions ($10,000 × rate), shown so a reader can compare a statement balance to the threshold at a glance.
 
@@ -90,34 +90,34 @@ For calendar year 2025, here is what the $10,000 line equals in several currenci
 | Indian rupee | 89.854 | 898,540 rupees |
 | Philippine peso | 58.911 | 589,110 pesos |
 
-The test is on the aggregate. A single Canadian account with a peak of 12,000 Canadian dollars is under the line by itself, but if you also have a UK account, both peaks get converted and added.
+The test is on the aggregate. A single Canadian account with a peak of 12,000 Canadian dollars is under the line by itself, but if you also have a UK account, both peaks get converted and counted together.
 
-The tax return uses a different conversion rule. For income such as interest, the IRS says to use the exchange rate in effect when you receive, pay or accrue the item. Its yearly average rate page adds that the agency has no official exchange rate of its own and generally accepts any posted rate, as long as it is used consistently. That is why the dollar figure for the interest on your return may not match a conversion of the same won or euros on the FBAR.
+The tax return uses a different conversion rule. For income such as interest, the IRS rule is the exchange rate in effect when you receive, pay or accrue the item. The agency has no official exchange rate of its own and generally accepts any posted rate, as long as it is used consistently. That is why the dollar figure for the interest on your return may not match a conversion of the same won or euros on the FBAR.
 
 ## Joint accounts, spouses and children
 
-A joint account is any of the account types above when two or more persons own it together. Under the instructions, each joint owner must report the account's entire value as figured under Item 15, the maximum-value item. Two siblings who are both U.S. persons and jointly own a 20,000-euro savings account in Italy each report the full 20,000 euros converted to dollars, not half.
+A joint account is any of the account types above when two or more persons own it together. Each joint owner must report the account's entire value as figured under Item 15, the maximum-value item. Two siblings who are both U.S. persons and jointly own a 20,000-euro savings account in Italy each report the full 20,000 euros converted to dollars, not half.
 
 Married couples get one shortcut. A spouse doesn't need to file a separate FBAR if all three conditions in the instructions are met: all the accounts the non-filing spouse must report are jointly owned with the filing spouse, the filing spouse reports those joint accounts on a timely filed FBAR, and both have completed and signed FinCEN Form 114a, the "Record of Authorization to Electronically File FBARs." If any one of those conditions isn't met, the spouses must each file a separate FBAR, and each one reports the entire value of the jointly owned accounts.
 
 Two conditions are easy to miss:
 
-- The exception requires that *all* the accounts the non-filing spouse is required to report are joint with the filing spouse. The filing spouse can have solo accounts and report them on the same FBAR. But if the spouse who wants to skip filing has a reportable solo account abroad, the exception doesn't apply, and both spouses file separate reports that each show the joint accounts at full value.
-- According to the IRS page, your income tax filing status, married filing jointly or married filing separately, has no bearing on whether you qualify for this exception. Filing a joint 1040 doesn't, by itself, cover a spouse's FBAR obligation.
+- The exception requires that *all* the accounts the non-filing spouse is required to report are joint with the filing spouse. The filing spouse can have solo accounts and report them on the same FBAR. But if the spouse who wants to skip filing has a reportable solo account abroad, the exception doesn't apply, and both spouses file separate reports, each showing the joint accounts at full value.
+- Your income tax filing status, married filing jointly or married filing separately, has no bearing on whether you qualify for this exception. Filing a joint 1040 doesn't, by itself, cover a spouse's FBAR obligation.
 
-Form 114a isn't sent in. The IRS page says you simply keep it with your records and provide it if FinCEN or the IRS asks for it.
+Form 114a isn't sent in. You simply keep it with your records and provide it if FinCEN or the IRS asks for it.
 
-Children are U.S. persons too. Under the FinCEN instructions, a child is generally responsible for filing his or her own FBAR. When a child can't file for any reason, age being one example, the child's parent, guardian or other legally responsible person must file it on the child's behalf. When a parent signs, the filer title is entered as "Parent/Guardian filing for child." A savings account opened abroad by a grandparent in a U.S. child's name can create a filing for the child once the maximum value crosses $10,000.
+Children are U.S. persons too, and a child is generally responsible for filing his or her own FBAR. When a child can't file for any reason, age being one example, the child's parent, guardian or other legally responsible person must file it on the child's behalf. When a parent signs, the filer title is entered as "Parent/Guardian filing for child." A savings account opened abroad by a grandparent in a U.S. child's name can create a filing for the child once the maximum value crosses $10,000.
 
 ## The deadline: April 15, with an automatic move to October 15
 
-The IRS page puts it plainly. The FBAR is filed once a year and is due April 15 after the calendar year it covers. If you miss April 15, you automatically get until October 15, and you don't have to ask for that extension.
+The FBAR is filed once a year and is due April 15 after the calendar year it covers. If you miss April 15, you automatically get until October 15, and you don't have to ask for that extension.
 
-FinCEN's instructions explain where that comes from. The Surface Transportation and Veterans Health Care Choice Improvement Act of 2015 set the April 15 due date and required an extension of the filing deadline of up to six months. FinCEN carries that out by giving anyone who misses the April 15th annual due date an automatic extension to October 15th, every year.
+The April 15 due date comes from the Surface Transportation and Veterans Health Care Choice Improvement Act of 2015, which also required an extension of the filing deadline of up to six months. FinCEN carries that out by giving anyone who misses the April 15th annual due date an automatic extension to October 15th, every year.
 
-For most filers reporting accounts held during calendar year 2025, that makes **October 15, 2026** the last day before the report counts as late. Separate relief applies in some cases: the IRS page says the government keeps extending the FBAR due date for certain employees or officers who have signature or other authority over certain foreign financial accounts but no financial interest in them, and disaster relief is covered below. The October 15 date is the extended deadline for most 2025 individual income tax returns: Form 4868 says the IRS generally can't push a return's due date back by more than 6 months, which for most calendar year taxpayers means October 15, 2026. The two are separate filings that happen to share a date.
+For most filers reporting accounts held during calendar year 2025, that makes **October 15, 2026** the last day before the report counts as late. Separate relief applies in some cases: the government keeps extending the FBAR due date for certain employees or officers who have signature or other authority over certain foreign financial accounts but no financial interest in them, and disaster relief is covered below. The October 15 date is also the extended deadline for most 2025 individual income tax returns, because the IRS generally can't push a return's due date back by more than 6 months; on Form 4868, that limit means October 15, 2026, for most calendar year taxpayers. The two are separate filings that happen to share a date.
 
-The IRS page also notes that people hit by a natural disaster may get a further extension of their FBAR due date from the government, and points to FBAR relief notices for the details.
+People hit by a natural disaster may get a further extension of their FBAR due date from the government, with the details in FBAR relief notices.
 
 How it's filed matters:
 
@@ -127,21 +127,21 @@ How it's filed matters:
 
 ## Interest on the account is a separate tax question
 
-The FBAR is an information report. It doesn't calculate any tax. The interest those foreign accounts earn is a different matter, and it goes on the regular tax return.
+The FBAR is an information report. It doesn't calculate any tax. The interest those foreign accounts earn is a different matter, and it belongs on the regular tax return.
 
-IRS Publication 54 states the starting point: U.S. citizens and resident aliens generally owe U.S. income tax on their income from anywhere in the world, no matter where they live. Interest from a savings account in Seoul, Guadalajara or Frankfurt is taxable interest, just like interest from a U.S. bank, whether or not the foreign bank provides a Form 1099-INT. Publication 550 adds that all interest income has to be reported, including interest for which no Form 1099-INT ever arrives.
+The starting point, from IRS Publication 54, is that U.S. citizens and resident aliens generally owe U.S. income tax on their income from anywhere in the world, no matter where they live. Interest from a savings account in Seoul, Guadalajara or Frankfurt is taxable interest, just like interest from a U.S. bank, whether or not the foreign bank provides a Form 1099-INT. All interest income has to be reported, including interest for which no Form 1099-INT ever arrives (Publication 550).
 
-The amounts are reported in dollars. The IRS page on foreign currency requires every amount on a U.S. tax return to be stated in U.S. dollars. With the yearly average method, you divide the foreign currency amount by the yearly average exchange rate that applies.
+The amounts are reported in dollars. The IRS page on foreign currency requires U.S. dollars for every amount on a U.S. tax return. With the yearly average method, you divide the foreign currency amount by the yearly average exchange rate that applies.
 
-**Worked example: the interest.** Suppose the Korean account paid 250,000 won of interest during 2025, credited in small monthly amounts through the year (hypothetical). The general IRS rule is the rate in effect when you receive the income, and the IRS also says it accepts any posted rate you apply consistently. Using the 2025 yearly average on the IRS table, 1,421.779 won per dollar, gives 250,000 ÷ 1,421.779 = 175.84, or about $176 of taxable interest. A single large payment would be converted at the rate on the day it was paid instead. Either way, this dollar figure is for the tax return only. The FBAR reports each account's maximum value, not its interest.
+**Worked example: the interest.** Suppose the Korean account paid 250,000 won of interest during 2025, credited in small monthly amounts through the year (hypothetical). The general IRS rule is the rate in effect when you receive the income, though the IRS also accepts any posted rate you apply consistently. Using the 2025 yearly average on the IRS table, 1,421.779 won per dollar, gives 250,000 ÷ 1,421.779 = 175.84, or about $176 of taxable interest. A single large payment would be converted at the rate on the day it was paid instead. Either way, this dollar figure is for the tax return only. The FBAR reports each account's maximum value, not its interest.
 
 Schedule B is where the foreign account shows up on the return, and the trigger is broader than the FBAR's. The Schedule B instructions call for the schedule from anyone who had a financial interest in, or signature authority over, a financial account held in another country, even if your total interest is far below the $1,500 level that normally requires it.
 
 The foreign-account questions in Part III of Schedule B are:
 
-- **Line 7a, question 1:** the answer is "Yes" if, at any point in 2025, you had a financial interest in or signature authority over a financial account in a foreign country. The instructions add that the "Yes" box gets checked even by people who aren't required to file FinCEN Form 114. In the 9,000,000-won version of the example, the answer is still yes.
+- **Line 7a, question 1:** the answer is "Yes" if you had signature authority over, or a financial interest in, a financial account in a foreign country at any point in 2025. The instructions add that the "Yes" box gets checked even by people who aren't required to file FinCEN Form 114. In the 9,000,000-won version of the example, the answer is still yes.
 - **Line 7a, question 2:** whether you're required to file FinCEN Form 114.
-- **Line 7b:** anyone who is required to file FinCEN Form 114 writes the name of each foreign country involved in the space on line 7b.
+- **Line 7b:** anyone who is required to file FinCEN Form 114 enters the name of each foreign country involved in the space on line 7b.
 
 Line 8, the last question in Part III, is about foreign trusts rather than accounts.
 
@@ -168,21 +168,21 @@ The higher "living abroad" thresholds don't apply just because someone lives ove
 
 The table on the same page also shows where the two differ by account type. A financial account at a foreign branch of a U.S. bank is reportable on the FBAR but not on Form 8938. An account over which you have only signature authority is reportable on the FBAR (subject to exceptions) but not on Form 8938, unless you also have an interest in the account in some other way. Foreign currency held directly, such as cash in a drawer, is reportable on neither.
 
-For the nurse in the example, the $10,453 total triggers the FBAR. Assuming those two accounts are her only specified foreign financial assets, it is far below the Form 8938 thresholds for someone living in the U.S. Form 8938 counts some foreign assets that aren't accounts, so a household with larger holdings abroad may owe both. The Form 8938 instructions also say that someone who has no income tax return to file for the year doesn't file Form 8938 either, even when their specified foreign financial assets are worth more than the reporting threshold that applies to them.
+For the nurse in the example, the $10,453 total triggers the FBAR. Assuming those two accounts are her only specified foreign financial assets, it is far below the Form 8938 thresholds for someone living in the U.S. Form 8938 counts some foreign assets that aren't accounts, so a household with larger holdings abroad may owe both. Someone who has no income tax return to file for the year doesn't file Form 8938 either, even when their specified foreign financial assets are worth more than the reporting threshold that applies to them.
 
 ## If October 15 passes
 
-Missing the deadline doesn't end the obligation. According to the IRS FBAR page, filing late, or never filing, is a violation and can lead to penalties. For someone the IRS hasn't contacted about a late FBAR, and who isn't under a civil or criminal investigation by the IRS, the page's advice is to file the late FBARs as soon as possible so that any penalties stay as small as they can.
+Missing the deadline doesn't end the obligation. Filing late, or never filing, is a violation and can lead to penalties. For someone the IRS hasn't contacted about a late FBAR, and who isn't under a civil or criminal investigation by the IRS, the IRS FBAR page's advice is to file the late FBARs as soon as possible so that any penalties stay as small as they can.
 
-The e-filing form has a place for the explanation. FinCEN's instructions say that when the report is filed after October 15th of the year after the reporting year, the filer selects a reason from a drop-down list, or picks "other" and writes one in.
+The e-filing form has a place for the explanation. When the report is filed after October 15th of the year after the reporting year, the filer selects a reason from a drop-down list, or picks "other" and enters one.
 
 Where foreign income also went unreported on tax returns, the IRS points to compliance options such as the [Streamlined filing compliance procedures](https://www.irs.gov/individuals/international-taxpayers/streamlined-filing-compliance-procedures), which taxpayers can use if they certify that their failure to report foreign financial assets, and to pay all the tax owed on those assets, was not the result of willful conduct on their part. Those procedures have their own eligibility rules. One example from the IRS page: if the IRS has already started a civil examination of a taxpayer's returns for any year, the taxpayer isn't eligible.
 
-On penalties, the Schedule B instructions summarize the base amounts in the statute. A person who is required to file FinCEN Form 114 and doesn't file it properly may owe a civil penalty of up to $10,000. Someone who willfully fails to report an account, or to provide the information that identifies it, may face a civil penalty of $100,000 or 50% of the account's balance at the time of the violation, whichever is greater. Willful violations can also bring criminal penalties. The IRS FBAR page adds that the civil maximums are adjusted for inflation every year and that whether penalties are asserted depends on the facts and circumstances. FinCEN's penalty table at [31 CFR 1010.821](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821), as it read in October 2026, lists adjusted maximums of $16,536 for a non-willful violation and $165,353 for the fixed-dollar willful amount, for penalties assessed on or after January 17, 2025. How a late report is handled depends on the facts, including whether income from the accounts also went unreported and whether a compliance option applies.
+On penalties, the Schedule B instructions summarize the base amounts in the statute. A person who is required to file FinCEN Form 114 and doesn't file it properly may owe a civil penalty of up to $10,000. Someone who willfully fails to report an account, or to provide the information that identifies it, may face a civil penalty of $100,000 or 50% of the account's balance at the time of the violation, whichever is greater. Willful violations can also bring criminal penalties. The civil maximums are adjusted for inflation every year, and whether penalties are asserted depends on the facts and circumstances. The adjusted maximums in FinCEN's penalty table at [31 CFR 1010.821](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821), as it read in October 2026, are $16,536 for a non-willful violation and $165,353 for the fixed-dollar willful amount, for penalties assessed on or after January 17, 2025. How a late report is handled depends on the facts, including whether income from the accounts also went unreported and whether a compliance option applies.
 
 ## Records to keep
 
-For each account on an FBAR, the IRS page lists what must be kept:
+For each account on an FBAR, these records must be kept:
 
 - Name on the account
 - Account number
@@ -190,13 +190,13 @@ For each account on an FBAR, the IRS page lists what must be kept:
 - Type of account
 - Maximum value during the year
 
-The IRS page adds that the law doesn't require any particular kind of document to hold this information. Bank statements or a copy of a filed FBAR can serve, as long as they contain what's required. On how long to keep them, the IRS page says the general rule is five years from the FBAR's due date. The FinCEN instructions count the 5 years from April 15th of the year after the calendar year reported, or from the filing date if the report went in after April 15th, so a late report starts the clock on the date it is filed.
+The law doesn't require any particular kind of document to hold this information. Bank statements or a copy of a filed FBAR can serve, as long as they contain what's required. On how long to keep them, the IRS page says the general rule is five years from the FBAR's due date. The FinCEN instructions count the 5 years from April 15th of the year after the calendar year reported, or from the filing date if the report went in after April 15th, so a late report starts the clock on the date it is filed.
 
 The FinCEN instructions allow periodic statements to establish the maximum value when they give a fair picture of the account's highest value during the calendar year.
 
 ## Starting the count for 2026
 
-Calendar year 2026 is already a reporting year. Under the same rule, the FBAR for accounts held during 2026 is due April 15, 2027, with the automatic extension to October 15, 2027. The 2026 count will use Treasury's exchange rates for December 31, 2026, which aren't published yet, so the dollar value of a foreign balance can change between now and then even if the balance doesn't.
+Calendar year 2026 is already a reporting year. The FBAR for accounts held during 2026 follows the same rule: it is due April 15, 2027, with the automatic extension to October 15, 2027. The 2026 count will use Treasury's exchange rates for December 31, 2026, which aren't published yet, so the dollar value of a foreign balance can change between now and then even if the balance doesn't.
 
 Three features of the rules matter for the 2026 count:
 
@@ -206,25 +206,25 @@ Three features of the rules matter for the 2026 count:
 
 Separately, the tax return needs the dates and amounts of interest paid abroad so they can be converted to dollars.
 
-Here is the moving-money case in numbers. Say 8,000,000 won sits in Account A until June, then is moved to Account B and stays there. Each account had a maximum of 8,000,000 won during the year, so the aggregate of maximums is 16,000,000 won. At the December 31, 2025 rate, each account converts to 8,000,000 ÷ 1,443.75 = 5,541.13, rounded up to $5,542, for an aggregate of $11,084. That is over the threshold even though the saver never had more than about $5,542 abroad at any one time. Nothing in the instructions removes the double count, so that is how the test works.
+Here is the moving-money case in numbers. Suppose 8,000,000 won sits in Account A until June, then is moved to Account B and stays there. Each account had a maximum of 8,000,000 won during the year, so the aggregate of maximums is 16,000,000 won. At the December 31, 2025 rate, each account converts to 8,000,000 ÷ 1,443.75 = 5,541.13, rounded up to $5,542, for an aggregate of $11,084. That is over the threshold even though the saver never had more than about $5,542 abroad at any one time. Nothing in the instructions removes the double count, so that is how the test works.
 
 ## Common questions
 
 **Do I need to file if my foreign account paid no interest?**
 
-The income doesn't matter. The IRS says an account's taxable income has no effect on whether it counts as a foreign financial account for FBAR purposes. The test is the $10,000 aggregate of maximum values.
+The income doesn't matter. An account's taxable income has no effect on whether it counts as a foreign financial account for FBAR purposes. The test is the $10,000 aggregate of maximum values.
 
 **Is the FBAR filed with my tax return?**
 
-No. It's filed electronically through FinCEN's BSA E-Filing System. The IRS page says it doesn't go in with your federal tax return. What appears on the return is the Schedule B Part III question and, if required, Form 8938.
+No. It's filed electronically through FinCEN's BSA E-Filing System and doesn't go in with your federal tax return. What appears on the return is the Schedule B Part III question and, if required, Form 8938.
 
 **I'm a green card holder. Does this apply to me?**
 
-The FinCEN instructions include U.S. residents in the definition of U.S. person and say to apply the tax residency tests in 26 U.S.C. section 7701(b). The IRS [FBAR Reference Guide (Publication 5569)](https://www.irs.gov/pub/irs-pdf/p5569.pdf) gives the example of a U.K. citizen who is a permanent legal resident of the U.S. and elects treaty residence in the U.K.: he is still a U.S. person for FBAR purposes, because U.S. tax treaties have no effect on who must file an FBAR. If your residency status changed during the year, the residency tests are the place to start.
+U.S. residents are part of the FinCEN instructions' definition of U.S. person, and residency is decided by the tax residency tests in 26 U.S.C. section 7701(b). The IRS [FBAR Reference Guide (Publication 5569)](https://www.irs.gov/pub/irs-pdf/p5569.pdf) gives the example of a U.K. citizen who is a permanent legal resident of the U.S. and elects treaty residence in the U.K.: he is still a U.S. person for FBAR purposes, because U.S. tax treaties have no effect on who must file an FBAR. If your residency status changed during the year, the residency tests are the place to start.
 
 **My account abroad is at a branch of a U.S. bank. Is it foreign?**
 
-Yes. The FinCEN instructions treat an account at a U.S. bank's branch as a foreign financial account when the branch itself is physically located outside the United States.
+Yes. An account at a U.S. bank's branch is a foreign financial account when the branch itself is physically located outside the United States.
 
 **Does an FBAR mean I owe tax?**
 
