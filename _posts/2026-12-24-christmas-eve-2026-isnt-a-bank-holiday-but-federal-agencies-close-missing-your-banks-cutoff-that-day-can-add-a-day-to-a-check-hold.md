@@ -44,7 +44,7 @@ Banks can release money sooner than these dates. They can also take longer under
 
 The [order](https://www.govinfo.gov/content/pkg/FR-2026-12-17/html/2026-25792.htm), signed Dec. 11 and published in the Federal Register on Dec. 17, closes executive departments and agencies for the day, though agency heads can keep offices open and call employees in for national security, defense or other public need. So a Social Security field office or an IRS Taxpayer Assistance Center is shut on Thursday unless its agency keeps that office open. Private employers, stores and banks aren't part of it.
 
-The order also treats Dec. 24 as a holiday for federal pay and leave. Under 5 U.S.C. 5546, an employee who has to work that day gets basic pay plus an equal premium for up to 8 non-overtime hours, with a 2-hour minimum.
+The order also treats Dec. 24 as a holiday for federal pay and leave. Under 5 U.S.C. 5546, an eligible employee on a standard schedule who has to work that day gets basic pay plus an equal premium for up to 8 non-overtime hours, with a 2-hour minimum. Compressed schedules count holiday hours differently.
 
 This is the third Christmas Eve closing order in a row, and last year's also closed federal offices on Dec. 26.
 
