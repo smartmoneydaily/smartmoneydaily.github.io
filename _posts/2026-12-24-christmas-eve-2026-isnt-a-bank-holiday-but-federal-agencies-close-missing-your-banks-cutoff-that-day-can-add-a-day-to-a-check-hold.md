@@ -15,7 +15,7 @@ What closes on Thursday are the federal government's executive departments and a
 
 ## Banks and transfers on Dec. 24
 
-The Fed's [holiday schedules](https://www.frbservices.org/about/holiday-schedules/) for 2026 end with Christmas Day, Dec. 25. They also give the hours for FedACH, the Fed's ACH service. It runs through Thursday, stops at 11:30 p.m. Eastern that night and restarts at 5:30 p.m. Eastern on Sunday, Dec. 27. Once Thursday's processing ends, Monday, Dec. 28, is the next business day for payments going through FedACH.
+The Fed's [holiday schedules](https://www.frbservices.org/about/holiday-schedules/) for 2026 end with Christmas Day, Dec. 25. Its [Dates to Remember](https://www.frbservices.org/news/fed360/dates-to-remember/) page gives the holiday hours for FedACH, the Fed's ACH service. FedACH runs through Thursday, stops at 11:30 p.m. Eastern that night and restarts at 5:30 p.m. Eastern on Sunday, Dec. 27. Once Thursday's processing ends, Monday, Dec. 28, is the next business day for payments going through FedACH.
 
 A paycheck dated Friday, Dec. 25, is another matter, since FedACH isn't processing that day. If Friday is your usual payday, check your payroll notice for the deposit date.
 
@@ -62,7 +62,7 @@ Regular mail is still delivered on Dec. 24, and the Postal Service's holiday pag
 
 ## New Year's Eve and Jan. 1
 
-Jan. 1, 2027, is a Friday, and it's on every list here: the Fed's holidays, Reg CC's business-day exclusions, the NYSE calendar and the Postal Service's closures. Executive Order 14444 names only Dec. 24, and my Dec. 21 search of the Federal Register found no order closing federal offices on Dec. 31. For check holds, Thursday, Dec. 31, works the way Christmas Eve does, and the last two rows of the table above give those dates.
+Jan. 1, 2027, is a Friday, and it's on every list here: the Fed's holidays, Reg CC's business-day exclusions, the NYSE calendar and the Postal Service's closures. Executive Order 14444 names only Dec. 24, and my Dec. 23 search of the Federal Register found no order closing federal offices on Dec. 31. For check holds, Thursday, Dec. 31, works the way Christmas Eve does, and the last two rows of the table above give those dates.
 
 ## Further Reading
 
