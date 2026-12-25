@@ -13,6 +13,8 @@ If you enter an earned income credit on your 2026 return, you'll have a new page
 
 For citizens and green card holders, a "yes" on that line leaves the refund alone. For a single filer whose only status is H-1B or DACA, the answer is "no," and it takes away the part of those credits that would have been paid out in cash. The IRS and Treasury released the [final rule](https://www.federalregister.gov/d/2026-26208) on Dec. 21, and it covers tax years ending on or after its Dec. 23 publication date. For most people that means the 2026 return they'll file early next year. A late or amended 2025 return isn't covered.
 
+Two lawsuits, one in Washington, D.C., and one in Massachusetts, are asking federal judges to block the rule. The plaintiffs, nonprofits that help low-income people with their taxes, say Congress never limited these credits this way. I hadn't found a ruling in either case as of Dec. 25, so plan as if the rule applies and look for a court order before you file.
+
 ## Who counts as a qualified alien
 
 The list is in [8 U.S.C. 1641](https://www.govinfo.gov/content/pkg/USCODE-2025-title8/html/USCODE-2025-title8-chap14-subchapIV-sec1641.htm). The main groups are:
@@ -87,6 +89,7 @@ The premium tax credit for Marketplace health insurance has its own immigration 
 - Plan your spring budget without the paid-out part if you don't qualify.
 - Even if you qualify, refunds with the earned income credit or additional child tax credit [can't go out before mid-February](/2026/12/12/child-tax-credit-up-to-2200-per-child-for-tax-year-2026-2300-for-2027-claim-the-refundable-part-and-the-irs-cant-send-your-refund-before-mid-february/).
 - If you file on paper, wait for the final Schedule 3-A instead of using the August draft.
+- If the rule would cost you money, check for news on the two lawsuits right before you file.
 
 ## Further Reading
 
