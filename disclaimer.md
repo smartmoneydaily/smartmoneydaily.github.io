@@ -2,12 +2,13 @@
 layout: default
 title: "Disclaimer"
 permalink: /disclaimer/
+no_ads: true
 description: "Important disclaimers regarding the information on SmartMoneyDaily."
 ---
 
 # Disclaimer
 
-_Last updated: December 11, 2026_
+_Last updated: December 26, 2026_
 
 ## General disclaimer
 
@@ -27,7 +28,7 @@ SmartMoneyDaily does not currently use affiliate links, and no article earns a c
 
 ## Third-party advertising
 
-This Site displays advertisements served by Google AdSense and possibly other third-party ad networks. I do not control the content of those ads and am not responsible for products or services advertised by third parties.
+This Site uses Google AdSense and may show ads served by Google. It does not use any other ad network. I do not control the content of those ads and am not responsible for products or services advertised by third parties.
 
 ## No professional relationship
 

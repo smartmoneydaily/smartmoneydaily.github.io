@@ -2,6 +2,7 @@
 layout: default
 title: "About SmartMoneyDaily"
 permalink: /about/
+no_ads: true
 description: "About Kkuma Park and how SmartMoneyDaily explains U.S. personal finance: savings and CDs, taxes, retirement accounts, benefits, and the money news that changes them."
 ---
 

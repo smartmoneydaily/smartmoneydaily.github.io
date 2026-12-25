@@ -2,6 +2,7 @@
 layout: default
 title: "Privacy Policy"
 permalink: /privacy-policy/
+no_ads: true
 description: "How SmartMoneyDaily handles your information, cookies, and third-party services."
 ---
 

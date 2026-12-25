@@ -37,7 +37,6 @@ layout: default
   <p class="post-meta">
     By <a href="{{ '/about/' | relative_url }}">Kkuma Park</a>
     &middot; Published {{ page.date | date: "%B %d, %Y" }}
-    {% if page.categories %} &middot; {{ page.categories | join: ", " }}{% endif %}
   </p>
 
   <div class="post-content">
@@ -62,23 +61,47 @@ layout: default
     </a>
   </div>
 
-  {% assign current_cat = page.categories | first %}
-  {% assign related = "" | split: "" %}
-  {% for post in site.posts %}
-    {% if post.url != page.url %}
-      {% if current_cat and post.categories contains current_cat %}
-        {% assign related = related | push: post %}
-      {% endif %}
-      {% if related.size >= 4 %}{% break %}{% endif %}
-    {% endif %}
-  {% endfor %}
-  {% if related.size == 0 %}
-    {% for post in site.posts limit: 4 %}
-      {% if post.url != page.url %}
-        {% assign related = related | push: post %}
-      {% endif %}
-    {% endfor %}
-  {% endif %}
+  {%- comment -%}
+    관련 글: 태그가 겹치는 글을 태그 순서대로(한 태그에서 2편까지) 최대 4편. 2026-12-26 이전에는 분류(전부 savings)로 골라
+    177편 중 173편이 똑같은 최신 글 4편을 보여 줬다. 너무 넓은 태그는 건너뛰고, 모자라면 날짜가 바로 앞뒤인 글로 채운다.
+  {%- endcomment -%}
+  {%- assign broad_tags = "savings,2026,personal-finance,banking,deposit-accounts,savings-strategy,interest-rates-explained,bank-comparison,congress" | split: "," -%}
+  {%- assign related = "" | split: "" -%}
+  {%- assign related_urls = "" | split: "" | push: page.url -%}
+  {%- for tag in page.tags -%}
+    {%- if related.size >= 4 -%}{%- break -%}{%- endif -%}
+    {%- assign tag_text = tag | append: "" -%}
+    {%- if broad_tags contains tag_text -%}{%- continue -%}{%- endif -%}
+    {%- assign tag_start = related.size -%}
+    {%- for rp in site.tags[tag] -%}
+      {%- assign tag_taken = related.size | minus: tag_start -%}
+      {%- if related.size >= 4 or tag_taken >= 2 -%}{%- break -%}{%- endif -%}
+      {%- unless related_urls contains rp.url -%}
+        {%- assign related = related | push: rp -%}
+        {%- assign related_urls = related_urls | push: rp.url -%}
+      {%- endunless -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- assign older = page.previous -%}
+  {%- assign newer = page.next -%}
+  {%- for i in (1..4) -%}
+    {%- if related.size >= 4 -%}{%- break -%}{%- endif -%}
+    {%- if older -%}
+      {%- unless related_urls contains older.url -%}
+        {%- assign related = related | push: older -%}
+        {%- assign related_urls = related_urls | push: older.url -%}
+      {%- endunless -%}
+      {%- assign older = older.previous -%}
+    {%- endif -%}
+    {%- if related.size >= 4 -%}{%- break -%}{%- endif -%}
+    {%- if newer -%}
+      {%- unless related_urls contains newer.url -%}
+        {%- assign related = related | push: newer -%}
+        {%- assign related_urls = related_urls | push: newer.url -%}
+      {%- endunless -%}
+      {%- assign newer = newer.next -%}
+    {%- endif -%}
+  {%- endfor %}
 
   {% if related.size > 0 %}
   <section class="related-posts" style="margin: 40px 0 0; padding-top: 24px; border-top: 1px solid #e2e8f0;">

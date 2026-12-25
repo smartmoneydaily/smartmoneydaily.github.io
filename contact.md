@@ -2,6 +2,7 @@
 layout: default
 title: "Contact"
 permalink: /contact/
+no_ads: true
 description: "How to get in touch with Kkuma Park and SmartMoneyDaily."
 ---
 

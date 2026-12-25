@@ -2,6 +2,7 @@
 layout: default
 title: "Terms of Service"
 permalink: /terms/
+no_ads: true
 description: "The terms under which you may use SmartMoneyDaily."
 ---
 
