@@ -2,6 +2,7 @@
 layout: post
 title: "What Is a Money Market Account and How Does It Work?"
 date: 2026-06-02 17:02:49 +0000
+last_modified_at: 2026-08-19 11:41:28 +0000
 categories: [savings]
 description: "A money market account is a bank deposit that pays interest and lets you spend from it, and here is how balance tiers, transfer limits, and FDIC coverage work."
 tags: [money-market, high-yield-savings-accounts, 2026]

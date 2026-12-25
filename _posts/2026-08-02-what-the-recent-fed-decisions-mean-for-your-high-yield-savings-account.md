@@ -2,6 +2,7 @@
 layout: post
 title: "When the Fed Moves, How Fast Does Your Savings APY Follow?"
 date: 2026-08-02 13:16:31 +0000
+last_modified_at: 2026-08-20 09:31:35 +0000
 categories: [savings]
 description: "Deposit rates track the federal funds rate loosely and slowly. Here is how the pass-through works, why your bank lags, and the three checks worth running."
 tags: [fdic-insurance, banking, interest-rates-explained]

@@ -2,6 +2,7 @@
 layout: post
 title: "How a T-Bill Auction Sets Your Rate: Noncompetitive Bids and the Oct. 15 Rule"
 date: 2026-10-20 10:52:14 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "A noncompetitive T-bill bid takes the rate competitive bidders set. How the high rate and proration work, and what Treasury's Oct. 15 rule changes for brokers."
 tags: [savings, treasury-bills, noncompetitive-bid, treasury-auction, treasurydirect, uniform-offering-circular, discount-rate, investment-rate, apy]

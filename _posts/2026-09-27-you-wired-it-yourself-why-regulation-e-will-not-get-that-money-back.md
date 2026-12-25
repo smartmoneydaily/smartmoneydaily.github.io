@@ -2,6 +2,7 @@
 layout: post
 title: "You Wired It Yourself: Why Regulation E Will Not Get That Money Back"
 date: 2026-09-27 10:04:54 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Regulation E covers a transfer initiated by someone other than you. Where the scammer talks you into sending it, the claim fails on the first element, and the recovery clock moves to the FBI."
 tags: [savings, fraud, regulation-e, wire-transfers, consumer-protection]

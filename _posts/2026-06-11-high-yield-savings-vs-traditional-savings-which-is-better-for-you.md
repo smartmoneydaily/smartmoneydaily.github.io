@@ -2,6 +2,7 @@
 layout: post
 title: "High-Yield vs Traditional Savings: The Real Dollar Gap"
 date: 2026-06-11 13:03:34 +0000
+last_modified_at: 2026-08-19 13:30:06 +0000
 categories: [savings]
 description: "Work out the exact dollar gap between your savings APY and a higher one, see which fees and terms shrink it, then decide to move all, split it, or stay."
 tags: [bank-comparison, high-yield-savings, 2026]

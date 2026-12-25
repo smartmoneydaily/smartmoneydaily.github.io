@@ -2,6 +2,7 @@
 layout: post
 title: "How to Compare CD Rates Across Banks and What Moves Them"
 date: 2026-06-10 14:13:09 +0000
+last_modified_at: 2026-08-19 11:41:28 +0000
 categories: [savings]
 description: "Put every CD offer on one denominator: APY converted to dollars at maturity, break-even math across unequal terms, and the disclosure fields that decide it."
 tags: [cd-rates, comparing-cd-rates, interest-rates, 2026]

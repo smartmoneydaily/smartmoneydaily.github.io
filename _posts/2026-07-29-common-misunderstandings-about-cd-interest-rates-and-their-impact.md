@@ -2,6 +2,7 @@
 layout: post
 title: "Five CD Rate Mistakes That Cost Real Money"
 date: 2026-07-29 12:45:33 +0000
+last_modified_at: 2026-08-20 09:31:35 +0000
 categories: [savings]
 description: "Rate versus APY, penalties charged in interest not dollars, automatic rollovers, and the longer-equals-higher assumption — each one worked out with numbers."
 tags: [cd-rates, deposit-accounts]

@@ -2,6 +2,7 @@
 layout: post
 title: "The $6,000 Senior Deduction Ends After 2028. Inside Its Phase-Out, $1,000 of Interest Cuts Up to $60 Per Person"
 date: 2026-11-24 12:06:44 +0000
+last_modified_at: 2026-11-25 12:03:12 +0000
 categories: [savings]
 description: "The extra $6,000 deduction for people 65+ covers 2025-2028 returns. Above $75,000 of MAGI ($150,000 joint) it shrinks 6 cents per dollar, interest included."
 tags: [savings, senior-deduction, schedule-1-a, savings-interest, magi, retirees, treasury-bills, cd-interest]

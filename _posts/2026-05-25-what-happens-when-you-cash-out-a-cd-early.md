@@ -2,6 +2,7 @@
 layout: post
 title: "Cashing Out a CD Early: What the Penalty Actually Costs"
 date: 2026-05-25 15:46:46 +0000
+last_modified_at: 2026-08-19 11:28:29 +0000
 categories: [savings]
 description: "Breaking a CD early costs a fixed span of interest. Here is the exact math on a 10,000 dollar CD, when it dips into principal, and the break-even test."
 tags: [cd-rates, early-withdrawal-penalty, 2026]

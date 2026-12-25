@@ -2,6 +2,7 @@
 layout: post
 title: "T-Bills and Short CDs Bought Now: Which Tax Year Gets the Interest"
 date: 2026-10-16 10:23:12 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "A 13-week T-bill bought in mid-October pays its interest in January, so it's 2027 income. How T-bills, short CDs and savings accounts are timed for tax."
 tags: [savings, treasury-bills, short-term-cd, constructive-receipt, form-1099-int, savings-interest, money-market-fund, savings-bonds, year-end-tax]

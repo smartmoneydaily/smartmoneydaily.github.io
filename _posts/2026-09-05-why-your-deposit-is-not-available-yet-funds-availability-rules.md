@@ -2,6 +2,7 @@
 layout: post
 title: "Why Your Deposit Is Not Available Yet: Funds Availability Rules"
 date: 2026-09-05 11:43:54 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Federal rules set the maximum a bank can hold a deposit, not the minimum it must make available. The difference explains most surprises about when money shows up."
 tags: [savings, banking, deposit-accounts, regulations]

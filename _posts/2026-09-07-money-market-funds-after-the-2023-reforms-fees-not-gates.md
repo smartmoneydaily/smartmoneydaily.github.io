@@ -2,6 +2,7 @@
 layout: post
 title: "Is Your Money Market Fund Safe? What Changed After 2023"
 date: 2026-09-07 12:17:14 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "The SEC rewrote money market fund rules after the 2020 stress episode. Redemption gates are gone, liquidity buffers are larger, and most retail funds are outside the new mandatory fee."
 tags: [savings, money-market, brokerage, regulations, liquidity]

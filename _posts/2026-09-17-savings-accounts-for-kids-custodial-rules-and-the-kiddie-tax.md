@@ -2,6 +2,7 @@
 layout: post
 title: "Savings Accounts for Kids: Custodial Rules and the Kiddie Tax"
 date: 2026-09-17 10:03:07 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "A custodial savings account is the child's money, insured as the child's own FDIC single account, with interest counted toward the 2025 $2,700 kiddie tax line."
 tags: [savings, custodial-accounts, kiddie-tax, fdic-insurance, deposit-accounts]

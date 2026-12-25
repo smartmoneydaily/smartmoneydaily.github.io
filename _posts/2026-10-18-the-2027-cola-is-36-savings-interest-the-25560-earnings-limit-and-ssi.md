@@ -2,6 +2,7 @@
 layout: post
 title: "The 2027 COLA Is 3.6%: Savings Interest, the $25,560 Earnings Limit and SSI"
 date: 2026-10-18 10:36:21 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "Social Security rises 3.6% for 2027. The earnings limit goes to $25,560 and doesn't count interest; SSI's $2,000 resource limit stays put. The rules."
 tags: [savings, social-security, cola-2027, earnings-test, ssi, resource-limit, savings-interest, irmaa, retirement-income]

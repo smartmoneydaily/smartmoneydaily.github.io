@@ -2,6 +2,7 @@
 layout: post
 title: "Short-Term vs Long-Term CD: Which Term Fits Right Now"
 date: 2026-06-08 14:37:29 +0000
+last_modified_at: 2026-08-19 11:41:28 +0000
 categories: [savings]
 description: "Pick a CD term with arithmetic instead of a rate forecast: the FDIC average curve, a break-even renewal rate, and what breaking one early really costs."
 tags: [cd-rates, cd-term-length, interest-rates, 2026]

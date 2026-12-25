@@ -2,6 +2,7 @@
 layout: post
 title: "The CD Rollover Trap: Your Renewal Rate Is Not the Market Rate"
 date: 2026-09-26 09:37:02 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Reg DD lets the pre-maturity notice arrive with the renewal rate blank, and the grace period that follows can be five days long. What the bank must send, and what it does not."
 tags: [savings, certificates-of-deposit, cd-rollover, grace-period, truth-in-savings]

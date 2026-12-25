@@ -2,6 +2,7 @@
 layout: post
 title: "The 3.8% Tax on Savings Interest: Who Owes It and How It Is Figured"
 date: 2026-10-15 12:31:44 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Savings and CD interest counts toward the 3.8% net investment income tax once MAGI tops $200,000 or $250,000. The lesser-of formula with 2026 examples."
 tags: [savings, net-investment-income-tax, niit, form-8960, savings-interest, magi, treasury-bills, estimated-tax, tax-brackets-2026]

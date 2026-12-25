@@ -2,6 +2,7 @@
 layout: post
 title: "CD Early Withdrawal Penalties: The Disclosure and the Deduction"
 date: 2026-09-22 09:50:53 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Reg DD makes a bank state how the CD penalty is calculated before you open. The IRS lets you deduct it on Schedule 1, line 18, without itemizing."
 tags: [savings, certificates-of-deposit, early-withdrawal-penalty, truth-in-savings, form-1099-int]

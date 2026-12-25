@@ -2,6 +2,7 @@
 layout: post
 title: "Savings Account Bonuses: The Fine Print and the Tax Form"
 date: 2026-09-19 09:52:59 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Reg DD keeps a savings bonus out of the APY and spells out its conditions. The IRS still taxes it, on a 1099-INT, a 1099-MISC, or no form at all."
 tags: [savings, bank-bonuses, truth-in-savings, form-1099-int, deposit-accounts]

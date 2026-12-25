@@ -2,6 +2,7 @@
 layout: post
 title: "Why Your Savings Rate Drops Faster Than It Rises"
 date: 2026-09-01 10:31:18 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Banks pass rate cuts to savers within days and rate hikes over months. The pattern has a name, a measurable size, and a few practical consequences for where you keep cash."
 tags: [savings, interest-rates-explained, banking, deposit-accounts]

@@ -2,6 +2,7 @@
 layout: post
 title: "The OCC's Stablecoin Rule: No Issuer Interest, No FDIC Coverage, 2-Business-Day Redemption"
 date: 2026-10-28 09:26:36 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The OCC's GENIUS Act rule, effective Jan. 18, 2027, bars issuer interest on stablecoins and requires two-business-day redemption. How it compares with savings."
 tags: [savings, stablecoins, genius-act, occ-final-rule, fdic-insurance, pass-through-insurance, tokenized-deposits, treasury-bills, deposit-insurance]

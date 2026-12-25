@@ -2,6 +2,7 @@
 layout: post
 title: "What to Know About FDIC Coverage Limits Before You Invest in CDs"
 date: 2026-08-06 14:48:38 +0000
+last_modified_at: 2026-08-19 04:16:53 +0000
 categories: [savings]
 description: "FDIC insurance covers $250,000 per depositor, per insured bank, per ownership category, and here is how that rule applies to CDs, with worked coverage math."
 tags: [fdic-insurance, personal-finance]

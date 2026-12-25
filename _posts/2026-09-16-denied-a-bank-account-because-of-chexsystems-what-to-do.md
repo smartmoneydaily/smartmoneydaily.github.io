@@ -2,6 +2,7 @@
 layout: post
 title: "Denied a Bank Account Because of ChexSystems: What to Do"
 date: 2026-09-16 09:05:45 +0000
+last_modified_at: 2026-12-10 21:26:14 +0000
 categories: [savings]
 description: "A savings application declined over banking history triggers FCRA rights: a notice naming the screening company, free reports, and a written dispute."
 tags: [savings, chexsystems, consumer-reports, fair-credit-reporting-act, deposit-accounts]

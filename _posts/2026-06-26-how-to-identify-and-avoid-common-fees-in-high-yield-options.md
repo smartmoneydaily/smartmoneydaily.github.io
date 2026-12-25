@@ -2,6 +2,7 @@
 layout: post
 title: "The Fees That Quietly Eat Your Savings Interest"
 date: 2026-06-26 15:36:32 +0000
+last_modified_at: 2026-08-19 13:55:09 +0000
 categories: [savings]
 description: "Maintenance, excess-transaction, wire, and CD penalty charges can erase a full year of interest. Where each is disclosed, and how to work out your net APY."
 tags: [savings-strategy, bank-fees, money-market-accounts, 2026]

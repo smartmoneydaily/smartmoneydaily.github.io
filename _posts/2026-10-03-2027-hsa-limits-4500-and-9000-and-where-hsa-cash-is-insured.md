@@ -2,6 +2,7 @@
 layout: post
 title: "2027 HSA Limits: $4,500 and $9,000, and Where HSA Cash Is Insured"
 date: 2026-10-03 09:09:57 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "IRS Rev. Proc. 2026-24 sets 2027 HSA limits at $4,500 self-only and $9,000 family. How HSA cash earns tax-free interest and how the FDIC insures it at a bank."
 tags: [savings, hsa, health-savings-account, contribution-limits, fdic-insurance, trust-accounts, tax-free-interest, open-enrollment]

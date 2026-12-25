@@ -2,6 +2,7 @@
 layout: post
 title: "Trust Account Coverage After the 2024 FDIC Rule Change"
 date: 2026-09-06 09:20:50 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "The FDIC consolidated revocable and irrevocable trust accounts into one category in April 2024, with a formula that caps coverage at five beneficiaries per owner."
 tags: [savings, fdic-insurance, estate, deposit-accounts]

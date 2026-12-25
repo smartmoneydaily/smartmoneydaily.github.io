@@ -2,6 +2,7 @@
 layout: post
 title: "Where Brokerage Cash Actually Sits, and What Insures It"
 date: 2026-08-30 09:48:37 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Uninvested cash in a brokerage account can be a bank deposit, a money market fund, or a free credit balance. Each is protected by a different system and pays a different rate."
 tags: [savings, brokerage, fdic-insurance, money-market, deposit-accounts]

@@ -2,6 +2,7 @@
 layout: post
 title: "Foreign Savings Accounts and the Oct. 15 FBAR Deadline: The $10,000 Test"
 date: 2026-10-14 11:22:49 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Foreign accounts whose combined peak balances top $10,000 need an FBAR. For 2025 accounts it's due Oct. 15, 2026. How to add balances and convert currency."
 tags: [savings, fbar, fincen-form-114, foreign-bank-account, schedule-b, form-8938, exchange-rates, savings-interest, foreign-tax-credit]

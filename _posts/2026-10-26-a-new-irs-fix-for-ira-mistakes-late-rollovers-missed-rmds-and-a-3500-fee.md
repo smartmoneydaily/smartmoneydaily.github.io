@@ -2,6 +2,7 @@
 layout: post
 title: "A New IRS Fix for IRA Mistakes: Late Rollovers, Missed RMDs and a $3,500 Fee"
 date: 2026-10-26 10:40:00 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "Rev. Proc. 2026-33 opens an IRS correction program for IRA errors on May 1, 2027, including late rollovers. What it covers, the $3,500 fee, the free routes."
 tags: [savings, rev-proc-2026-33, ira-compliance-resolution-system, 60-day-rollover, rollover-waiver, self-certification, ira-cd, required-minimum-distribution, inherited-ira]

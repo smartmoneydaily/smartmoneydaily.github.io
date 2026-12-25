@@ -2,6 +2,7 @@
 layout: post
 title: "No-Penalty, Bump-Up, and Add-On CDs: When the Variants Pay"
 date: 2026-08-28 12:25:04 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Three CD variants trade some yield for flexibility. Whether the trade is worth it comes down to how much rate you give up and how likely you are to use the feature."
 tags: [savings, cds, interest-rates-explained, deposit-accounts, liquidity]

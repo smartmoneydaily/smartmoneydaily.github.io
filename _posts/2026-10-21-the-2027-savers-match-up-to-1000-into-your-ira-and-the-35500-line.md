@@ -2,6 +2,7 @@
 layout: post
 title: "The 2027 Saver's Match: Up to $1,000 Into Your IRA and the $35,500 Line"
 date: 2026-10-21 09:37:42 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "For 2027 contributions, Treasury will deposit up to $1,000 into an eligible saver's IRA or plan. Who qualifies, how the match is figured, and the catches."
 tags: [savings, savers-match, notice-2026-48, traditional-ira, form-8880-a, trumpira-gov, savings-interest, savers-credit, retirement-savings]

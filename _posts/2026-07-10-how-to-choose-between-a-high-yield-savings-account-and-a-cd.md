@@ -2,6 +2,7 @@
 layout: post
 title: "HYSA vs CD: Which Should Hold Your Money Right Now?"
 date: 2026-07-10 13:50:15 +0000
+last_modified_at: 2026-07-28 05:07:54 +0000
 categories: [savings]
 description: "A high-yield savings account and a CD hold the same insured dollar under different contracts. Compare them on one balance, one term, and three rate paths."
 tags: [bank-comparison, high-yield-savings, cd-rates, 2026]

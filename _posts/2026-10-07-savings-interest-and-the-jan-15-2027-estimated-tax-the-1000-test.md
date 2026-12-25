@@ -2,6 +2,7 @@
 layout: post
 title: "Savings Interest and the Jan. 15, 2027 Estimated Tax: The $1,000 Test"
 date: 2026-10-07 09:01:32 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Big 2026 savings interest and no withholding? Run the $1,000 test and 90%/100%/110% safe harbors, then pick a W-4 change, a Jan. 15 payment or Jan. 31 filing."
 tags: [savings, estimated-tax, savings-interest, form-1040-es, safe-harbor, form-2210, tax-withholding, underpayment-penalty]

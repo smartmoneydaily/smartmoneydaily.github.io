@@ -2,6 +2,7 @@
 layout: post
 title: "How Much Families Keep in Bank and Cash Accounts: The Fed's 2025 Survey by Age and Income"
 date: 2026-10-30 12:19:37 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The Fed's 2025 survey puts the median balance in checking, savings and similar accounts at $8,200 and CD ownership at 10.7%. The figures by age and income."
 tags: [savings, survey-of-consumer-finances, federal-reserve, transaction-accounts, median-savings, certificates-of-deposit, savings-bonds, fdic-insurance, household-savings]

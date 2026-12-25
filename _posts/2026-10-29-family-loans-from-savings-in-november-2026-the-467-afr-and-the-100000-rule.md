@@ -2,6 +2,7 @@
 layout: post
 title: "Family Loans From Savings in November 2026: The 4.67% AFR and the $100,000 Rule"
 date: 2026-10-29 10:41:25 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "November 2026 AFRs rose to 4.67% short-term and 5.08% mid-term. How a below-market family loan is taxed and when the $10,000 and $100,000 rules apply."
 tags: [savings, applicable-federal-rate, rev-rul-2026-21, below-market-loans, section-7872, family-loans, gift-tax, net-investment-income, savings-interest]

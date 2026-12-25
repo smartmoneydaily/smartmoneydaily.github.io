@@ -2,6 +2,7 @@
 layout: post
 title: "Build an Emergency Fund on Autopilot: Order, Amounts, Dates"
 date: 2026-07-31 12:02:54 +0000
+last_modified_at: 2026-08-20 09:31:35 +0000
 categories: [savings]
 description: "A funding schedule with dollar amounts and dates, plus the order to fill accounts in so the fund stays reachable while it grows."
 tags: [emergency-fund, personal-finance]

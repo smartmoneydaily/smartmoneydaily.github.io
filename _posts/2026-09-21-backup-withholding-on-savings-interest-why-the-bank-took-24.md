@@ -2,6 +2,7 @@
 layout: post
 title: "Backup Withholding on Savings Interest: Why the Bank Took 24%"
 date: 2026-09-21 09:25:17 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "A bank can take 24% of your savings interest under IRC 3406. What starts it, what a signed W-9 fixes, and how the withheld money comes back on Form 1040."
 tags: [savings, backup-withholding, form-w-9, form-1099-int, taxpayer-identification-number]

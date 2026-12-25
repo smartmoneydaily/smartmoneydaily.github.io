@@ -2,6 +2,7 @@
 layout: post
 title: "Can a Creditor Garnish Your Savings Account?"
 date: 2026-09-15 10:47:21 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "A judgment creditor can freeze savings, but banks must leave two months of direct-deposited Social Security untouched. How the protected amount is figured."
 tags: [savings, garnishment, social-security, deposit-accounts, consumer-protection]

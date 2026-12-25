@@ -2,6 +2,7 @@
 layout: post
 title: "HYSA vs CD vs Money Market: How Each Account Type Works"
 date: 2026-06-21 12:07:52 +0000
+last_modified_at: 2026-08-19 13:55:09 +0000
 categories: [savings]
 description: "How high-yield savings, money market accounts, CDs, and interest checking differ on rate, access, and penalties, plus FDIC averages and the penalty math."
 tags: [bank-comparison, high-yield-savings-accounts, money-market-accounts, 2026]

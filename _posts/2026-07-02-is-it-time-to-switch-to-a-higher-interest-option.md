@@ -2,6 +2,7 @@
 layout: post
 title: "Is It Time to Switch Banks for a Higher Rate?"
 date: 2026-07-02 15:26:23 +0000
+last_modified_at: 2026-08-19 13:55:09 +0000
 categories: [savings]
 description: "Work out what a bank switch is actually worth in dollars a year, price a CD early-withdrawal penalty, and move direct deposits without a missed payment."
 tags: [bank-comparison, high-yield-savings, switching-banks, 2026]

@@ -2,6 +2,7 @@
 layout: post
 title: "Claiming a Savings Account the State Took as Unclaimed Property"
 date: 2026-09-20 11:38:35 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "State law, not federal, sends a quiet bank account to the state after three to five years. The claim is free; an escheated IRA arrives with a 1099-R."
 tags: [savings, unclaimed-property, escheatment, dormant-accounts, deposit-accounts]

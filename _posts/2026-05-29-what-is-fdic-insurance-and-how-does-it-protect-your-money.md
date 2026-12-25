@@ -2,6 +2,7 @@
 layout: post
 title: "What Is FDIC Insurance and What Does It Actually Cover?"
 date: 2026-05-29 16:34:49 +0000
+last_modified_at: 2026-08-19 11:28:29 +0000
 categories: [savings]
 description: "FDIC insurance covers deposits at an insured bank, not investments: a coverage table, the brokered CD and app exceptions, and a one-minute bank check."
 tags: [fdic-insurance, deposit-insurance, bank-failure, 2026]

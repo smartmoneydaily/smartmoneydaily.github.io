@@ -2,6 +2,7 @@
 layout: post
 title: "Best Strategies for Moving Money Between CD Options"
 date: 2026-08-02 04:02:53 +0000
+last_modified_at: 2026-08-19 08:29:28 +0000
 categories: [savings]
 description: "How to move money between CDs using four numbers: your current rate, the new rate, the early-withdrawal penalty, and time, with worked arithmetic throughout."
 tags: [cd-rates, deposit-accounts]

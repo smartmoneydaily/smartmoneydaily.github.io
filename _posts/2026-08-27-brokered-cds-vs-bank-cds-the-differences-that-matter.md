@@ -2,6 +2,7 @@
 layout: post
 title: "Brokered CDs vs Bank CDs: The Differences That Matter"
 date: 2026-08-27 09:54:57 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "A brokered CD and a bank CD can pay the same rate and behave nothing alike. The differences show up in how you exit, how interest compounds, and who holds your money."
 tags: [savings, cds, brokerage, deposit-accounts, liquidity]

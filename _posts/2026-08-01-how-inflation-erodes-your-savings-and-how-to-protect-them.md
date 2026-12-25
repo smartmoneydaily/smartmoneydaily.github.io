@@ -2,6 +2,7 @@
 layout: post
 title: "How Inflation Erodes Your Savings and How to Protect Them"
 date: 2026-08-01 14:23:50 +0000
+last_modified_at: 2026-08-19 08:29:28 +0000
 categories: [savings]
 description: "Real return, not APY, decides whether savings keep up: the formula, FDIC national averages as of August 17, 2026, and a worked example on $20,000."
 tags: [savings-strategy, deposit-accounts, personal-finance]

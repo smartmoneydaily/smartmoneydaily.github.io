@@ -2,6 +2,7 @@
 layout: post
 title: "Why Money Market Rates Move and How Fast Yours Follows"
 date: 2026-06-07 14:50:14 +0000
+last_modified_at: 2026-08-19 13:30:06 +0000
 categories: [savings]
 description: "Back out the APY your money market account actually paid last month from one statement, compare it to the FDIC national average, and decide whether to move."
 tags: [interest-rates, money-market, 2026]

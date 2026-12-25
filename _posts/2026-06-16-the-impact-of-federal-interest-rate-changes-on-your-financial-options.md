@@ -2,6 +2,7 @@
 layout: post
 title: "When the Fed Moves, How Fast Do Deposit Rates Follow?"
 date: 2026-06-16 15:54:45 +0000
+last_modified_at: 2026-08-19 13:30:06 +0000
 categories: [savings]
 description: "How a Fed decision actually reaches your deposit APY, how to measure your own bank's pass-through, and what breaking a CD early costs, worked out to the cent."
 tags: [interest-rates, deposit-accounts, cd-rates, 2026]

@@ -2,6 +2,7 @@
 layout: post
 title: "When 'FDIC Insured' Means a Partner Bank, Not Your App"
 date: 2026-09-08 11:26:40 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Pass-through deposit insurance covers the failure of the partner bank holding a fintech's pooled custodial account — not the app, not the middleware, and not a gap between the ledger and the cash."
 tags: [savings, fdic-insurance, fintech, deposit-accounts, consumer-protection]

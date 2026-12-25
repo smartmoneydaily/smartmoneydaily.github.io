@@ -2,6 +2,7 @@
 layout: post
 title: "Credit Union Ads Can Drop 'Federally Insured by NCUA' on Dec. 16. The $250,000 Coverage Stays the Same"
 date: 2026-11-19 11:54:37 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "NCUA deleted the rule requiring 'Federally insured by NCUA' in credit union ads, effective Dec. 16. The sign stays, and private insurers must still disclose."
 tags: [savings, ncua, share-insurance, credit-unions, share-certificates, deposit-insurance, 12-cfr-740, privately-insured-credit-unions, member-fdic]

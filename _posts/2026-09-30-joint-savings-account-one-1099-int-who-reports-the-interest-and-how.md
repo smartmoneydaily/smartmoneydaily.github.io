@@ -2,6 +2,7 @@
 layout: post
 title: "Joint Savings Account, One 1099-INT: Who Reports the Interest and How"
 date: 2026-09-30 11:06:35 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "A bank issues one 1099-INT per joint account under the first-named owner's TIN. The IRS nominee procedure moves a co-owner's share to the right return."
 tags: [savings, joint-accounts, form-1099-int, schedule-b, nominee-distribution, irs-publication-550, interest-income]

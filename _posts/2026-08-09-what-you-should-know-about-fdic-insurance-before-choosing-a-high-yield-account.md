@@ -2,6 +2,7 @@
 layout: post
 title: "What You Should Know About FDIC Insurance Before Choosing a High-Yield Account"
 date: 2026-08-09 10:07:18 +0000
+last_modified_at: 2026-08-19 08:29:28 +0000
 categories: [savings]
 description: "FDIC coverage is per depositor, per bank, per ownership category. How to verify the charter and count your balances before funding a high-yield account."
 tags: [fdic-insurance, personal-finance, interest-rates-explained]

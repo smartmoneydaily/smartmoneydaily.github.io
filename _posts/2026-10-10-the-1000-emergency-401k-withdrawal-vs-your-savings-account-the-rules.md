@@ -2,6 +2,7 @@
 layout: post
 title: "The $1,000 Emergency 401(k) Withdrawal vs Your Savings Account: The Rules"
 date: 2026-10-10 09:48:08 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The $1,000 emergency 401(k) withdrawal skips the 10% tax, not income tax. See the 3-year lockout, the $2,600 PLESA cap for 2026 and why cash comes first."
 tags: [savings, emergency-fund, emergency-personal-expense-distribution, pension-linked-emergency-savings-account, 401k-withdrawal, early-withdrawal-penalty, secure-2-0, hardship-distribution]

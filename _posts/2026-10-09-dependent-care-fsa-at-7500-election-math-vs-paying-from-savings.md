@@ -2,6 +2,7 @@
 layout: post
 title: "Dependent Care FSA at $7,500: Election Math vs Paying From Savings"
 date: 2026-10-09 12:32:09 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The dependent care FSA cap is $7,500 for 2027 under current law, but it cuts the $3,000/$6,000 credit limit. Run the break-even math before you elect."
 tags: [savings, dependent-care-fsa, child-care-credit, open-enrollment, flexible-spending-account, form-2441, health-fsa, emergency-savings]

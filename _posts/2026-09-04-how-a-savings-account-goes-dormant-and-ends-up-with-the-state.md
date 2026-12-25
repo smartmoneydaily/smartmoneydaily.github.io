@@ -2,6 +2,7 @@
 layout: post
 title: "How a Savings Account Goes Dormant and Ends Up With the State"
 date: 2026-09-04 10:11:14 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Accounts with no owner contact for a few years are reported to the state as unclaimed property. Interest posting to the account usually does not stop the clock."
 tags: [savings, deposit-accounts, banking, estate]

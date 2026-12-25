@@ -2,6 +2,7 @@
 layout: post
 title: "Insuring More Than $250,000 Without Opening Ten Accounts"
 date: 2026-09-02 09:02:41 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Balances above the FDIC limit have three practical routes to full coverage: ownership categories, deposit networks, or Treasuries. Each has a different cost in effort and yield."
 tags: [savings, fdic-insurance, deposit-accounts, cds, treasury]

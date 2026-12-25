@@ -2,6 +2,7 @@
 layout: post
 title: "How Big Should Your Emergency Fund Be? Run the Numbers"
 date: 2026-05-09 09:14:00 +0000
+last_modified_at: 2026-08-19 11:28:29 +0000
 categories: [savings]
 description: "Skip the three-to-six-months rule of thumb: count essential expenses, apply five risk adjustments, and turn the result into a dated funding schedule."
 tags: [emergency-fund, savings-goals, 2026]

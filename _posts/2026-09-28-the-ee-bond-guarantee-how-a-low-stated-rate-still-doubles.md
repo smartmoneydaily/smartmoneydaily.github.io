@@ -2,6 +2,7 @@
 layout: post
 title: "The EE Bond Guarantee: How a Low Stated Rate Still Doubles"
 date: 2026-09-28 12:22:54 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "Treasury guarantees a Series EE bond reaches twice its purchase price at 20 years. That works out to about 3.53% compounded, payable only to a holder who reaches month 240."
 tags: [savings, ee-bonds, treasurydirect, savings-bonds, certificates-of-deposit]

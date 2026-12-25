@@ -2,6 +2,7 @@
 layout: post
 title: "After Chase's Nov. 16 Outage, the Clock for Reporting a Double Debit Starts When Your Bank Sends the Statement"
 date: 2026-11-21 09:59:11 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "Chase blamed a software bug for slow transactions on Nov. 16. A double debit or missing deposit has to be reported within 60 days after the bank sends the statement showing it."
 tags: [savings, chase-outage, regulation-e, error-resolution, zelle, overdraft-fees, regulation-cc, check-holds]

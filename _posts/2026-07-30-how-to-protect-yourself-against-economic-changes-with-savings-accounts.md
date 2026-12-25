@@ -2,6 +2,7 @@
 layout: post
 title: "Three Economic Shocks and What Each One Does to Your Cash"
 date: 2026-07-30 11:42:29 +0000
+last_modified_at: 2026-08-20 09:31:35 +0000
 categories: [savings]
 description: "Job loss, falling rates, and inflation each damage savings differently. Build a tiered cash structure that answers all three without predicting any of them."
 tags: [savings-strategy, personal-finance, banking]

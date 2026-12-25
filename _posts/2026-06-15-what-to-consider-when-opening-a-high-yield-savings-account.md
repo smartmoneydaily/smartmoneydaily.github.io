@@ -2,6 +2,7 @@
 layout: post
 title: "High-Yield Savings Accounts: What to Check Before Opening"
 date: 2026-06-15 17:56:27 +0000
+last_modified_at: 2026-08-19 13:30:06 +0000
 categories: [savings]
 description: "What to verify in a high-yield savings disclosure before you fund it, with FDIC national averages as of August 17, 2026 and the fee-versus-yield arithmetic."
 tags: [high-yield-savings, account-checklist, 2026]

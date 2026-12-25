@@ -2,6 +2,7 @@
 layout: post
 title: "Account Restricted or Closed Over Suspected Fraud: What Your Bank May Tell You"
 date: 2026-10-22 11:14:06 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "A Sept. 2 statement from bank regulators and FinCEN says banks may explain fraud holds, restrictions and closures if they don't reveal a SAR. What that covers."
 tags: [savings, suspicious-activity-report, account-closure, account-restriction, bank-secrecy-act, fincen, regulation-cc, money-mule, debanking]

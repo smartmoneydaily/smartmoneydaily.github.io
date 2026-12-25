@@ -2,6 +2,7 @@
 layout: post
 title: "2027-28 FAFSA: Why Over $1,500 of Savings Interest Can Make Your Balances Count"
 date: 2026-10-05 12:10:10 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Under $60,000 AGI, one FAFSA asset exemption requires no Schedule B, needed past $1,500 of taxable interest or ordinary dividends. What counts at 12% and 20%."
 tags: [savings, fafsa, 2027-28-fafsa, student-aid-index, 529-plan, schedule-b, savings-interest, asset-protection-allowance]

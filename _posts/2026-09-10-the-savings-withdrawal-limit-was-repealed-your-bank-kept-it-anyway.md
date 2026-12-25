@@ -2,6 +2,7 @@
 layout: post
 title: "The Savings Withdrawal Limit Was Repealed. Your Bank Kept It Anyway"
 date: 2026-09-10 09:31:29 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The Federal Reserve deleted the six-withdrawal cap in 2020, but your deposit agreement is a separate contract — here is what the Fed actually did, why banks kept charging, and how to find your own bank's limit."
 tags: [savings, savings accounts, regulation d, bank fees, deposit agreements, high-yield savings]

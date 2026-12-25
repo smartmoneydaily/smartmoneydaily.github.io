@@ -8,7 +8,7 @@ layout: default
   "@type": "Article",
   "headline": {{ page.title | jsonify }},
   "datePublished": "{{ page.date | date_to_xmlschema }}",
-  "dateModified": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
   "author": {
     "@type": "Person",
     "name": "Kkuma Park",
@@ -37,6 +37,7 @@ layout: default
   <p class="post-meta">
     By <a href="{{ '/about/' | relative_url }}">Kkuma Park</a>
     &middot; Published {{ page.date | date: "%B %d, %Y" }}
+    {% if page.last_modified_at %}&middot; Updated {{ page.last_modified_at | date: "%B %d, %Y" }}{% endif %}
   </p>
 
   {%- comment -%}

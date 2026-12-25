@@ -2,6 +2,7 @@
 layout: post
 title: "Promotional Rates: How to Compute What a Teaser APY Really Pays"
 date: 2026-07-28 13:39:38 +0000
+last_modified_at: 2026-08-20 09:31:35 +0000
 categories: [savings]
 description: "A 5% intro rate for four months is not a 5% account. Blend the promo and reversion rates into one effective APY, then compare that number across banks."
 tags: [bank-comparison, interest-rates-explained, banking, personal-finance]

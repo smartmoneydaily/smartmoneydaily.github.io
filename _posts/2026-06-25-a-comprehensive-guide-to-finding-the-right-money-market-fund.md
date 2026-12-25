@@ -2,6 +2,7 @@
 layout: post
 title: "Money Market Funds: How They Work and Where Risk Hides"
 date: 2026-06-25 15:51:30 +0000
+last_modified_at: 2026-08-19 13:42:27 +0000
 categories: [savings]
 description: "A money market fund is a mutual fund, not an insured deposit: what it holds, how the 7-day yield is quoted, what SIPC covers, and the math."
 tags: [money-market, money-market-funds, emergency-fund, 2026]

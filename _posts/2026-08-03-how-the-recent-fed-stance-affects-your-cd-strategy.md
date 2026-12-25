@@ -2,6 +2,7 @@
 layout: post
 title: "How the Recent Fed Stance Affects Your CD Strategy"
 date: 2026-08-03 13:26:15 +0000
+last_modified_at: 2026-08-19 08:29:28 +0000
 categories: [savings]
 description: "A Fed decision cannot change a CD you already own. The mechanism, the national average term curve, and the penalty math before you lock or break a CD."
 tags: [cd-rates, personal-finance]

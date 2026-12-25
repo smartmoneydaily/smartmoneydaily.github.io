@@ -2,6 +2,7 @@
 layout: post
 title: "What You Should Know About Accessing Funds from a Money Market Account"
 date: 2026-08-12 10:43:56 +0000
+last_modified_at: 2026-08-19 03:49:01 +0000
 categories: [savings]
 description: "How to get money out of a money market account without losing yield: access routes, bank transfer caps, settlement timing, fees, and FDIC coverage."
 tags: [money-market, banking, personal-finance]

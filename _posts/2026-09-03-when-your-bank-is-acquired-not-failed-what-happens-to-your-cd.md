@@ -2,6 +2,7 @@
 layout: post
 title: "When Your Bank Is Acquired, Not Failed: What Happens to Your CD"
 date: 2026-09-03 09:21:40 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Mergers are far more common than failures, and they change your accounts in quieter ways. Rates, terms, and insurance coverage each follow different rules afterward."
 tags: [savings, fdic-insurance, cds, banking, deposit-accounts]

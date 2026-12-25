@@ -2,6 +2,7 @@
 layout: post
 title: "Callable CDs: The Risk That Only Appears When Rates Fall"
 date: 2026-08-29 12:34:19 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "A callable CD pays more because you handed the bank an option. It costs you nothing until rates drop, which is precisely when the higher rate mattered most."
 tags: [savings, cds, interest-rates-explained, brokerage, risk]

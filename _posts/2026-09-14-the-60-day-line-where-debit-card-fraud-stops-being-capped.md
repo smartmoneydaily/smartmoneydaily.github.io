@@ -2,6 +2,7 @@
 layout: post
 title: "The 60-Day Line Where Debit Card Fraud Stops Being Capped"
 date: 2026-09-14 11:08:42 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "Regulation E caps what an unauthorized debit costs you at $50 or $500, but every cap is measured from the day the statement went out, and past 60 days there is no cap left at all."
 tags: [savings, deposit-accounts, fraud, debit-cards, consumer-protection]

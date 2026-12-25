@@ -2,6 +2,7 @@
 layout: post
 title: "FDIC Limits: How the $250,000 Cap Is Really Calculated"
 date: 2026-06-01 16:47:38 +0000
+last_modified_at: 2026-08-19 11:28:29 +0000
 categories: [savings]
 description: "The $250,000 FDIC cap applies per depositor, per bank, per ownership category. A worked household example showing exactly where coverage stops."
 tags: [fdic-insurance, deposit-limits, ownership-categories, 2026]

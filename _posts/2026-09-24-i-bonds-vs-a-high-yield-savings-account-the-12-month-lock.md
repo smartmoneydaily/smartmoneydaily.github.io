@@ -2,6 +2,7 @@
 layout: post
 title: "I Bonds vs a High-Yield Savings Account: The 12-Month Lock"
 date: 2026-09-24 12:04:50 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The composite rate is published and the 0.90% fixed half is permanent, but the money is unreachable for 12 months and cashing before five years forfeits three months of interest."
 tags: [savings, i-bonds, treasurydirect, high-yield-savings, inflation]

@@ -2,6 +2,7 @@
 layout: post
 title: "The FDIC Sign on Your Bank's Login Page: What the 2026 Rule Requires"
 date: 2026-09-29 12:14:00 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The FDIC rule puts the official digital sign on three screens: homepage, login page and the first account-opening screen. Compliance is due April 1, 2027."
 tags: [savings, fdic, fdic-insured, bank-apps, deposit-insurance, fintech, bank-regulation]

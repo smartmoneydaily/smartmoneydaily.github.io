@@ -2,6 +2,7 @@
 layout: post
 title: "October CPI Has No Official Annual Inflation Rate. Unofficial Estimates Give 3.7% and 4.0%"
 date: 2026-11-15 11:36:08 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "BLS skipped October 2025, so October 2026 has no official annual inflation rate. Unofficial estimates: 3.7% from Treasury's TIPS stand-in, 4.0% by BLS's method."
 tags: [savings, inflation, cpi, real-return, tips, treasury-bills, i-bonds, fdic-national-rates, bls]

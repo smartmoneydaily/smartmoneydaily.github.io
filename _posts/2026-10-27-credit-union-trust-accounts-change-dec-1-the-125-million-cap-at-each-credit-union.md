@@ -2,6 +2,7 @@
 layout: post
 title: "Credit Union Trust Accounts Change Dec. 1: A $1.25 Million Cap Per Grantor"
 date: 2026-10-27 09:20:57 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "On Dec. 1, NCUA merges revocable and irrevocable trust coverage: $250,000 per beneficiary, up to five, per grantor at each credit union. Who is affected."
 tags: [savings, ncua, share-insurance, credit-union-trust-accounts, payable-on-death, living-trust, irrevocable-trust, your-insured-funds, 12-cfr-745]

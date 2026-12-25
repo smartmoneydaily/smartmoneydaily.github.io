@@ -2,6 +2,7 @@
 layout: post
 title: "Treasury Bills vs CDs: The Tax Break That Changes the Comparison"
 date: 2026-09-23 10:23:46 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "T-bill interest is exempt from state and local income tax; CD interest is not. The break-even is the bill's rate divided by one minus the state rate."
 tags: [savings, treasury-bills, certificates-of-deposit, state-income-tax, treasurydirect]

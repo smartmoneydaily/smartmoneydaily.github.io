@@ -2,6 +2,7 @@
 layout: post
 title: "Does Savings Interest Make Your Social Security Taxable?"
 date: 2026-10-11 10:19:04 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Savings interest counts in the test that decides if Social Security is taxed. See the $25,000 and $32,000 lines, 2026 examples, and when $1 adds $1.85."
 tags: [savings, social-security-taxes, provisional-income, savings-interest, publication-915, senior-deduction, irmaa, treasury-bills, form-w-4v]

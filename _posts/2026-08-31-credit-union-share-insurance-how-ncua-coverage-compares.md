@@ -2,6 +2,7 @@
 layout: post
 title: "Credit Union Share Insurance: How NCUA Coverage Compares"
 date: 2026-08-31 12:21:32 +0000
+last_modified_at: 2026-10-17 03:27:24 +0000
 categories: [savings]
 description: "Credit unions are insured by the NCUA rather than the FDIC. The dollar limit matches, the vocabulary does not, and a few of the rules diverge in ways worth knowing."
 tags: [savings, fdic-insurance, credit-unions, deposit-accounts]

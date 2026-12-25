@@ -2,6 +2,7 @@
 layout: post
 title: "Part D's 2027 Out-of-Pocket Cap Is $2,400: How Much Cash to Keep for Prescriptions"
 date: 2026-10-08 12:17:30 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "The 2027 Part D cap is $2,400 and the maximum deductible $700. Size a drug-cost cash reserve, see the January hit, and when the payment plan helps."
 tags: [savings, medicare-part-d, out-of-pocket-cap, prescription-drug-costs, medicare-prescription-payment-plan, open-enrollment, emergency-fund, retirement-savings]

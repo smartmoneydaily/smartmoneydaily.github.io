@@ -2,6 +2,7 @@
 layout: post
 title: "No Bank Account on Your Tax Return? The CP53E Refund Hold"
 date: 2026-10-02 12:59:20 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "The IRS generally stopped issuing paper refund checks for individual taxpayers after Sept. 30, 2025. Missing or bad bank details now bring a CP53E notice and a 30-day window to fix it."
 tags: [savings, cp53e-notice, direct-deposit, tax-refund, form-8888, extension-filers, irs-online-account, paper-check-phase-out]

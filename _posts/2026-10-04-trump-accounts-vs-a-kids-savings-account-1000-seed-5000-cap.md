@@ -2,6 +2,7 @@
 layout: post
 title: "Trump Accounts vs a Kid's Savings Account: $1,000 Seed, $5,000 Cap"
 date: 2026-10-04 11:47:52 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "A Trump Account can get a $1,000 federal seed, but it holds U.S. stock index funds that generally stay locked until Jan. 1 of the year the child turns 18. Money needed sooner belongs in savings."
 tags: [savings, trump-accounts, kids-savings, form-4547, pilot-program-contribution, contribution-limits, index-funds, savings-accounts]

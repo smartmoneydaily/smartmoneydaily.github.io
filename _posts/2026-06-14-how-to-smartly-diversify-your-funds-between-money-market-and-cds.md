@@ -2,6 +2,7 @@
 layout: post
 title: "How to Split Cash Across Savings, Money Market, and CDs"
 date: 2026-06-14 12:46:45 +0000
+last_modified_at: 2026-08-19 13:42:27 +0000
 categories: [savings]
 description: "A dollar-by-dollar method for splitting cash into a buffer, a reserve, and dated money, with two worked plans priced at August 2026 national averages."
 tags: [savings-strategy, cash-allocation, money-market, 2026]

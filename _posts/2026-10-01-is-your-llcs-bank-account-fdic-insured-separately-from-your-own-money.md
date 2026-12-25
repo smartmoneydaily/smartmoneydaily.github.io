@@ -2,6 +2,7 @@
 layout: post
 title: "Is Your LLC's Bank Account FDIC Insured Separately From Your Own Money?"
 date: 2026-10-01 09:17:49 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "An LLC, corporation or partnership formed under state law gets its own $250,000 of FDIC coverage per bank, apart from its owners. A DBA does not."
 tags: [savings, fdic-insurance, business-accounts, llc, partnership, sole-proprietorship, deposit-insurance]

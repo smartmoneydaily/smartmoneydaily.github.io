@@ -2,6 +2,7 @@
 layout: post
 title: "Child Tax Credit: Up to $2,200 per Child for Tax Year 2026, $2,300 for 2027. Claim the Refundable Part and the IRS Can't Send Your Refund Before Mid-February"
 date: 2026-12-12 09:41:26 +0000
+last_modified_at: 2026-12-23 01:56:11 +0000
 categories: [savings]
 description: "The child tax credit is up to $2,200 per child for tax year 2026 and $2,300 for 2027. Income limits, the refundable part, Schedule 3-A and refund timing."
 tags: [savings, child-tax-credit, additional-child-tax-credit, schedule-8812, schedule-3-a, tax-refund, 2027-taxes, form-1040]

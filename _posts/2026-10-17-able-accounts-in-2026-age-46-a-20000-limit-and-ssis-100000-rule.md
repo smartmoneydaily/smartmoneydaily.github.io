@@ -2,6 +2,7 @@
 layout: post
 title: "ABLE Accounts in 2026: Age 46, a $20,000 Limit and SSI's $100,000 Rule"
 date: 2026-10-17 12:57:34 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "ABLE eligibility now covers disabilities that began before age 46. The 2026 limit is $20,000, and SSI ignores the first $100,000. How the rules work."
 tags: [savings, able-account, ssi, resource-limit, disability, 529a, savers-credit, medicaid, special-needs-savings]

@@ -2,6 +2,7 @@
 layout: post
 title: "How to Open a U.S. Savings Account Without an SSN"
 date: 2026-09-18 10:33:30 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "Bank ID rules let a non-U.S. person open an account with an ITIN or passport number. Residency status, not the number, decides W-9 or W-8BEN."
 tags: [savings, deposit-accounts, itin, nonresident-aliens, account-opening]

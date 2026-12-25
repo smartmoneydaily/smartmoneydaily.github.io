@@ -2,6 +2,7 @@
 layout: post
 title: "Why You Owe Tax on a 5-Year CD You Cannot Touch Yet"
 date: 2026-09-25 09:17:03 +0000
+last_modified_at: 2026-12-10 21:25:38 +0000
 categories: [savings]
 description: "A multi-year CD that pays everything at maturity still produces taxable income every year. Form 1099-OID, the constructive receipt rule, and where the cash to pay the tax comes from."
 tags: [savings, certificates-of-deposit, taxes, form-1099-oid, original-issue-discount]

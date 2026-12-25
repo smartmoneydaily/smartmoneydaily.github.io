@@ -2,6 +2,7 @@
 layout: post
 title: "The Premium Tax Credit Has No Repayment Cap for 2026: How Savings Interest Counts"
 date: 2026-10-19 09:23:45 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "For 2026, overpaid premium tax credit is repaid in full, with no cap, and the 400% line is back. Savings interest, even tax-exempt, counts. The rules."
 tags: [savings, premium-tax-credit, form-8962, aptc-repayment, savings-interest, tax-exempt-interest, marketplace-coverage, open-enrollment-2027, treasury-bills]

@@ -2,6 +2,7 @@
 layout: post
 title: "Fraud at 60 and Over: $3 Billion Lost in 2025, Over $1 Billion by Bank Transfer"
 date: 2026-10-31 10:17:22 +0000
+last_modified_at: 2026-12-10 21:56:57 +0000
 categories: [savings]
 description: "The FTC's Oct. 19 report counts over $3 billion in 2025 fraud losses at 60+, $1,033 million by bank transfer. How the scams worked, where to report."
 tags: [savings, ftc, elder-fraud, consumer-sentinel, bank-impersonation-scams, bank-transfers, bitcoin-atm-scams, reportfraud, national-elder-fraud-hotline, fraud-kill-chain]
