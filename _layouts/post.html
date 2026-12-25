@@ -47,7 +47,9 @@ layout: default
   {%- assign body = content -%}
   {%- assign first_para = content | split: "</p>" | first -%}
   {%- assign first_para_text = first_para | strip_html | strip -%}
-  {%- if first_para contains "/assets/pin-images/" and first_para_text == "" -%}
+  {%- assign first_para_head = first_para | strip | slice: 0, 36 -%}
+  {%- assign first_para_imgs = first_para | split: "<img" | size -%}
+  {%- if first_para_head contains '<p><img src="/assets/pin-images/' and first_para_imgs == 2 and first_para_text == "" -%}
     {%- assign card = first_para | append: "</p>" -%}
     {%- assign body = content | remove_first: card -%}
   {%- endif %}
